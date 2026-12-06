@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:15:03.610Z",
+  "generatedAt": "2026-12-06T01:01:24.934Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -27,6 +27,12 @@
         "source": "ASIS International"
       },
       {
+        "title": "Fraud Alert | Office of Compliance and Privacy Services",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85aTZvMElHcmh2NXJiS0JwNFZ3SnU3MEl1d0NHbUV5dkhIbkVLNV9ZWXN3SWo2TVFFSzFzRlEtWWpITV9mVHZlellrM2FZOENCeUhEb2ZkdXNCeEE?oc=5",
+        "pubDate": "Tue, 07 Jul 2026 07:00:00 GMT",
+        "source": "University of Vermont"
+      },
+      {
         "title": "Anne Murray and Guy Singer join in white collar & government investigations practice",
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT2FXZUtRemNZYWZ6ODIyWG9VTVEtYjZ2a0VWVlRNTnB3OHE4NnFCRkx1YUtZNGhlSGphYlNpNmRMblplRkU4SV9iUHFtdzJaUXFvcU0zZ3JfM01FQ0twc1IyZW0xWHpaeDMwQkVEWFIwWnRfeTdMZ1BkY1psU0JGRnQwV0EtTlZxblFVekR0YmU0WU4zTktJQ2ZfT1AzTnJUam5JUF9Udm4tcnhQU2p2akJ1Uk15eTBhcW1oY3BB?oc=5",
         "pubDate": "Thu, 25 Jun 2026 00:40:07 GMT",
@@ -39,22 +45,16 @@
         "source": "kpmg.com"
       },
       {
-        "title": "EXCLUSIVE – DOJ opens fraud investigation into organ donation groups in California, Tennessee, and New Mexico",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcGJQWFdYNzk1bVpaSGpaSWxoMWFmUVBDTm1PVzYwaUh4TXFxZnY5NDlsRGpLa3NSLUFUR3JVbnNrYzJBRTRjMDR3eGQ5ZV90aWEzU3ZHSzZxbHctd3IxczdUenljZ1VETjBsUnBWbFdVMXpvQ0s2OGp4b0tIUFU2eF9ka1QwOVp2NDhpZFRobHVRX3RnbFpxZlg0VEV2bWw3UFZxWHp5R1p0SjZScTlPc3F5dUFVd2VDeGdUNkZlLVU?oc=5",
-        "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT",
-        "source": "Washington Examiner"
+        "title": "Director addresses global anti-corruption conference",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRnlDTmtuMURZZnpQdFNkUUJkUVJtVUtPblJWbldSRTB5aHhhZ242bm51eEtYbmt4NG15cndyLUZRS2Y4Rkk2aUVfNVl1d19SaHpmTVF2QmR2bDBwR0Nob0hydHlnc2VTd2hUMW9vUlowd1pzZUtXaGJseTYzdmhsRFZHTVRvSmdTLV9tN3lfQUVSLWJ0anc?oc=5",
+        "pubDate": "Wed, 03 Jun 2026 07:00:00 GMT",
+        "source": "GOV.UK"
       },
       {
         "title": "WHO staff become certified fraud examiners at first-of-its-kind training",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmgzeXU2OGFuZU9PaVpzTHFuSGlIY1BnTFM2dDdydGJFYUM3QzJTdXdnbFFldXI5WTA3c21xdTNYcTVzbk9ja3RQYmYxOFAzc0phVGdOOUVlWGtiR1JkaDVnaFNfV0k0RGNLa1hRQWp0eDZ5SWJYTHpGZEVlN3F6WGJqdE42WkxTVHBNUExZZVZsMGRscGRmQmhXSTR4eTY5QmdqaGVkWjk3ZEZjRlBBYmlrdU9rSmxMa3BmY2JzWUlQUHc?oc=5",
         "pubDate": "Fri, 25 Oct 2024 07:00:00 GMT",
         "source": "World Health Organization (WHO)"
-      },
-      {
-        "title": "Director addresses global anti-corruption conference",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRnlDTmtuMURZZnpQdFNkUUJkUVJtVUtPblJWbldSRTB5aHhhZ242bm51eEtYbmt4NG15cndyLUZRS2Y4Rkk2aUVfNVl1d19SaHpmTVF2QmR2bDBwR0Nob0hydHlnc2VTd2hUMW9vUlowd1pzZUtXaGJseTYzdmhsRFZHTVRvSmdTLV9tN3lfQUVSLWJ0anc?oc=5",
-        "pubDate": "Wed, 03 Jun 2026 07:00:00 GMT",
-        "source": "GOV.UK"
       },
       {
         "title": "Our approach to Business Ethics",
@@ -76,12 +76,6 @@
       }
     ],
     "artificial+intelligence+enterprise+automation": [
-      {
-        "title": "AI Agents vs Traditional Automation: What Enterprises Need to Know",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHkyU3pQeEItcXduV0FQLTlIMWtlQW82WmlSbDNYYmZSeVd3U01NVTdMUnI4TmxNYy1Gd1lvLVdXaEFSMVFyTHNzSDJCbDNaRndnaVgzaTBlN3djQUFxcDZwZEZEVU55X2FLZzZIVkliSm91Q1o0X2oxUEJ2cmdEVEpSYi1GNEZyVFdCZjFSVzJaS0hkOHlGZnlNa2lDajRSZVhRa0Vka285UQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 10:41:59 GMT",
-        "source": "Nasscom"
-      },
       {
         "title": "Jio and Accenture bet $480 million on AI-powered enterprise automation",
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWZrc3FjY2E3ek94d2ZlNmxTeGpMOThnbXpTSllHNmx1Ml9COHIxbDZBUzA0MnhKSVZpdmhTOHFHTEFLTmdwOXFkX21tRk44NUxGWnhSUjVZdjdjVk9wQWNTa3hRMnE0eENoR25hbFFGQUcwUnZ5UHBWS2NZUXg4WEtSQ0RtOFJEV0R2TUp3ejFkcm5pS0IycEo0R1Z5VzZ3cmpmZ1VR?oc=5",
@@ -147,6 +141,12 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQWdUV21Fa2dHR25yU2RLd3Exd0ZQc3RERzMyZFBtWWhxS0NQZjlWR21rWXZqa3FYbmRlZEhPRGhXb19XR3UtTWd3YTdDR3JwM05VTzZoaW82UDdGQWNF?oc=5",
         "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
         "source": "Anthropic"
+      },
+      {
+        "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5",
+        "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
+        "source": "Communications of the ACM"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
@@ -159,7 +159,7 @@
       {
         "title": "SEBI and RBI working together on corporate bond index derivatives to deepen debt market: Tuhin Kanta Pandey",
         "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRF94a3IybGFoUWo5WFdHSENjOWtkMWl2Mkk4YlN4S2tBc0lvdmNDRnZUVE1JNFhQTHZxRzNyZThvWkhxV29UbEVuaTlwNE5acnlkS29VMHE1Uk9BZ0l5YUp6OTA1T3A5YUFJQjZSR3p6S0NiV0pNNzNueVhSUEVlaEVILURYblA3dW1xa0FLRmZhSGxkdEIxRGI3Zzl6ZHdXOUVSSTZSaU12T3YzWU5PMmlYUG5oRy1udkthOFhKTURTSmVzcER5ckRMMEdINXd5ejVMTlhLNGt2VWFxX0w3VVpuUThKd25BUEVkcjRNUkVEXzU1V05qZ0MzZUZOdlZ60gH7AUFVX3lxTFB4cmJTSXFXUkVmNTF3QnNEbFY5ZGxHcXZuNW5SWGRLRXM0VVNDMkcyNFBjRnJuUjVzUFF4Vi1zUUJiNUNqZDJWaDZ1aXJ6VXFGQVY0SVphVFNxRDRtdkIzVTJ5RmlDaTV0Q1BFV3otQXlSZjBxMVJxMXdiYm1UaXBXaUowSHBYTE56Q0FpSGlfOHUzQ2IxbzhLVVd4MTM0aXlsbEp5eDZLdkNvVjZ1R3pVdVAzZDRVR2QzN3ZnMmVUR21hSUVCRDVBQnEtdmt5MWR2WG40NW9OcG5IbmRUME9WcHFnV1JCWUlLTHgzSjE0bjdWM0c4SDlSenEw?oc=5",
-        "pubDate": "Tue, 09 Jun 2026 07:00:00 GMT",
+        "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT",
         "source": "bfsi.economictimes.indiatimes.com"
       },
       {
@@ -173,12 +173,6 @@
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaW11VmJCcWdmWU5QS2FCekw4ZGE5VVhBUlJNRDZBY0tjcDkxZXFnY29Ob3A1NjQydV9YZVBQYjhXQkVBbUxrTmRwZ0RPdjRfalZUQWh6Mk11OGtoTFp2WFRZN2FuM0xva19TbC1EN1EzMVlmMGtWV1FKLTVpWnFoeFFnTy1WcEZkRjM2c1lCYzNKXzNzS0Q2TkU3T0o0TzBlOTFtbElWdml2VzhnSjV4RVdBd1U0Q2hKTUwwVGo2MnM0V0FtTWdyb1VURTNFcDB10gHWAUFVX3lxTE5QZkR1dS1iaWZxRDB2eUdLMUxJb1JvZkctYmhlXzlHYUpvUW8wYmQxM3JudjFPZjJYbERoSFhla28tcVJRM0xvbzN0SVJYdWFjaWJMSlpUQnBFUnM1Z0JIeEdLNEpqSVNrQ0dvaEpZLVZJZmUxMWZIMFRMQkNCWVJhZ1R0bEhYaUVmUldIR3EzNU9BMDl5MzczcUZfakwzT3hROXp6ZXdCTEdqZmN1cVRIanhKRDJWb19vZ2ViVkpVa3F3SVRTcThIZk9KbXFndDdDQXRmdGc?oc=5",
         "pubDate": "Tue, 26 May 2026 07:00:00 GMT",
         "source": "Business Standard"
-      },
-      {
-        "title": "RBI, SEBI Launch India’s First Tokenised Corporate Bond Pilot at Global Fintech Fest 2026",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQekZuMVplY3Mxd2FUcHJ4eTZzVGJKOXZJV0pZT0UzbVFHeXA2Z29WeTZTUnllaUlqczJJN0U2ZkU4OXY2QmRlZE9OY1I3R2t0d3B4NTB2U3lDUkFaRDVxMlJ6SVBIWXR1OUNwek1fSXFNbndlVldMZkJtOEszM2FXVXlJRGp0eExhdEJsVXg3R3pWcDFIYWNZLVpsZFJpRm9XanYweTk1ZEVVR0xXRmtFeHc5NUducXhZWWlqaUwxYw?oc=5",
-        "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT",
-        "source": "The Financial World"
       },
       {
         "title": "Corporate Governance Report Must Be Placed Before Full Board, SEBI Clarifies",
@@ -217,6 +211,12 @@
         "source": "Invest India"
       },
       {
+        "title": "Recent Developments In India’s Corporate & Commercial Laws - July 2026",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVEFNelF6bzdfRkZRX3k5N1FBRVZtQ0dfTG0ydGRkTzNzaXJvQ2xaWXJ2SFAwUGgyN09QZmdXaTg5cWZkbkprSTQzQ0U1blZKNEpPSDFUXzgxakEyNUxETmVackpfcmtpMWhfaFpOaTh6Qmp4UVVhWjZSeXdwZDFMMXEzQ0Nkc2VHRGVVaXRxNzgwZFZob0VqeG8tOW03OG40MTRNal9QTl9BX0M4WGQ1TGRvc1g1OUE4VVJ3VVQ5WXBNSGRBSkFVa1B6NU1tem8?oc=5",
+        "pubDate": "Wed, 16 Sep 2026 00:46:33 GMT",
+        "source": "Legal 500"
+      },
+      {
         "title": "Sebi to look into HDFC board meeting's minutes after chairman's exit",
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZG1kSlB2d1hOeTZHUlBCaDVCZTJwQXdkVmtyRUpJVXV6NUg2aFdaSS1nb0hVazAxWi1Ud09SQU9mZjl1dU5Tem9oRG9sSTl2b0dtdG1HT1pkenJtWWNneFRaanlUMHFHYnpRby14NUpOXzNKdXNtVjJYZDNhRzlJSjFabEhOTVFGM2lLRGU1VUlyWXdHYkp4blRxVEgxVndFcVh5QXJHU3NCRVZ1Y21MU1kxcExuYlc3Q1g0V1dEcjVyQzlqSEHSAcsBQVVfeXFMUDc0Y3d2MUw0RFl0M0hlRERlRHRaa1lJb2FBSnB1bFpTbWZrZGNmc1Y3ZHlnOVRhV1BWanJnbGlvU01nSy02TVRMbGdnUmZrODFJZzhOc0ZjZjZNRTJqSFZUR3dtVm1qNkZCMENZY2pjY09uUS1leFcxNDI1aTdpYkp2anJyLURrMnpWS1JVMkpiclRvM3pJVFBmbVVidGR0SFBBM0hYcV9aY2hhcWZtQy1Kcy03SEF1Q1lMczJ3U1lnTWlxeV9NSGNKQ2s?oc=5",
         "pubDate": "Mon, 23 Mar 2026 07:00:00 GMT",
@@ -237,16 +237,16 @@
         "source": "Council, European Union"
       },
       {
-        "title": "Data Economy, Privacy and Cybersecurity Newsletter - October 2026",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTldVQk1EeVV1X3J6WTQxcGs3cGFJV0FwbDd0Tm9JM190bDI1aC14SlR2ZHFjdDVBLTVLb1N0Snh5cmdUQ3hyTkNUOU5yVEdzV3JPUmFScUVzQjRmZV9tVjlvRGZERHBmYnFFN0xmN001VDdNVVFfRkdhMFhVMi1sbi1TX0xVZlZ4NHVnd2c4Wml6TmNXZEpXeHBuOElBS1E?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
-        "source": "Garrigues"
-      },
-      {
         "title": "Data and Cyber Update - August 2026",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTd2bmJpcDdMc0g1MHNoTWl3LW0wQTdaMUJTZDBzYWFHM0prTGpjVGVaeGJhSzR0SzV2ekpkV09YMW9YeWVfLUl4TU5mT0pac2N6eFR5bTBsR1BPN1BMTGJPRXNyTnNqbk1jdFhuRUFQMDRaUWlrWl9VZ2pMcld0MmpJWQ?oc=5",
         "pubDate": "Fri, 07 Aug 2026 07:00:00 GMT",
         "source": "Stephenson Harwood"
+      },
+      {
+        "title": "Data Economy, Privacy and Cybersecurity Newsletter - October 2026",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTldVQk1EeVV1X3J6WTQxcGs3cGFJV0FwbDd0Tm9JM190bDI1aC14SlR2ZHFjdDVBLTVLb1N0Snh5cmdUQ3hyTkNUOU5yVEdzV3JPUmFScUVzQjRmZV9tVjlvRGZERHBmYnFFN0xmN001VDdNVVFfRkdhMFhVMi1sbi1TX0xVZlZ4NHVnd2c4Wml6TmNXZEpXeHBuOElBS1E?oc=5",
+        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+        "source": "Garrigues"
       },
       {
         "title": "Top 12 data protection action items for global businesses",
@@ -285,16 +285,16 @@
         "source": "csoonline.com"
       },
       {
+        "title": "Data and Cyber Update - June 2026",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSldWYzZJNE9pMjJjTndwZ002SThQb1NpZzlvUG93QWVvYWxVdy1HdmJIY2ItMklKc08zRUFIUG5fZ0ZVWUdfbjJJdUYzMDFiLWVRczkzU2xUSGZhUklRQkgzMXR4R2tfb3hsSzlZQmJnYmZUTnlIbGNidlo1akpiMA?oc=5",
+        "pubDate": "Thu, 02 Jul 2026 13:06:38 GMT",
+        "source": "Stephenson Harwood"
+      },
+      {
         "title": "What to Watch in 2026: Key EU Privacy & Cybersecurity Developments",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWHg5cTU3c0txdmhXeU9TS0owdEVmRDFXY0Rlc0h6T3dTaTFXTU0zTWFEOG9penpOVGhTUjNMVk5MWGhTUDZNMDY3d0pKQlVwRThGUV9HOHBWSndOdGdDblZBMHFUaE54ZzZrUzdjd1M3dzRTM0Nta0hmRGRWR3ZQeldmVEV5Z3pld0UyX250dWZxTU5iZll2ODY4cWUyNGRnSjJmTm9SN29Kcnlwck9HNQ?oc=5",
         "pubDate": "Tue, 27 Jan 2026 08:00:00 GMT",
         "source": "Inside Privacy"
-      },
-      {
-        "title": "AI/Cybersecurity Suggested Summer Reading 2026",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd2FXTVJZNFpCZ3ZuNFJsS1pIa3ZKS3dBbmRteDdXaVo3M2RjOVFIT2E0dWdsNXpzbHdFQTNxNXg5SUtQb0Y0aXpuR2l4RGJZNldORmM2TE15LUxPOU9ubWNQelpkUHdkWjJHdHBJNlhsbFpZWGhyS3M2N0dZRlEyLTd2TXE3SU9hWm9ONXgxYzdveHI1MVFXbWNHSHVJYjZIMmc?oc=5",
-        "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-        "source": "Skadden, Arps, Slate, Meagher & Flom LLP"
       }
     ]
   }
