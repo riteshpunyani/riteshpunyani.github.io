@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:52:56.630Z",
+  "generatedAt": "2026-12-07T00:14:12.668Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -45,12 +45,6 @@
         "source": "Morgan Lewis"
       },
       {
-        "title": "French Investigators Freeze Ardian-Owned Santé Cie’s Assets",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLU55RFRxdHgwQzdIdE9sOTlCbVRUWXM0cGY3NC1hZUVhaldJUXZHdklkODQxd3E5MFhHczhRVVM1WFRZSEpYNEpPNDUyOUJRRHotQnZIMDZMaVd1NGx1dEVrTWJuLXRydVJ6aV9KNW44NEVYam04V0FmZHVUYkVzQVA5SFE4RS11OThEc0E0YzBmTVBTZWppZGN3TEI0Vnd0SDFFY2ZCVVNYRGIzbzFB?oc=5",
-        "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
-        "source": "Bloomberg.com"
-      },
-      {
         "title": "Key Questions Remain Under DOJ’s New Department-Wide Corporate Enforcement Policy",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSXlrS1BlcDUwQ1JMQnRZRHhoWmFESDRYR0N4SFpsRm1iVkx6aFl6RFFhWEM3SlJEc252bVRrcWkwTVlVNFVRVEI1Ty1ub2d2dExaeGhTMjVrM2FaSWl5a2lxUmFpbXloQ05WZWhfRVN4NG9BODhlX0NlQ2Q2dkdhT0otMG1ST2JTSTNYZ3FwdzdDWURoa2c?oc=5",
         "pubDate": "Tue, 17 Mar 2026 07:00:00 GMT",
@@ -73,6 +67,12 @@
         "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcy02QUVGNU85emcwS0phV19wM01TVGNCVFlVRUF2S0ZJSHJ5eG5TRGpQcXdHbkhObmFwdlhSSi0walZrTmtpOW1UUVFJdXJSYnJRMFI2LUFYNEZycGR5WVJPNEhsNEg2YkhfRE9Wdlp6VmpmRGlJUmlvNUM3UElEc3FCSm9BNW1uMWotTkoxc3hnbEN2dGxaei15aW1FNzljM0l0OENJSldPVVlMY2dVY2hJOU4xU3FxRnRzOVJLUHlvcXh6c3lacTdjU194ZGVMaG1CYWdSS2NmQ254NHB0ZFdGcw?oc=5",
         "pubDate": "Wed, 04 Feb 2026 08:00:00 GMT",
         "source": "Ogletree"
+      },
+      {
+        "title": "Our approach to Business Ethics",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBdHNnVUh5ZVBQaG5CYWgwUXRWYzA2OXJESE9mNlJFT0Z3QTNKYkpQQXZscHNfcVdVd25GTTQ4YVUySjhLTHQ2bm5BWTlPWThic2loUkNFUjIwd29WOXI0?oc=5",
+        "pubDate": "Tue, 13 Dec 2022 10:45:24 GMT",
+        "source": "AXA.com"
       }
     ],
     "artificial+intelligence+enterprise+automation": [
@@ -101,12 +101,6 @@
         "source": "SiliconANGLE"
       },
       {
-        "title": "How Agentic Automation Is Changing the Way Enterprises Get Work Done",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQemhQX2pjSjhnNzlZN3BadTkxRDJEbGtlb2lQTGdHTW5HZF8wcUszYnN6X2tEQ3hsZWJCZS1Jb1VNNkxJOHZzSFFueFZGQ1dLU2lzY01xTlM5T1JjN3puLTdyZFcwZURkcGNZN3hiMjBlTlp6djJ6R21tZ3ZaYm1mR20wMU1kZ0hINWVETHdsX3MzN2dncldwYWRPZkl6TlRVNTdFMG1XUDFGaFhUNWc?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 16:15:28 GMT",
-        "source": "Inter Press Service"
-      },
-      {
         "title": "From automation to autonomy: Why enterprises are embracing agentic AI",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkxSYTBEWGxRdFlUck16Y2JpcC02d3BfaHB0ZGtPX2RzbzhELWx4V2pWRWpadGNfNVU1VnY5RVd0cVZjc1hPLXFNcF9IOUdKVU9VLVJSanE0a0xPY3ZPNGdTeUlrWUd6aUMyemg3VUpkQkEzY0JUNDBqT2dzTWlXZTJjX0lwZ2ptaDFrQ1pIZmNrZ3VLcVQ1Ri1mekU1NHhWbkwwZg?oc=5",
         "pubDate": "Mon, 19 Oct 2026 23:43:29 GMT",
@@ -119,22 +113,16 @@
         "source": "PYMNTS.com"
       },
       {
-        "title": "The digital workforce: Why the next competitive frontier isn’t AI—it’s how you operationalize it",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV0NTMnZZamkxazQ2eVp1Unhra3dhN3dTdnRtMHFYank4NlhzMWUwUUJlaHZIMFVCRVRLVldCc1pvbGUtM0NKV2RiZHRURkliRkpTS1BwU1VqS3UxRHpFTUJJSkNTSmRaM0dXeGJMNG04d0FDN1Jxa3dUSE42QzJCMTRmd2duQ1QtamJHVlJlU01rdEUyZGcxM2FZNUxLV3VCMnlRZ2JjOWZOWFpONHBGQWhra28yNFV2S0dRUkVxQjdVdXgtYW9XakE0cHNZQQ?oc=5",
-        "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
-        "source": "IBM"
-      },
-      {
         "title": "The AI Enterprise Performance Gap: Turning AI Investment Into Business Value",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1M0QVBCdG8zZ1g4Y1FTZTE5VGVZQnlYRmVDSEdrVmZENG1NUmJwNEhVaTZ0WTd0c1VXOXh4Q1dpVWlNbG92X1JaQUkzUU5BOTc4cVZGSG9CY2pJSHpUR3pqbXJCTjFCOHh6ZGdRcnMwOVp2MXRzSl9RY2I3U0haLQ?oc=5",
         "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
         "source": "The Hackett Group"
       },
       {
-        "title": "Generative Artificial Intelligence Adoption in Business Process Automation Faces Trust and Efficiency Hurdles",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMjRaSUhKb0tuM2VpRnpfVVpENWhDMndCUTZySTY2YVFHOGpiY2s3SUpQekJHMncwcmh6X3JBTGRhM0ZJc09oY2VuNlR5blJ1Z0NyaUFKeU1PWmFPVXRYYkVJR3FQOTJJUzZkcXZwcDlJb2Z1NkFzTUNMeGdVMGhBQXJ4QTlyWHE1Y056MmJFWExteU5mRWJGRzRvcHlDZll4MFp3Y1Z0OHhCWFB0TW1pRnQ2cFN2M2NZQmdhMHluMWpxZm1NWkt3RnB3XzNQTWs?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 18:54:23 GMT",
-        "source": "Bioengineer.org"
+        "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5",
+        "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
+        "source": "Communications of the ACM"
       },
       {
         "title": "Working with AI",
@@ -143,10 +131,22 @@
         "source": "Anthropic"
       },
       {
-        "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5",
-        "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
-        "source": "Communications of the ACM"
+        "title": "Generative Artificial Intelligence Adoption in Business Process Automation Faces Trust and Efficiency Hurdles",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMjRaSUhKb0tuM2VpRnpfVVpENWhDMndCUTZySTY2YVFHOGpiY2s3SUpQekJHMncwcmh6X3JBTGRhM0ZJc09oY2VuNlR5blJ1Z0NyaUFKeU1PWmFPVXRYYkVJR3FQOTJJUzZkcXZwcDlJb2Z1NkFzTUNMeGdVMGhBQXJ4QTlyWHE1Y056MmJFWExteU5mRWJGRzRvcHlDZll4MFp3Y1Z0OHhCWFB0TW1pRnQ2cFN2M2NZQmdhMHluMWpxZm1NWkt3RnB3XzNQTWs?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 18:54:23 GMT",
+        "source": "Bioengineer.org"
+      },
+      {
+        "title": "The digital workforce: Why the next competitive frontier isn’t AI—it’s how you operationalize it",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV0NTMnZZamkxazQ2eVp1Unhra3dhN3dTdnRtMHFYank4NlhzMWUwUUJlaHZIMFVCRVRLVldCc1pvbGUtM0NKV2RiZHRURkliRkpTS1BwU1VqS3UxRHpFTUJJSkNTSmRaM0dXeGJMNG04d0FDN1Jxa3dUSE42QzJCMTRmd2duQ1QtamJHVlJlU01rdEUyZGcxM2FZNUxLV3VCMnlRZ2JjOWZOWFpONHBGQWhra28yNFV2S0dRUkVxQjdVdXgtYW9XakE0cHNZQQ?oc=5",
+        "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+        "source": "IBM"
+      },
+      {
+        "title": "ServiceNow unveils new AI tools to speed enterprise automation",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVlHVGRwWXNVbXFQczEzY0NvTmFSQ29tU1M3dTQ4SlFJUk91ejcxWWY1Q0R6U1BiUlR3LXpWVXYwY0VHRy1LS2pzNXhrLU9OSnJWTnVHdTVmSmMwVFgyTHF5QW9RTmFWdnBMcEZlZVFoZ0huUk9COFI1UTAtM1JZTTlzZUZsWVJRb1lkSTFPU25MSzdXQnpGSHNSejZ2TnUxVjEyZGVRQ2NmektfOGNYVFdoUk83Zmw4SDJLN3dENGZ1OXRSdVBTTlZJdGw5V3JScUp4Sk52OEVnQdIB3wFBVV95cUxPbU13Sl83UHl2VjhMVE1TaWxxVHhXd2pvR0hrQjdRbTJBaUVISnloNjVSSHZkLVUydDhaQXhzU2pSMEhxeTVTenZpcVF5anVnYXh1ZWZDdERSbllOczl6Y3oxY0lYRHduT19LYXJtVWNnWkxfUHJzdk9xNTNuckZvR3Bydkl5WUZyX3JZNnhLSHRoaXVpRUplRDVYN3hhZ2NZTjh4ckpOeUlBWE1OZENDV1VMektMY08waTdQa3pQX1BxMU1LRjZPWlVfckNwdnBWN0d4bFlNUW83OVJuckln?oc=5",
+        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
+        "source": "ET CIO"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
@@ -225,10 +225,10 @@
     ],
     "data+privacy+GDPR+cybersecurity": [
       {
-        "title": "Data Economy, Privacy and Cybersecurity Newsletter - October 2026",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTldVQk1EeVV1X3J6WTQxcGs3cGFJV0FwbDd0Tm9JM190bDI1aC14SlR2ZHFjdDVBLTVLb1N0Snh5cmdUQ3hyTkNUOU5yVEdzV3JPUmFScUVzQjRmZV9tVjlvRGZERHBmYnFFN0xmN001VDdNVVFfRkdhMFhVMi1sbi1TX0xVZlZ4NHVnd2c4Wml6TmNXZEpXeHBuOElBS1E?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
-        "source": "Garrigues"
+        "title": "A GDPR-ready processor still has work to do for India’s DPDP Act",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGRVTUc0alRIQk5PaUl5NWs4ODF2cFJTNjEwWERyRGRkdWlOTlB1X29XX0JtTkdyWTdueUNZTmhsYzM1aXdWeDVUU0VxRWIwenZ6NU9sQkt3cTRGb0EyX25udlFyNnFFOWI4aE1PYnNUdTJNT0J1NUFoV1MtNnRCNXkxejNNWHNqQ0czVEJ5OGloVTg1NWdBMVJoNndCRHBpMjVfUUxR?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 14:03:49 GMT",
+        "source": "Cybersecurity Insiders"
       },
       {
         "title": "Digital rulebook: Council agrees position to simplify data protection, privacy and cyber reporting rules",
@@ -243,10 +243,16 @@
         "source": "Stephenson Harwood"
       },
       {
-        "title": "Cyber Security And Data Protection: Two Sides Of The Same Coin",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnltVTdVbDRoaVQ1MWRGcVhHbWw1VUJwS21BWjlndUVrM0s5cERGTGVUS1RxYU9GdXpfT0J6blR5VEU2dE9FVHl6NGpXTWNOWVdmek5LUzNyU19COG5jV25FblFRVHVlZ01Wc2FzSHk0VDZNR1RGLVFyZG96RGlGYXdoTHlNdEVsUGhCZWhHVkxyOFphckxyTzVBSWVJMHZubVcyemI2V2pBR0IxbGhYQ0FHTE83NVNqR3dLd2JUcw?oc=5",
-        "pubDate": "Sat, 19 Sep 2026 22:14:06 GMT",
-        "source": "Legal 500"
+        "title": "Top 12 data protection action items for global businesses",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ2xKakd1WVllSkhFeld4WVRBdGx6Z1BQRUdtdE1XQ1FJcnFaaHJ1WHd4b2xoNzBGZVZiem9fUzZnNHoxWDZxS0dqTmtzRU1ZMkNyY0RjMW50UllUNk9DdUxCVlVOOFM4Slp4enJZSmhtYVBKQ2tITDkzbUtoUk1HeHVPVGw2dEh0?oc=5",
+        "pubDate": "Mon, 11 May 2026 07:00:00 GMT",
+        "source": "IAPP"
+      },
+      {
+        "title": "Data Economy, Privacy and Cybersecurity Newsletter - October 2026",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTldVQk1EeVV1X3J6WTQxcGs3cGFJV0FwbDd0Tm9JM190bDI1aC14SlR2ZHFjdDVBLTVLb1N0Snh5cmdUQ3hyTkNUOU5yVEdzV3JPUmFScUVzQjRmZV9tVjlvRGZERHBmYnFFN0xmN001VDdNVVFfRkdhMFhVMi1sbi1TX0xVZlZ4NHVnd2c4Wml6TmNXZEpXeHBuOElBS1E?oc=5",
+        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+        "source": "Garrigues"
       },
       {
         "title": "Strengthening Data Protection Resilience Against Geopolitical Threats: A Call to Action",
@@ -255,16 +261,22 @@
         "source": "Verfassungsblog"
       },
       {
+        "title": "Cyber Security And Data Protection: Two Sides Of The Same Coin",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnltVTdVbDRoaVQ1MWRGcVhHbWw1VUJwS21BWjlndUVrM0s5cERGTGVUS1RxYU9GdXpfT0J6blR5VEU2dE9FVHl6NGpXTWNOWVdmek5LUzNyU19COG5jV25FblFRVHVlZ01Wc2FzSHk0VDZNR1RGLVFyZG96RGlGYXdoTHlNdEVsUGhCZWhHVkxyOFphckxyTzVBSWVJMHZubVcyemI2V2pBR0IxbGhYQ0FHTE83NVNqR3dLd2JUcw?oc=5",
+        "pubDate": "Sat, 19 Sep 2026 22:14:06 GMT",
+        "source": "Legal 500"
+      },
+      {
         "title": "What Is GDPR?",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MNlhEb0xuTDdYRC02S3lWVHUxYUlGQnE2UTJzRzg1Vk9kVF9ITE9uM1F6NmVhWEhIbldJYWdZZWFkd1EyOC1LS3lXNW1nbFRXOHNDVlhuaWMydw?oc=5",
         "pubDate": "Sat, 27 Jun 2026 07:00:00 GMT",
         "source": "Coursera"
       },
       {
-        "title": "Spain fines 23andMe nearly $3 million for cybersecurity failings enabling 2023 hack",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSWxzT3kxWHp1Y2RYRS1Nb2FEeDF2UnpzTG9zVmVNV1phcENyZDlGUEZXaVl1dFphVmhmeUs3dEx6UFlXVkVGSXB6dmZrMzVmMUNHRzhYcDA3NDQ3QjhSdUtLSjFLTkdPY0dyVGs3TDJlbi0wYlBCSEdISlIzZjR2ZlhmZDlLQ2s?oc=5",
-        "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
-        "source": "The Record from Recorded Future News"
+        "title": "GDPR set the tone for regulatory action — and the AI fine pushback to come",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEFOTlpodFFQY0pTQ2lkdE5jQXczeVZCZ29pODE1ZVlCOVN1VGVVX3dnMnNTbEdIVzhDemhTSUtpUjBuTTlSVXMwUkYyLTRoRkJOTDFzcnloNDhjQUR3a3FyUkNUeG5uRHdqMnl4M1JCclBpLUZUQ0lGUG15bWZpdFZIVURhX2Z3ZkY3eUlBUFdTUnVCQXZjOVpTXzJrZzlyVkFmRFJqbjJJbUROX0d4aEllV1FySE9VVHdR?oc=5",
+        "pubDate": "Fri, 29 May 2026 07:00:00 GMT",
+        "source": "csoonline.com"
       },
       {
         "title": "Data and Cyber Update - June 2026",
@@ -273,28 +285,16 @@
         "source": "Stephenson Harwood"
       },
       {
-        "title": "Google fined 403 million euros over location data",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3o3R0d1SW5WMzh3UzVnRmFieV9kbWt0Yi1MRVZ6X3RYaVI2NmNmS2htSDU3clRnRkRhZmtoS21rMDhtQnEwYXZ3bjg5SVZTMFFSWFRqWW0wTE9oVnNZdTFYMnVRX25aQXd3ZVl5aDVjM2xkenRQNG5UUzRzcUZtVjA4UDJIMUhFVEE?oc=5",
-        "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
-        "source": "Pasquale Pillitteri"
+        "title": "What to Watch in 2026: Key EU Privacy & Cybersecurity Developments",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWHg5cTU3c0txdmhXeU9TS0owdEVmRDFXY0Rlc0h6T3dTaTFXTU0zTWFEOG9penpOVGhTUjNMVk5MWGhTUDZNMDY3d0pKQlVwRThGUV9HOHBWSndOdGdDblZBMHFUaE54ZzZrUzdjd1M3dzRTM0Nta0hmRGRWR3ZQeldmVEV5Z3pld0UyX250dWZxTU5iZll2ODY4cWUyNGRnSjJmTm9SN29Kcnlwck9HNQ?oc=5",
+        "pubDate": "Tue, 27 Jan 2026 08:00:00 GMT",
+        "source": "Inside Privacy"
       },
       {
-        "title": "Topics - How cyber security builds trust",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85RDVRNVFKRzUyTUc0M0xxSy1BSnZXQUNXOVVKaXd2VFZZTkJhNDhoUWZKNUJUeV9XUlVXdE0xTEl1T0NVTGl6c29pM0xBbnlQWWpEZ0J4Y0xIM3h0TWJjRmpGSUFpbkFVZGRUMGlxXy1DYVdrUnZTeVljbUlLbGs?oc=5",
-        "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT",
-        "source": "Charity Digital"
-      },
-      {
-        "title": "AI/Cybersecurity Suggested Summer Reading 2026",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd2FXTVJZNFpCZ3ZuNFJsS1pIa3ZKS3dBbmRteDdXaVo3M2RjOVFIT2E0dWdsNXpzbHdFQTNxNXg5SUtQb0Y0aXpuR2l4RGJZNldORmM2TE15LUxPOU9ubWNQelpkUHdkWjJHdHBJNlhsbFpZWGhyS3M2N0dZRlEyLTd2TXE3SU9hWm9ONXgxYzdveHI1MVFXbWNHSHVJYjZIMmc?oc=5",
-        "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-        "source": "Skadden, Arps, Slate, Meagher & Flom LLP"
-      },
-      {
-        "title": "Top 12 data protection action items for global businesses",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ2xKakd1WVllSkhFeld4WVRBdGx6Z1BQRUdtdE1XQ1FJcnFaaHJ1WHd4b2xoNzBGZVZiem9fUzZnNHoxWDZxS0dqTmtzRU1ZMkNyY0RjMW50UllUNk9DdUxCVlVOOFM4Slp4enJZSmhtYVBKQ2tITDkzbUtoUk1HeHVPVGw2dEh0?oc=5",
-        "pubDate": "Mon, 11 May 2026 07:00:00 GMT",
-        "source": "IAPP"
+        "title": "Spain fines 23andMe nearly $3 million for cybersecurity failings enabling 2023 hack",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSWxzT3kxWHp1Y2RYRS1Nb2FEeDF2UnpzTG9zVmVNV1phcENyZDlGUEZXaVl1dFphVmhmeUs3dEx6UFlXVkVGSXB6dmZrMzVmMUNHRzhYcDA3NDQ3QjhSdUtLSjFLTkdPY0dyVGs3TDJlbi0wYlBCSEdISlIzZjR2ZlhmZDlLQ2s?oc=5",
+        "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
+        "source": "The Record from Recorded Future News"
       }
     ]
   }
