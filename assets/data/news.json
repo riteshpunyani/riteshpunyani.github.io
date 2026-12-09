@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:46:43.571Z",
+  "generatedAt": "2026-12-09T20:59:12.404Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -57,16 +57,16 @@
         "source": "GOV.UK"
       },
       {
-        "title": "DOJ’s New Guidance Document: Is it Time to Re–evaluate your Corporate Compliance Programme?",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTE5aLXRPelc0S2Q4UmUxMFM2bGJlcGhfNEw2bWtoQ2VWMDRZMlVvUUNIaWt3MXpIWUxUTlZDeVFkX1FuRlhjMVhrWnFTSVNVQ3FrNDFKX0pXeUROUVRFZXNVMjdCdXJvS1VyV1lVN0EzVl9GLUJqbGx4SklJYU1SaWJPVHVJenFrUjVqLVdCT09JZDE2N2ZEYlRxTEp3cG02cVZqSzdB?oc=5",
-        "pubDate": "Tue, 28 May 2019 07:00:00 GMT",
-        "source": "Cyril Amarchand Mangaldas"
-      },
-      {
         "title": "10 Global Compliance Concerns for 2026",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYWxvS1B5U3FXUThwY0l3MjZmc2lXUVYyUkJ6RlRRbFpTbTlWVjZoQ2QxemdFTklDenU3SF85SHhEVi1mNWhQUjFacmNjdFVrenJ6cUJ5NWVmY0xXTk53dDJYRWZEdkRHVHk3M2VKMlI5RERpc0JWUnpMbmUtSnZoNXJvTkxzM0E?oc=5",
         "pubDate": "Wed, 10 Dec 2025 08:00:00 GMT",
         "source": "Thomson Reuters"
+      },
+      {
+        "title": "DOJ’s New Guidance Document: Is it Time to Re–evaluate your Corporate Compliance Programme?",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTE5aLXRPelc0S2Q4UmUxMFM2bGJlcGhfNEw2bWtoQ2VWMDRZMlVvUUNIaWt3MXpIWUxUTlZDeVFkX1FuRlhjMVhrWnFTSVNVQ3FrNDFKX0pXeUROUVRFZXNVMjdCdXJvS1VyV1lVN0EzVl9GLUJqbGx4SklJYU1SaWJPVHVJenFrUjVqLVdCT09JZDE2N2ZEYlRxTEp3cG02cVZqSzdB?oc=5",
+        "pubDate": "Tue, 28 May 2019 07:00:00 GMT",
+        "source": "Cyril Amarchand Mangaldas"
       },
       {
         "title": "Dentons boosts legal compliance governance investigations and ethics practice in South Africa",
@@ -83,28 +83,22 @@
         "source": "Nasscom"
       },
       {
+        "title": "AssetCues Launches AI-Powered Asset Capitalization Software to Help Enterprises Automate Capex-to-Asset Workflows",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTlgza3lUWk1zdklVRXhGdi14MDcwRElnaDVUU3E4cHVxTEk3M2VJa2xNNmtHUUF6SzQ3bmlPd1cxVmF5cTNXT3doMTN4QjV4VVh1ai1mMGlIMFN3WjZ6akUzV2VDUGxjRWpoSTgxZDN3ZzgxWGxvUy1XMlhpelB5M2JrVDduNmVuZkk5b3EyTHoxQV9OekxjWWtEYUJKdjZCdkxfX2cyaWJlcHFnSjNEa20tNjFaYjFsR3daM3d1U3dqV00xS21scTVjclZqOXB5eVBYMy1YbjlTSzM5dFBCSG5ndVdhdGlmMkhlV09n0gHyAUFVX3lxTE1UWERlS2NWSHo5d19MN214WnZ3ZVhyRmR6MVQ1UzV4djJIMm5KY2lHaTktRTc1Mlc2azlvLVdVOWVvMDl5a1Ewd0ZhcVFIYWc2V3RIUzBFcHZQRHF0N2ExNm54Z2JNQjhoZzRVMVdvX1pQVWdHX2VveWNOQjZMT1FiQ1JKU0dyd2hZMmI2LVJsT2QwYmRoNEtuX2ozSHpJTzRLaEtRSUpXQWhIZnUtVUJhaF9HRGtqalh3TFFMS3huUFNQZktacUZXVlZ1c0dzalNzOXJDb2thQkwyS2JJNFkwNHZteVo0bllDQTBJU0t4YVVn?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 08:42:42 GMT",
+        "source": "The Tribune"
+      },
+      {
         "title": "Jio and Accenture bet $480 million on AI-powered enterprise automation",
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWZrc3FjY2E3ek94d2ZlNmxTeGpMOThnbXpTSllHNmx1Ml9COHIxbDZBUzA0MnhKSVZpdmhTOHFHTEFLTmdwOXFkX21tRk44NUxGWnhSUjVZdjdjVk9wQWNTa3hRMnE0eENoR25hbFFGQUcwUnZ5UHBWS2NZUXg4WEtSQ0RtOFJEV0R2TUp3ejFkcm5pS0IycEo0R1Z5VzZ3cmpmZ1VR?oc=5",
         "pubDate": "Thu, 03 Dec 2026 04:35:41 GMT",
         "source": "Indian Television Dot Com"
       },
       {
-        "title": "Rebel Tech Labs Enters Commercialization Phase with Sovereign AI and Enterprise Intelligence Portfolio",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT0lUaGV6TzZ0NEpKTTdwMVRHV1ZZY0pKeHY1YzlLNmF1cW5oRWdNbERwa2h5Z2xlTzVNZnh1QS16NkxkeVhIQkMtT05Id3d4cXFSaFZqWndpU2x3ZkZXd0FiMUZfSzBOeG11eExPOHJyNjJITi1VMVNWdmdldDk4VVZReU1XcVZyZlhkVEM3X29oSXVaS1ZsR1ZLV3FhQlJTZmEzVzJnNjhJRlBUVUdWS3ZqZE5vYS1NX1dGVEdaczZCRFl2R2p6ZnU4MkRfOFVSQ2U0UGllTm4tTTd3NEVMMF9ZRQ?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 05:46:00 GMT",
-        "source": "EIN Presswire"
-      },
-      {
-        "title": "Enterprise automation at ATD: Oracle consolidation cuts costs",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSThzdWdqaTZPRVR0My1wLVc2U0hSWUFjTDBzV3IyRHdCaUtEOHpua3I2MFZIdXZOLTl2dGsxUFlYRE56SWpRNDJHVWktSGIzSjdDY2ZfUVBZNUR3YTQwVEpUWXNtcmJWUmZoZnhtOFZSVjRnOU1zajd3UHBGTHF5M20tWlR3MHh3a3NYcklmSDV1MG53S3VnSTVhbExlYzhGLXJqQzV4bl9vMnF2?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 19:03:00 GMT",
-        "source": "SiliconANGLE"
-      },
-      {
-        "title": "From automation to autonomy: Why enterprises are embracing agentic AI",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkxSYTBEWGxRdFlUck16Y2JpcC02d3BfaHB0ZGtPX2RzbzhELWx4V2pWRWpadGNfNVU1VnY5RVd0cVZjc1hPLXFNcF9IOUdKVU9VLVJSanE0a0xPY3ZPNGdTeUlrWUd6aUMyemg3VUpkQkEzY0JUNDBqT2dzTWlXZTJjX0lwZ2ptaDFrQ1pIZmNrZ3VLcVQ1Ri1mekU1NHhWbkwwZg?oc=5",
-        "pubDate": "Mon, 19 Oct 2026 23:43:29 GMT",
-        "source": "Atos"
+        "title": "Rebel Tech Labs Enters Commercialization Phase with Sovereign AI and Enterprise Intelligence Portfolio - The Herald-Times",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNN25Ed2tTanFEd1NWd0dmQ2NiZjdXRDhkQlpTYk5sa0RGSHNpcjJBMm1mNkVtXzNyc2ZKVEN5ODdabGlOdGh4M0FseWdYMndScy1mUUpYaTNZSmYyMkx3cEJZSGphRlhneGMzTlNvZU81V0dDUXpxTWxlQmo2WGw1djFDZ09hUDZfMXN2b3Jta0IyWjU2anp6YzdXcnZvTXJUc0tNRzZqa3FhbENOREVHQXFxOVozcTFGY0RUU1pIR19iM1RFVWt6eDNuczdENXExM2F0SjJIVEFPOFNscW5kbWxkcjBPNjI2dnVuaVdjbGhTOGktOFdJ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 06:33:07 GMT",
+        "source": "The Herald-Times"
       },
       {
         "title": "Zoom Focuses on AI-Driven Automation Amid Enterprise Growth",
@@ -113,10 +107,28 @@
         "source": "PYMNTS.com"
       },
       {
+        "title": "From automation to autonomy: Why enterprises are embracing agentic AI",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkxSYTBEWGxRdFlUck16Y2JpcC02d3BfaHB0ZGtPX2RzbzhELWx4V2pWRWpadGNfNVU1VnY5RVd0cVZjc1hPLXFNcF9IOUdKVU9VLVJSanE0a0xPY3ZPNGdTeUlrWUd6aUMyemg3VUpkQkEzY0JUNDBqT2dzTWlXZTJjX0lwZ2ptaDFrQ1pIZmNrZ3VLcVQ1Ri1mekU1NHhWbkwwZg?oc=5",
+        "pubDate": "Mon, 19 Oct 2026 23:43:29 GMT",
+        "source": "Atos"
+      },
+      {
+        "title": "Enterprise automation at ATD: Oracle consolidation cuts costs",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSThzdWdqaTZPRVR0My1wLVc2U0hSWUFjTDBzV3IyRHdCaUtEOHpua3I2MFZIdXZOLTl2dGsxUFlYRE56SWpRNDJHVWktSGIzSjdDY2ZfUVBZNUR3YTQwVEpUWXNtcmJWUmZoZnhtOFZSVjRnOU1zajd3UHBGTHF5M20tWlR3MHh3a3NYcklmSDV1MG53S3VnSTVhbExlYzhGLXJqQzV4bl9vMnF2?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 19:03:00 GMT",
+        "source": "SiliconANGLE"
+      },
+      {
         "title": "The AI Enterprise Performance Gap: Turning AI Investment Into Business Value",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1M0QVBCdG8zZ1g4Y1FTZTE5VGVZQnlYRmVDSEdrVmZENG1NUmJwNEhVaTZ0WTd0c1VXOXh4Q1dpVWlNbG92X1JaQUkzUU5BOTc4cVZGSG9CY2pJSHpUR3pqbXJCTjFCOHh6ZGdRcnMwOVp2MXRzSl9RY2I3U0haLQ?oc=5",
         "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
         "source": "The Hackett Group"
+      },
+      {
+        "title": "ServiceNow unveils new AI tools to speed enterprise automation",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVlHVGRwWXNVbXFQczEzY0NvTmFSQ29tU1M3dTQ4SlFJUk91ejcxWWY1Q0R6U1BiUlR3LXpWVXYwY0VHRy1LS2pzNXhrLU9OSnJWTnVHdTVmSmMwVFgyTHF5QW9RTmFWdnBMcEZlZVFoZ0huUk9COFI1UTAtM1JZTTlzZUZsWVJRb1lkSTFPU25MSzdXQnpGSHNSejZ2TnUxVjEyZGVRQ2NmektfOGNYVFdoUk83Zmw4SDJLN3dENGZ1OXRSdVBTTlZJdGw5V3JScUp4Sk52OEVnQdIB3wFBVV95cUxPbU13Sl83UHl2VjhMVE1TaWxxVHhXd2pvR0hrQjdRbTJBaUVISnloNjVSSHZkLVUydDhaQXhzU2pSMEhxeTVTenZpcVF5anVnYXh1ZWZDdERSbllOczl6Y3oxY0lYRHduT19LYXJtVWNnWkxfUHJzdk9xNTNuckZvR3Bydkl5WUZyX3JZNnhLSHRoaXVpRUplRDVYN3hhZ2NZTjh4ckpOeUlBWE1OZENDV1VMektMY08waTdQa3pQX1BxMU1LRjZPWlVfckNwdnBWN0d4bFlNUW83OVJuckln?oc=5",
+        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
+        "source": "ET CIO"
       },
       {
         "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications",
@@ -135,32 +147,20 @@
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUUZQeHJYUE1hWDlMcFQ1QzN6SDFWYmNxVC1ubWVSUWhJZVdTeTg1X3RFSmxTTnJwVDNVQjFaTms3SXJ3endJUm9JRkttUk9hT0c4UzhDWi1uQWluUlplSjh0RHJYVzBodWlrQ0dZXzBtZ0xQZ3FCQlhqX3NXQWhoTFh1dVJ0Z0JpNjdSaks0VnV5dzFST045N2VycWViYTlneG5zNkdTb3Y5aThKTjdQbDZVZ0kxal9wTEJwUEJybllaam8?oc=5",
         "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
         "source": "IBM"
-      },
-      {
-        "title": "ServiceNow unveils new AI tools to speed enterprise automation",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVlHVGRwWXNVbXFQczEzY0NvTmFSQ29tU1M3dTQ4SlFJUk91ejcxWWY1Q0R6U1BiUlR3LXpWVXYwY0VHRy1LS2pzNXhrLU9OSnJWTnVHdTVmSmMwVFgyTHF5QW9RTmFWdnBMcEZlZVFoZ0huUk9COFI1UTAtM1JZTTlzZUZsWVJRb1lkSTFPU25MSzdXQnpGSHNSejZ2TnUxVjEyZGVRQ2NmektfOGNYVFdoUk83Zmw4SDJLN3dENGZ1OXRSdVBTTlZJdGw5V3JScUp4Sk52OEVnQdIB3wFBVV95cUxPbU13Sl83UHl2VjhMVE1TaWxxVHhXd2pvR0hrQjdRbTJBaUVISnloNjVSSHZkLVUydDhaQXhzU2pSMEhxeTVTenZpcVF5anVnYXh1ZWZDdERSbllOczl6Y3oxY0lYRHduT19LYXJtVWNnWkxfUHJzdk9xNTNuckZvR3Bydkl5WUZyX3JZNnhLSHRoaXVpRUplRDVYN3hhZ2NZTjh4ckpOeUlBWE1OZENDV1VMektMY08waTdQa3pQX1BxMU1LRjZPWlVfckNwdnBWN0d4bFlNUW83OVJuckln?oc=5",
-        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
-        "source": "ET CIO"
-      },
-      {
-        "title": "Artificial intelligence in action: how AI agents are transforming businesses, public administrations and strategic sectors",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWnFsQU5oNkJrSzl5d0p1WDFvQWJkdE53TmlJd0pOX2FWYjhxbzN4cHZka2xZZjVSd1BXd01aOXY4d1ZoTDJhRDd5bk1abHFiSGtsLUdGYmlBUUlLMUp2ZTE5eVhXenBXS1QxU2hadldxTDJ6bjhVTkprUTZ5amtqZWxQODJhbEpaRHpoS3ItRlM?oc=5",
-        "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT",
-        "source": "Telefónica"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
+      {
+        "title": "SEBI and RBI working together on corporate bond index derivatives to deepen debt market: Tuhin Kanta Pandey",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPakpHS3NXVjZ0Qm5kRFU4TGlKdFJMUllZTXItV2ZnTXJDQ0oxcHBnbEF6eF9kYm95cHBaYXphWktTaDRZZzgtOVdpWi1pYTBCVlZzbnlBaXJvUXI4TUR0S2JMUV9xdlNtSTA0dE5TTzkwUElTUnhNb2JndUVRQjRCaVlZclRVcGRnNHdIcmpQMlJUMXdWeTFVVkszN0JLVmRHaWZsZU5NeXh6dTR1QnBnZ2xPMnJRYzVHZ3BxbTUyVS1YcHc3VXRuQVF2U1lRQ3M3NS1fdXQ4dkFpMDlXRGJUc1BSZHljenl0aEY2R3NOcEZjejZmX0HSAfsBQVVfeXFMUHhyYlNJcVdSRWY1MXdCc0RsVjlkbEdxdm41blJYZEtFczRVU0MyRzI0UGNGcm5SNXNQUXhWLXNRQmI1Q2pkMlZoNnVpcnpVcUZBVjRJWmFUU3FENG12QjNVMnlGaUNpNXRDUEVXei1BeVJmMHExUnExd2JibVRpcFdpSjBIcFhMTnpDQWlIaV84dTNDYjFvOEtVV3gxMzRpeWxsSnl4Nkt2Q29WNnVHelV1UDNkNFVHZDM3dmcyZVRHbWFJRUJENUFCcS12a3kxZHZYbjQ1b05wbkhuZFQwT1ZwcWdXUkJZSUtMeDNKMTRuN1YzRzhIOVJ6cTA?oc=5",
+        "pubDate": "Tue, 17 Nov 2026 15:51:36 GMT",
+        "source": "bfsi.economictimes.indiatimes.com"
+      },
       {
         "title": "SEBI, RBI Plan Corporate Bond Index Derivatives",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNU40dmRzRzVYZkU5TUVVNVZnSkJ6dzdtalNaend4U0RkTGVraHZPU2gxcW44QVY0eUZsZkhSVE9HQVRtR25ONlNHUzhsWEZDWFplOXJNbWRjYWgwRnJuMEo2MHFwLTZvYTg0MXNyc1VFR3plMW5DQlVBZlFsMXdSellveUJscUNPQXhxSQ?oc=5",
         "pubDate": "Tue, 09 Jun 2026 07:00:00 GMT",
         "source": "Kotak Neo"
-      },
-      {
-        "title": "SEBI and RBI working together on corporate bond index derivatives to deepen debt market: Tuhin Kanta Pandey",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRF94a3IybGFoUWo5WFdHSENjOWtkMWl2Mkk4YlN4S2tBc0lvdmNDRnZUVE1JNFhQTHZxRzNyZThvWkhxV29UbEVuaTlwNE5acnlkS29VMHE1Uk9BZ0l5YUp6OTA1T3A5YUFJQjZSR3p6S0NiV0pNNzNueVhSUEVlaEVILURYblA3dW1xa0FLRmZhSGxkdEIxRGI3Zzl6ZHdXOUVSSTZSaU12T3YzWU5PMmlYUG5oRy1udkthOFhKTURTSmVzcER5ckRMMEdINXd5ejVMTlhLNGt2VWFxX0w3VVpuUThKd25BUEVkcjRNUkVEXzU1V05qZ0MzZUZOdlZ60gH7AUFVX3lxTFB4cmJTSXFXUkVmNTF3QnNEbFY5ZGxHcXZuNW5SWGRLRXM0VVNDMkcyNFBjRnJuUjVzUFF4Vi1zUUJiNUNqZDJWaDZ1aXJ6VXFGQVY0SVphVFNxRDRtdkIzVTJ5RmlDaTV0Q1BFV3otQXlSZjBxMVJxMXdiYm1UaXBXaUowSHBYTE56Q0FpSGlfOHUzQ2IxbzhLVVd4MTM0aXlsbEp5eDZLdkNvVjZ1R3pVdVAzZDRVR2QzN3ZnMmVUR21hSUVCRDVBQnEtdmt5MWR2WG40NW9OcG5IbmRUME9WcHFnV1JCWUlLTHgzSjE0bjdWM0c4SDlSenEw?oc=5",
-        "pubDate": "Tue, 09 Jun 2026 07:00:00 GMT",
-        "source": "bfsi.economictimes.indiatimes.com"
       },
       {
         "title": "Listing rules on corporate governance to prevail over RBI’s for listed banks, clarifies SEBI",
@@ -199,12 +199,6 @@
         "source": "OneBullEx"
       },
       {
-        "title": "ETLegalWorld webinar on workforce security amid DPDPA, RBI, SEBI norms",
-        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNaXhKS0lMTllpZjIzX0J2WGFBMERkWUhNeDc5X3lBQWtFOElRdUdVemtkM2hvQ3VKd1ZRcmpwZ3NzXzdGdkc5ZUdzcnU1Z0EzaTJXeWJJWXlFX1hLOFFKQW56YVdqR0tFbUhPRWR3dGlTYlVMY0x2ZXRNdGZrVVpkRk5MdkF5MnJhRzBXX2J2dnBHSFZuMGtXTWdsNUdZYjRmdVEyZndwcUFxS1dzVDE2WFc5LTRfRm1GVFB5Vkg0M3ZybHpaaTJZMFFrRHJjeGFJWW4wcUUydnFxM1JoMFZRa0tUZzM3VnBpSkRjdzh1TVNYeVJrMllYZGc2ckvSAYICQVVfeXFMTlNsMGM1aVF0WkVBYlFEMVA4SEltNEtvMmptYTY3R3JkNlJ4MzRqclVVaWV5S3VmMGwwaVZKY0FBZk5JVDgtenpELURJUlBmUGlSOENRRGlhMW9hQXhWT1BKZG92NWJ6bFkwbS1WakpRZUdvak9JcDdpS3VXelhwcWlNNG1nUWdrVkZjQXFaZXVmOGZaYUN3My1xTUV5VEY3OGZLLTJqM1h0NUU0WWxvV0F3a2I0amhiMGtQWkU0VHpVU3FXSDc0a3hNS1ROa2RGaTNGNzFJYmJvOGtSaEZOR2tZeGw1TWNSNTVQLVVJR1dGTFN4LUhZZzJERVhwQ0JIU3JB?oc=5",
-        "pubDate": "Tue, 14 Jul 2026 07:00:00 GMT",
-        "source": "ETLegalWorld"
-      },
-      {
         "title": "SEBI Chief Confirms RBI Awareness of HDFC Bank Events Amid Leadership Changes",
         "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc2dWLVp5aXozWXB5Z0dhWHp5eU5laVVzMkw5VnE5ZE92UGYyWEtXck16Yk4wV3B5bTZfZGdITkxBVmt1X0llaXhLS0t0UTh0YjJBR1ByTHhuTURBNG12RXNrZHdMejBKOURzRjhZcjBRUjRWUm9rTXpqN0dYU2tYVFROWnJDWDBXeXJFRUIycmZ3R1Fjc3J3TXZMZjhmR2RkcXdLQkExWk5XZVpWb3kyWjgxYWotODlUbUUtTVFNOGJjNjEwQldRajRHNWFsb3RMQl9RdHlJQURHUUVmRmN3ZWQ5ZWw0ak5mUzVabUJR?oc=5",
         "pubDate": "Wed, 18 Mar 2026 07:00:00 GMT",
@@ -221,6 +215,12 @@
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY0pjRW5MSGxITGt6MG5jQmdaQnVuMFhyNUFWbENzRUc4cEdiZk9iZ29qM3h0X0p3aDRvWWF1Rnl3LUkweXQzZ3ZCMzlBUmluRmxaeEpXMkt2enNZVVRCVk9yamd4cjNTX1hhYTFlQUZaaE1oYlBfUEdrdmI0LUJLT1FhM1I?oc=5",
         "pubDate": "Thu, 11 Sep 2025 07:00:00 GMT",
         "source": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "title": "The role of regulatory bodies in India's financial sector: Wha...",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGh5RnVJTnlhYlRQaGRxemF0SkdUZS0zcENPWHRCbkNXZUZKaHJNNGtjS3RSbXdXV0NHY0RmdGpiLW9IcUxYM0R1ZTRYRU9Ibi1JT3FyWnhmVzFKSWp4bFIxaFRSQTBCQXN3M2I4VTd6WHZTZlNORzVWZFgxTHhJNEIzU1N6bHMwcW0zRmxjVHZKTzNMNXR0MUVLVzNvcE1SYkp1cEF6QWtvcVZrc0Vwck5ETTN3bWJKR1BOdXNn?oc=5",
+        "pubDate": "Thu, 12 Jun 2025 07:00:00 GMT",
+        "source": "Invest India"
       }
     ],
     "data+privacy+GDPR+cybersecurity": [
@@ -249,16 +249,16 @@
         "source": "IAPP"
       },
       {
-        "title": "Strengthening Data Protection Resilience Against Geopolitical Threats: A Call to Action",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOU15emRuUmpQeDMxSEZLX1UwY0pvX3JPbFNwcGRmclQ3T3hOZGZ0ZHE4X3o4MU8tWEs2QTh4d0t0MWN5TVc0amxqTmtVd1h1R1Fya3g0RmJXMXVNZHdVbFhMZEQ0LVNjY2lMdm4waHZsZGxsNDg0dmlKaFVTNnE1U1Y2UGs1SE85Nmg4U2hwMUlQNmFYQW14aW96Yzl5dw?oc=5",
-        "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
-        "source": "Verfassungsblog"
-      },
-      {
         "title": "Data Economy, Privacy and Cybersecurity Newsletter - October 2026",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTldVQk1EeVV1X3J6WTQxcGs3cGFJV0FwbDd0Tm9JM190bDI1aC14SlR2ZHFjdDVBLTVLb1N0Snh5cmdUQ3hyTkNUOU5yVEdzV3JPUmFScUVzQjRmZV9tVjlvRGZERHBmYnFFN0xmN001VDdNVVFfRkdhMFhVMi1sbi1TX0xVZlZ4NHVnd2c4Wml6TmNXZEpXeHBuOElBS1E?oc=5",
         "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
         "source": "Garrigues"
+      },
+      {
+        "title": "Strengthening Data Protection Resilience Against Geopolitical Threats: A Call to Action",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOU15emRuUmpQeDMxSEZLX1UwY0pvX3JPbFNwcGRmclQ3T3hOZGZ0ZHE4X3o4MU8tWEs2QTh4d0t0MWN5TVc0amxqTmtVd1h1R1Fya3g0RmJXMXVNZHdVbFhMZEQ0LVNjY2lMdm4waHZsZGxsNDg0dmlKaFVTNnE1U1Y2UGs1SE85Nmg4U2hwMUlQNmFYQW14aW96Yzl5dw?oc=5",
+        "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
+        "source": "Verfassungsblog"
       },
       {
         "title": "Cyber Security And Data Protection: Two Sides Of The Same Coin",
@@ -279,22 +279,22 @@
         "source": "Stephenson Harwood"
       },
       {
-        "title": "10 Best GDPR Compliance Security Companies – 2026",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94dk1lamdyVWUtYzFPTzFLWG5mbjJ4MDBxcnBTVUFITmV1WVNPN2hVZG0tekV1SmQyUUlUbXVtUVE4YnJ0d2l2RDRRakFPSVFRZkhLWTUxc21uUFJqUVNfNjN4NnNxQQ?oc=5",
-        "pubDate": "Wed, 14 Jan 2026 08:00:00 GMT",
-        "source": "CyberSecurityNews"
-      },
-      {
         "title": "What to Watch in 2026: Key EU Privacy & Cybersecurity Developments",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWHg5cTU3c0txdmhXeU9TS0owdEVmRDFXY0Rlc0h6T3dTaTFXTU0zTWFEOG9penpOVGhTUjNMVk5MWGhTUDZNMDY3d0pKQlVwRThGUV9HOHBWSndOdGdDblZBMHFUaE54ZzZrUzdjd1M3dzRTM0Nta0hmRGRWR3ZQeldmVEV5Z3pld0UyX250dWZxTU5iZll2ODY4cWUyNGRnSjJmTm9SN29Kcnlwck9HNQ?oc=5",
         "pubDate": "Tue, 27 Jan 2026 08:00:00 GMT",
         "source": "Inside Privacy"
       },
       {
-        "title": "Web privacy in 2026, your GDPR rights and how to actually protect yourself",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3JzYkJMMEpZTGJCOHV6T3VoNm1feXpEV2hDYWx1YzRuZTE4UGVidU9xN1FFdXdFSS1XTGY4RENHRkVCM1RMOXVsRkEwTzRLeFBTU1l6S3RRZjB6VjRtNjJQd3VyMTF1a2xYOWVFZUJ1alh6aGZFZmNqOGFNMXRuYldTTUU?oc=5",
-        "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT",
-        "source": "Pasquale Pillitteri"
+        "title": "Spain fines 23andMe nearly $3 million for cybersecurity failings enabling 2023 hack",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSWxzT3kxWHp1Y2RYRS1Nb2FEeDF2UnpzTG9zVmVNV1phcENyZDlGUEZXaVl1dFphVmhmeUs3dEx6UFlXVkVGSXB6dmZrMzVmMUNHRzhYcDA3NDQ3QjhSdUtLSjFLTkdPY0dyVGs3TDJlbi0wYlBCSEdISlIzZjR2ZlhmZDlLQ2s?oc=5",
+        "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
+        "source": "The Record from Recorded Future News"
+      },
+      {
+        "title": "The ‘right to be forgotten’ on search engines: guidelines from EU data protection authorities",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYng0WFpMb2FjOS01YzdBUURuV3pBeFdHOFBRc1dpXzhkSWd0dFFuOTdzNDBHclVMS1dRSGJDTlVVUUFnSTY0Y1FVOHFEekQ1Uk4tOG9oQ0tpNldPRXhPaDJnQjl0WFlFOGV3VWhQajVhR080ZWt4T2w1U2U5aUh4VWhuR1h5S0NSMW9aQjhIZ1FhMUZDMEFmb0tmc2Q1d0J1cHc0dC1OWDZ6Z21Qd0ZKbXBmcDc0bWJ0UVRwM0U3Yw?oc=5",
+        "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
+        "source": "Il Sole 24 ORE"
       }
     ]
   }
