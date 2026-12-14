@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:44:14.086Z",
+  "generatedAt": "2026-12-14T07:55:00.232Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -13,6 +13,12 @@
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU3FtcTVGQkx4NUFTRHBOWUFyYUZlU1Y1RmZSQ3hwbEtodFZLMzJTNkVOOF80Rm9JaFFkWS1UTkowR3kwNEZRSVFPbG9aR18tT3phV05jc1gwNW5UUVZET280OERyc1J0MzNJaXR6THRFc2pTUEJ4SllWMWkxaGNTb09xS21hak1yNkprVjZIaDZHcHNxQmpDVzVVU0VxSDFDQml0VGxUSlBtMnZIOXNzQ1ozbVVKc2pxNFFkU1V4LUgtcE1uYnZFbU5mZzQ1MjczVm9qMVpn?oc=5",
         "pubDate": "Thu, 25 Jun 2026 23:49:37 GMT",
         "source": "Winston Taylor"
+      },
+      {
+        "title": "New Fraud Division Flexes Might in Latest Enforcement Policy, Law360 – News",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNckZmZVVKWmdETUxpc3FCaGlVUUxYcnpHaDh6Y3dha1lDYzNoOTRPdDVoX2VhNG5qZ29vNVV4eExYX3ZwcjlRMXFVV2ZyTWJpY2VwSXhDQVFoWjlRYWNCQmhuRmJlLTRVdzBZbXI2Y3RGdFJUWHZ3d3hEQzkyb2xXeWdPQ2xHLWNYc0hIdF93Q2tBVGtwZGFOc1pwTEFDYnJQZVRoRHQ1MXVaaVAz?oc=5",
+        "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT",
+        "source": "Morgan Lewis"
       },
       {
         "title": "Anne Murray and Guy Singer join in white collar & government investigations practice",
@@ -67,15 +73,15 @@
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTE5aLXRPelc0S2Q4UmUxMFM2bGJlcGhfNEw2bWtoQ2VWMDRZMlVvUUNIaWt3MXpIWUxUTlZDeVFkX1FuRlhjMVhrWnFTSVNVQ3FrNDFKX0pXeUROUVRFZXNVMjdCdXJvS1VyV1lVN0EzVl9GLUJqbGx4SklJYU1SaWJPVHVJenFrUjVqLVdCT09JZDE2N2ZEYlRxTEp3cG02cVZqSzdB?oc=5",
         "pubDate": "Tue, 28 May 2019 07:00:00 GMT",
         "source": "Cyril Amarchand Mangaldas"
-      },
-      {
-        "title": "Dentons boosts legal compliance governance investigations and ethics practice in South Africa",
-        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcjNEYnk1ZEFENEJwZHFhNVZyZXpseUFTTXduMnJxOUQ2cElRWHZJYlN1eVVvMW05QlBnVTMwNExHTjFTOW5FcU5mRFg1Q1Y2VmtzOGZjbkY3Nm5YTkFnV1luekN5eWRnakk0UlR5Qnpid21UWW9uRUtobWxPVFNHOE9CMVl4UFJCa052clh5MjNrOUw5UE1NZ2FmVkcwakhCQVdCWktOZUsxSmlKLUpReHQ3X1BqWmlaelEwM2RXUjY0SVpKeWVzanNkbG83ZEFlcnpNR1pwZ21VajJVblR1bzRNZGFnLXdNa185dVktYlFZcHdOM1ZtOGZ6dHFHcFlCaTZ0U2VPMHE?oc=5",
-        "pubDate": "Fri, 12 Sep 2025 07:00:00 GMT",
-        "source": "Dentons"
       }
     ],
     "artificial+intelligence+enterprise+automation": [
+      {
+        "title": "AI agents, bigger ambitions: How UiPath plans to transform the future of business in the Middle East",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT0MybnBxR2hvMlRoVDg5dHQzcHNJTThmY05VYTdGTXExZ1FWLW9RWGdRSXZKeUZKbWVlQmQ3bXVBRGlua1pzTUNMTFVJUnpHeFR4dFlMNzlicGFPNlhNOXNPbzVoTXhnMW53T0tuZ3h3U0ZndzlvdkhTOWdMUHVSbmNXcU1FcmdrS1hvd2FJRVNZZ1ozSDZJUTBVbEltaTVZVGVycV9ZR2I1Q2s0Nk5GWkVmRmpXcjJrOWJnbkJFakdGb2w2UlFyb20yZlNUVzlpRnhWYkRoZG42cS1IelIwTS1YclBXVy1lZTZoVw?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 06:00:34 GMT",
+        "source": "Gulf Business"
+      },
       {
         "title": "AI Agents vs Traditional Automation: What Enterprises Need to Know",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHkyU3pQeEItcXduV0FQLTlIMWtlQW82WmlSbDNYYmZSeVd3U01NVTdMUnI4TmxNYy1Gd1lvLVdXaEFSMVFyTHNzSDJCbDNaRndnaVgzaTBlN3djQUFxcDZwZEZEVU55X2FLZzZIVkliSm91Q1o0X2oxUEJ2cmdEVEpSYi1GNEZyVFdCZjFSVzJaS0hkOHlGZnlNa2lDajRSZVhRa0Vka285UQ?oc=5",
@@ -87,6 +93,12 @@
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWFWVnZyVzMzYVd1R3ozNjZsVkdFaHp4TlV0LUtCZExESVpsY1c4bm4xV0xFcGMzWFZFWkk0NE9OQ0lqeXJMdGp4SHNhRzUtYU9MUGtoN1pQc0JLS243d2xTbHZoUnpNN0t5ZGplM3dhYU1DTWtCT2s3RG1KTE92S2dJeU80X09RbnlFNFY5QndMdWZfUHRKU1J4SFZLMElnN29oLS1IODdDRmVuQndMVw?oc=5",
         "pubDate": "Thu, 10 Dec 2026 09:09:42 GMT",
         "source": "InfoWorld"
+      },
+      {
+        "title": "Google Expands Gemini Agent Globally With Enterprise AI Automation And New Model Integrations",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3dOMGhLekJTUmQ0N2sycVhXb1F2VFQ2YUlaSFFueW9LQUJkR0Y0LUd0SFZvSTliWS1ZRnRCaEltdjdwcWlJWTVNU3N2d1JvcU90d3FMMjFZalBnOUNYMEl3NE1EVWYyTFI5QVRLd2pPS3prOVRDcEQ2U3VScGE4Mnp6SW5TazlaMnUteFdzWXZFVTNnQmliMkN6MnBFNGxWbThvdUtkSDAyZHloYVh1WDRRQQ?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 02:37:47 GMT",
+        "source": "Pulse 2.0"
       },
       {
         "title": "Trustworthy and efficient generative AI and large language models for business process automation: a critical review",
@@ -101,28 +113,22 @@
         "source": "SiliconANGLE"
       },
       {
-        "title": "Zoom Focuses on AI-Driven Automation Amid Enterprise Growth",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc0lzVnFITkVjempRWGttVi1XSE4zbEtjb0llUzJBVW5YWEZjcHE4S0ZmbS1UcG50d0RVaGZBa05qa2YtdWJyQmhQSWVXOEFDbzU5OE05VjVfVFd2OXlfMjFZMFYwTGFzSWJhTFB4YTBzTHVwLVAyTVRwVjBqZEdjWDc4VFg5TDlwWDBEM0JxM2llMGVZRXZiME1jald0QQ?oc=5",
-        "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
-        "source": "PYMNTS.com"
-      },
-      {
         "title": "From automation to autonomy: Why enterprises are embracing agentic AI",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkxSYTBEWGxRdFlUck16Y2JpcC02d3BfaHB0ZGtPX2RzbzhELWx4V2pWRWpadGNfNVU1VnY5RVd0cVZjc1hPLXFNcF9IOUdKVU9VLVJSanE0a0xPY3ZPNGdTeUlrWUd6aUMyemg3VUpkQkEzY0JUNDBqT2dzTWlXZTJjX0lwZ2ptaDFrQ1pIZmNrZ3VLcVQ1Ri1mekU1NHhWbkwwZg?oc=5",
         "pubDate": "Mon, 19 Oct 2026 23:43:29 GMT",
         "source": "Atos"
       },
       {
+        "title": "Zoom Focuses on AI-Driven Automation Amid Enterprise Growth",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc0lzVnFITkVjempRWGttVi1XSE4zbEtjb0llUzJBVW5YWEZjcHE4S0ZmbS1UcG50d0RVaGZBa05qa2YtdWJyQmhQSWVXOEFDbzU5OE05VjVfVFd2OXlfMjFZMFYwTGFzSWJhTFB4YTBzTHVwLVAyTVRwVjBqZEdjWDc4VFg5TDlwWDBEM0JxM2llMGVZRXZiME1jald0QQ?oc=5",
+        "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+        "source": "PYMNTS.com"
+      },
+      {
         "title": "The AI Enterprise Performance Gap: Turning AI Investment Into Business Value",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1M0QVBCdG8zZ1g4Y1FTZTE5VGVZQnlYRmVDSEdrVmZENG1NUmJwNEhVaTZ0WTd0c1VXOXh4Q1dpVWlNbG92X1JaQUkzUU5BOTc4cVZGSG9CY2pJSHpUR3pqbXJCTjFCOHh6ZGdRcnMwOVp2MXRzSl9RY2I3U0haLQ?oc=5",
         "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
         "source": "The Hackett Group"
-      },
-      {
-        "title": "ServiceNow unveils new AI tools to speed enterprise automation",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVlHVGRwWXNVbXFQczEzY0NvTmFSQ29tU1M3dTQ4SlFJUk91ejcxWWY1Q0R6U1BiUlR3LXpWVXYwY0VHRy1LS2pzNXhrLU9OSnJWTnVHdTVmSmMwVFgyTHF5QW9RTmFWdnBMcEZlZVFoZ0huUk9COFI1UTAtM1JZTTlzZUZsWVJRb1lkSTFPU25MSzdXQnpGSHNSejZ2TnUxVjEyZGVRQ2NmektfOGNYVFdoUk83Zmw4SDJLN3dENGZ1OXRSdVBTTlZJdGw5V3JScUp4Sk52OEVnQdIB3wFBVV95cUxPbU13Sl83UHl2VjhMVE1TaWxxVHhXd2pvR0hrQjdRbTJBaUVISnloNjVSSHZkLVUydDhaQXhzU2pSMEhxeTVTenZpcVF5anVnYXh1ZWZDdERSbllOczl6Y3oxY0lYRHduT19LYXJtVWNnWkxfUHJzdk9xNTNuckZvR3Bydkl5WUZyX3JZNnhLSHRoaXVpRUplRDVYN3hhZ2NZTjh4ckpOeUlBWE1OZENDV1VMektMY08waTdQa3pQX1BxMU1LRjZPWlVfckNwdnBWN0d4bFlNUW83OVJuckln?oc=5",
-        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
-        "source": "ET CIO"
       },
       {
         "title": "Why IBM Ventures invested in Leena AI: Accelerating business outcomes with domain agents",
@@ -137,16 +143,10 @@
         "source": "DD News"
       },
       {
-        "title": "5 Real-World Applications of Agentic AI in Enterprise Automation",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSlBiWURXRUNKMFM5RDJub0Q5MFBra2lMLXBWNlVOY1R2WUVLQTg3QmU5QVB5NG1tanN0cmxpLUVhODNwTmZjLWN0QzNNc1cyQU5rTGRjTnhQWXU5aXhKMWF3a1gwbEtFU01BSzZHRExUVUJhc2dBZlBIMU1zTFZYMTZKaFJSdG90cFRETTJYTDNVZFFS?oc=5",
-        "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
-        "source": "KDnuggets"
-      },
-      {
-        "title": "Rebel Tech Labs Enters Commercialization Phase with Sovereign AI and Enterprise Intelligence Portfolio",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWWlEMmNCZmtfN2ZzX0R4eGhnbV9BZzJGMHVBd3dtRi03b0JsbHp5SFhCcElGVFFmMjVCajNESFlTa0VDSk12U2RJYnUxajBDYklJZ005Z0ZTeXdyOFc0dXMxQzRtQWVEWks3TDJLUFlhZ0JFenJrNEVHdG5jY0xieXcya2ZJMDE0LUlKSEs5SWJGSGpYYUlnSE1PNFhlMUdjMElNRXZiam5RbXRZeVcxT25qRHNrbm03M2g5bmNRRW5HTS1oYkN3U1VBOVVKQUdqaFlXdkZiQUFKbnRRdWtONlhZbHpRTVFxb29rS0NRWWo?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 06:30:15 GMT",
-        "source": "Florida Today"
+        "title": "ServiceNow unveils new AI tools to speed enterprise automation",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVlHVGRwWXNVbXFQczEzY0NvTmFSQ29tU1M3dTQ4SlFJUk91ejcxWWY1Q0R6U1BiUlR3LXpWVXYwY0VHRy1LS2pzNXhrLU9OSnJWTnVHdTVmSmMwVFgyTHF5QW9RTmFWdnBMcEZlZVFoZ0huUk9COFI1UTAtM1JZTTlzZUZsWVJRb1lkSTFPU25MSzdXQnpGSHNSejZ2TnUxVjEyZGVRQ2NmektfOGNYVFdoUk83Zmw4SDJLN3dENGZ1OXRSdVBTTlZJdGw5V3JScUp4Sk52OEVnQdIB3wFBVV95cUxPbU13Sl83UHl2VjhMVE1TaWxxVHhXd2pvR0hrQjdRbTJBaUVISnloNjVSSHZkLVUydDhaQXhzU2pSMEhxeTVTenZpcVF5anVnYXh1ZWZDdERSbllOczl6Y3oxY0lYRHduT19LYXJtVWNnWkxfUHJzdk9xNTNuckZvR3Bydkl5WUZyX3JZNnhLSHRoaXVpRUplRDVYN3hhZ2NZTjh4ckpOeUlBWE1OZENDV1VMektMY08waTdQa3pQX1BxMU1LRjZPWlVfckNwdnBWN0d4bFlNUW83OVJuckln?oc=5",
+        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
+        "source": "ET CIO"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
@@ -243,6 +243,18 @@
         "source": "Stephenson Harwood"
       },
       {
+        "title": "Top 12 data protection action items for global businesses",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ2xKakd1WVllSkhFeld4WVRBdGx6Z1BQRUdtdE1XQ1FJcnFaaHJ1WHd4b2xoNzBGZVZiem9fUzZnNHoxWDZxS0dqTmtzRU1ZMkNyY0RjMW50UllUNk9DdUxCVlVOOFM4Slp4enJZSmhtYVBKQ2tITDkzbUtoUk1HeHVPVGw2dEh0?oc=5",
+        "pubDate": "Mon, 11 May 2026 07:00:00 GMT",
+        "source": "IAPP"
+      },
+      {
+        "title": "Strengthening Data Protection Resilience Against Geopolitical Threats: A Call to Action",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOU15emRuUmpQeDMxSEZLX1UwY0pvX3JPbFNwcGRmclQ3T3hOZGZ0ZHE4X3o4MU8tWEs2QTh4d0t0MWN5TVc0amxqTmtVd1h1R1Fya3g0RmJXMXVNZHdVbFhMZEQ0LVNjY2lMdm4waHZsZGxsNDg0dmlKaFVTNnE1U1Y2UGs1SE85Nmg4U2hwMUlQNmFYQW14aW96Yzl5dw?oc=5",
+        "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
+        "source": "Verfassungsblog"
+      },
+      {
         "title": "Data Economy, Privacy and Cybersecurity Newsletter - October 2026",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTldVQk1EeVV1X3J6WTQxcGs3cGFJV0FwbDd0Tm9JM190bDI1aC14SlR2ZHFjdDVBLTVLb1N0Snh5cmdUQ3hyTkNUOU5yVEdzV3JPUmFScUVzQjRmZV9tVjlvRGZERHBmYnFFN0xmN001VDdNVVFfRkdhMFhVMi1sbi1TX0xVZlZ4NHVnd2c4Wml6TmNXZEpXeHBuOElBS1E?oc=5",
         "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
@@ -255,34 +267,16 @@
         "source": "Legal 500"
       },
       {
-        "title": "Strengthening Data Protection Resilience Against Geopolitical Threats: A Call to Action",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOU15emRuUmpQeDMxSEZLX1UwY0pvX3JPbFNwcGRmclQ3T3hOZGZ0ZHE4X3o4MU8tWEs2QTh4d0t0MWN5TVc0amxqTmtVd1h1R1Fya3g0RmJXMXVNZHdVbFhMZEQ0LVNjY2lMdm4waHZsZGxsNDg0dmlKaFVTNnE1U1Y2UGs1SE85Nmg4U2hwMUlQNmFYQW14aW96Yzl5dw?oc=5",
-        "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
-        "source": "Verfassungsblog"
-      },
-      {
         "title": "What Is GDPR?",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MNlhEb0xuTDdYRC02S3lWVHUxYUlGQnE2UTJzRzg1Vk9kVF9ITE9uM1F6NmVhWEhIbldJYWdZZWFkd1EyOC1LS3lXNW1nbFRXOHNDVlhuaWMydw?oc=5",
         "pubDate": "Sat, 27 Jun 2026 07:00:00 GMT",
         "source": "Coursera"
       },
       {
-        "title": "Spain fines 23andMe nearly $3 million for cybersecurity failings enabling 2023 hack",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSWxzT3kxWHp1Y2RYRS1Nb2FEeDF2UnpzTG9zVmVNV1phcENyZDlGUEZXaVl1dFphVmhmeUs3dEx6UFlXVkVGSXB6dmZrMzVmMUNHRzhYcDA3NDQ3QjhSdUtLSjFLTkdPY0dyVGs3TDJlbi0wYlBCSEdISlIzZjR2ZlhmZDlLQ2s?oc=5",
-        "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
-        "source": "The Record from Recorded Future News"
-      },
-      {
-        "title": "Google fined 403 million euros over location data",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3o3R0d1SW5WMzh3UzVnRmFieV9kbWt0Yi1MRVZ6X3RYaVI2NmNmS2htSDU3clRnRkRhZmtoS21rMDhtQnEwYXZ3bjg5SVZTMFFSWFRqWW0wTE9oVnNZdTFYMnVRX25aQXd3ZVl5aDVjM2xkenRQNG5UUzRzcUZtVjA4UDJIMUhFVEE?oc=5",
-        "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
-        "source": "Pasquale Pillitteri"
-      },
-      {
-        "title": "How cyber security builds trust",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85RDVRNVFKRzUyTUc0M0xxSy1BSnZXQUNXOVVKaXd2VFZZTkJhNDhoUWZKNUJUeV9XUlVXdE0xTEl1T0NVTGl6c29pM0xBbnlQWWpEZ0J4Y0xIM3h0TWJjRmpGSUFpbkFVZGRUMGlxXy1DYVdrUnZTeVljbUlLbGs?oc=5",
-        "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT",
-        "source": "Charity Digital"
+        "title": "WORLDWATCH: Data privacy and protection",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xcW8wNExsYTZjd3dadUZXa0dCQWNnd0xCaTJJSFNyY2p2QkU0OGQ1eEx3TTNxV2NmQ0pMSkFzaEc1cDBhdlMxZGxrdzRmN1c4czkyRXVEeGZjTkFEWndvWkhZb3F2ck5DTGZGRDJLd1BmX3puVTZiTjRXR0FNQQ?oc=5",
+        "pubDate": "Tue, 16 Jun 2026 14:55:08 GMT",
+        "source": "Financier Worldwide"
       },
       {
         "title": "Data and Cyber Update - June 2026",
@@ -291,10 +285,16 @@
         "source": "Stephenson Harwood"
       },
       {
-        "title": "AI/Cybersecurity Suggested Summer Reading 2026",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd2FXTVJZNFpCZ3ZuNFJsS1pIa3ZKS3dBbmRteDdXaVo3M2RjOVFIT2E0dWdsNXpzbHdFQTNxNXg5SUtQb0Y0aXpuR2l4RGJZNldORmM2TE15LUxPOU9ubWNQelpkUHdkWjJHdHBJNlhsbFpZWGhyS3M2N0dZRlEyLTd2TXE3SU9hWm9ONXgxYzdveHI1MVFXbWNHSHVJYjZIMmc?oc=5",
-        "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-        "source": "Skadden, Arps, Slate, Meagher & Flom"
+        "title": "GDPR set the tone for regulatory action — and the AI fine pushback to come",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEFOTlpodFFQY0pTQ2lkdE5jQXczeVZCZ29pODE1ZVlCOVN1VGVVX3dnMnNTbEdIVzhDemhTSUtpUjBuTTlSVXMwUkYyLTRoRkJOTDFzcnloNDhjQUR3a3FyUkNUeG5uRHdqMnl4M1JCclBpLUZUQ0lGUG15bWZpdFZIVURhX2Z3ZkY3eUlBUFdTUnVCQXZjOVpTXzJrZzlyVkFmRFJqbjJJbUROX0d4aEllV1FySE9VVHdR?oc=5",
+        "pubDate": "Fri, 29 May 2026 07:00:00 GMT",
+        "source": "csoonline.com"
+      },
+      {
+        "title": "What to Watch in 2026: Key EU Privacy & Cybersecurity Developments",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWHg5cTU3c0txdmhXeU9TS0owdEVmRDFXY0Rlc0h6T3dTaTFXTU0zTWFEOG9penpOVGhTUjNMVk5MWGhTUDZNMDY3d0pKQlVwRThGUV9HOHBWSndOdGdDblZBMHFUaE54ZzZrUzdjd1M3dzRTM0Nta0hmRGRWR3ZQeldmVEV5Z3pld0UyX250dWZxTU5iZll2ODY4cWUyNGRnSjJmTm9SN29Kcnlwck9HNQ?oc=5",
+        "pubDate": "Tue, 27 Jan 2026 08:00:00 GMT",
+        "source": "Inside Privacy"
       }
     ]
   }
