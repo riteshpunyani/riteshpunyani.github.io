@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:25:54.890Z",
+  "generatedAt": "2026-12-17T09:51:09.878Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -77,6 +77,12 @@
     ],
     "artificial+intelligence+enterprise+automation": [
       {
+        "title": "ServiceNow Launches AI Workflow Factory for Enterprise Automation",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTVRQzhrSXpCTXhrczBBVXpBbkUxZXo5cVkwUDdUXzVZNTRVd2pWSDdONENRR2Q2SldjZU5qNGsxUWlqemFXUG15RnVGancwM3lWZFpIR01rdEVxenFjeDVDQlVkcm1CU1hXRkJJTHhPR0FGRGs0WVgtVVRzZFl5LXpBdW9BSkRwdTdBNWM2eVAzM09HeWtkVFEycmVFYlk1S3dqSWUtMXQ0YnVOSWpqQmlzaVVSdw?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 09:16:33 GMT",
+        "source": "HPCwire"
+      },
+      {
         "title": "Melento Acquires OneCap to Strengthen Enterprise AI and Finance Automation.",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFhLWjQwYkdoTW1sVHJYMHZtT3FpSWQwT1RoZG1WOVlkeG9IZmp5Q1FKNThyRmZCS3laT0xYUjZQMi1TVFdCSDZTYml3UHFtbTVRZ0pYWFpCR2dzdEdsWFJORkxJdnJVVkYtZWEwYXViRnJSZUwyMjU4SWRWb09Rb3pGRnVZMmJnVEJYdDN5TVFvai04QmZhNFlYQlpmbU94MmNXRklrYnRCMlk?oc=5",
         "pubDate": "Wed, 16 Dec 2026 07:05:32 GMT",
@@ -137,16 +143,10 @@
         "source": "SiliconANGLE"
       },
       {
-        "title": "Why IBM Ventures invested in Leena AI: Accelerating business outcomes with domain agents",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUUZQeHJYUE1hWDlMcFQ1QzN6SDFWYmNxVC1ubWVSUWhJZVdTeTg1X3RFSmxTTnJwVDNVQjFaTms3SXJ3endJUm9JRkttUk9hT0c4UzhDWi1uQWluUlplSjh0RHJYVzBodWlrQ0dZXzBtZ0xQZ3FCQlhqX3NXQWhoTFh1dVJ0Z0JpNjdSaks0VnV5dzFST045N2VycWViYTlneG5zNkdTb3Y5aThKTjdQbDZVZ0kxal9wTEJwUEJybllaam8?oc=5",
-        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+        "title": "The digital workforce: Why the next competitive frontier isn’t AI—it’s how you operationalize it",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV0NTMnZZamkxazQ2eVp1Unhra3dhN3dTdnRtMHFYank4NlhzMWUwUUJlaHZIMFVCRVRLVldCc1pvbGUtM0NKV2RiZHRURkliRkpTS1BwU1VqS3UxRHpFTUJJSkNTSmRaM0dXeGJMNG04d0FDN1Jxa3dUSE42QzJCMTRmd2duQ1QtamJHVlJlU01rdEUyZGcxM2FZNUxLV3VCMnlRZ2JjOWZOWFpONHBGQWhra28yNFV2S0dRUkVxQjdVdXgtYW9XakE0cHNZQQ?oc=5",
+        "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
         "source": "IBM"
-      },
-      {
-        "title": "5 Real-World Applications of Agentic AI in Enterprise Automation",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSlBiWURXRUNKMFM5RDJub0Q5MFBra2lMLXBWNlVOY1R2WUVLQTg3QmU5QVB5NG1tanN0cmxpLUVhODNwTmZjLWN0QzNNc1cyQU5rTGRjTnhQWXU5aXhKMWF3a1gwbEtFU01BSzZHRExUVUJhc2dBZlBIMU1zTFZYMTZKaFJSdG90cFRETTJYTDNVZFFS?oc=5",
-        "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
-        "source": "KDnuggets"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
@@ -217,10 +217,10 @@
         "source": "ETLegalWorld"
       },
       {
-        "title": "RBI, SEBI Launch India’s First Tokenised Corporate Bond Pilot at Global Fintech Fest 2026",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQekZuMVplY3Mxd2FUcHJ4eTZzVGJKOXZJV0pZT0UzbVFHeXA2Z29WeTZTUnllaUlqczJJN0U2ZkU4OXY2QmRlZE9OY1I3R2t0d3B4NTB2U3lDUkFaRDVxMlJ6SVBIWXR1OUNwek1fSXFNbndlVldMZkJtOEszM2FXVXlJRGp0eExhdEJsVXg3R3pWcDFIYWNZLVpsZFJpRm9XanYweTk1ZEVVR0xXRmtFeHc5NUducXhZWWlqaUwxYw?oc=5",
-        "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT",
-        "source": "The Financial World"
+        "title": "RBI Bulletin",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YanJEbnVVWDVCd1FuTnd5eHdjcDZaelVlMVRoWjBYVVppMHhQaFVEY29tNjJUY3dYZTNQYzVNVjBoaTVXazVpY0NZSmQwUHJnLWdIYkZXSk9WdVRHWXd6OWlJMi1hODQzQ2dHdQ?oc=5",
+        "pubDate": "Mon, 20 Oct 2025 07:00:00 GMT",
+        "source": "Reserve Bank of India"
       }
     ],
     "data+privacy+GDPR+cybersecurity": [
@@ -231,16 +231,16 @@
         "source": "PEI Private Equity"
       },
       {
+        "title": "Data and Cyber Update - October 2026",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeFZHNFk2TTVuRXREVUgwQ0V4eEdlWmwzdEZ4OVJhZHdaV1ZuUWl2eU5IZUVfM2NIV3RrRWFyaFg2MENXcE15b050TjktVy16UlltUFdwUGJRWkttUS1WT3NLaGxKSHV5OFMtbjI2d3NQSVo2d2h0VmdlOHB6QUliaV9mMjA?oc=5",
+        "pubDate": "Mon, 02 Nov 2026 09:18:15 GMT",
+        "source": "Stephenson Harwood"
+      },
+      {
         "title": "Digital rulebook: Council agrees position to simplify data protection, privacy and cyber reporting rules",
         "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRWRZX3pMLTUwSXFaYzRRZnNzRTRsSURBalpjVXpKcXNfRFhuOWI5LWo0R1dfeFFOYm90VVZNdDFqQm43ZF9qamwxbUpjaDNnMUtIOGxxU1BkZ3JfMU84dXM5LUpWaXdhZmFMUmtFSWFPVFl6SFlvZ3RVU2tta1ptWDVWNVVIYk5ILWh6Z3N4TjdPWWd2MFJUNDl0SUUtUWRwMjExQS1fSk9WZVZyck5LcjdjT0JXcWtGdXBiMk5fc3ExYVpOVzZRRU1IMzROc1EyeHhjU0NiRWUyUlZYSlR2dlhULTdaSk9tcUN4eUFiVjVadExkQWpQZzFkcmo3TXM?oc=5",
         "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT",
         "source": "Council, European Union"
-      },
-      {
-        "title": "Data and Cyber Update - August 2026",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTd2bmJpcDdMc0g1MHNoTWl3LW0wQTdaMUJTZDBzYWFHM0prTGpjVGVaeGJhSzR0SzV2ekpkV09YMW9YeWVfLUl4TU5mT0pac2N6eFR5bTBsR1BPN1BMTGJPRXNyTnNqbk1jdFhuRUFQMDRaUWlrWl9VZ2pMcld0MmpJWQ?oc=5",
-        "pubDate": "Fri, 07 Aug 2026 07:00:00 GMT",
-        "source": "Stephenson Harwood"
       },
       {
         "title": "Top 12 data protection action items for global businesses",
@@ -255,22 +255,28 @@
         "source": "Verfassungsblog"
       },
       {
-        "title": "A GDPR-ready processor still has work to do for India’s DPDP Act",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGRVTUc0alRIQk5PaUl5NWs4ODF2cFJTNjEwWERyRGRkdWlOTlB1X29XX0JtTkdyWTdueUNZTmhsYzM1aXdWeDVUU0VxRWIwenZ6NU9sQkt3cTRGb0EyX25udlFyNnFFOWI4aE1PYnNUdTJNT0J1NUFoV1MtNnRCNXkxejNNWHNqQ0czVEJ5OGloVTg1NWdBMVJoNndCRHBpMjVfUUxR?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
-        "source": "Cybersecurity Insiders"
-      },
-      {
         "title": "Data Economy, Privacy and Cybersecurity Newsletter - October 2026",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTldVQk1EeVV1X3J6WTQxcGs3cGFJV0FwbDd0Tm9JM190bDI1aC14SlR2ZHFjdDVBLTVLb1N0Snh5cmdUQ3hyTkNUOU5yVEdzV3JPUmFScUVzQjRmZV9tVjlvRGZERHBmYnFFN0xmN001VDdNVVFfRkdhMFhVMi1sbi1TX0xVZlZ4NHVnd2c4Wml6TmNXZEpXeHBuOElBS1E?oc=5",
         "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
         "source": "Garrigues"
       },
       {
-        "title": "Cyber Security And Data Protection: Two Sides Of The Same Coin",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnltVTdVbDRoaVQ1MWRGcVhHbWw1VUJwS21BWjlndUVrM0s5cERGTGVUS1RxYU9GdXpfT0J6blR5VEU2dE9FVHl6NGpXTWNOWVdmek5LUzNyU19COG5jV25FblFRVHVlZ01Wc2FzSHk0VDZNR1RGLVFyZG96RGlGYXdoTHlNdEVsUGhCZWhHVkxyOFphckxyTzVBSWVJMHZubVcyemI2V2pBR0IxbGhYQ0FHTE83NVNqR3dLd2JUcw?oc=5",
-        "pubDate": "Sat, 19 Sep 2026 22:14:06 GMT",
-        "source": "Legal 500"
+        "title": "A GDPR-ready processor still has work to do for India’s DPDP Act",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGRVTUc0alRIQk5PaUl5NWs4ODF2cFJTNjEwWERyRGRkdWlOTlB1X29XX0JtTkdyWTdueUNZTmhsYzM1aXdWeDVUU0VxRWIwenZ6NU9sQkt3cTRGb0EyX25udlFyNnFFOWI4aE1PYnNUdTJNT0J1NUFoV1MtNnRCNXkxejNNWHNqQ0czVEJ5OGloVTg1NWdBMVJoNndCRHBpMjVfUUxR?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
+        "source": "Cybersecurity Insiders"
+      },
+      {
+        "title": "DPDP framework needs clearer cyber security benchmarks, say legal experts",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN21UeTlDQnJ2UUNVTlFhNUJIRkxnVkNDZU1QWUdQXzlDaVhhSF9iVmduZVl5TTlmeXh4ZFJIZHVvU3c4SlFrSFFkeGI3eGpIOGM3aU1NalJUU2h5a09Nem1vRUhjYk5fVXpFWm4wTXEwR2Q4MnZlbHFrTWlqalR0SXZpYUhSeGZsWi12OWV1Y1gxZGVacF9Va1IwNHNXcmxFS1VFTWJhaEd3cXgxT3RGWERZOEpra0VMUG05RFg3dGN4UzhZTDRTUnpWZVU0dkNFY0oyMWNycXXSAd4BQVVfeXFMTnE0WUUwQW1SYmNvTDBTUlBJVjdjdVlCMThzdVlBNVVmbmpKUGJZbzZRRU1UVFdwano5ZkUzNjBQS01XYjJwekxpcjM1YU40THI3RHNNdFY4QVJEUnk0eV9pal9haEdsOGdhRDZjQTFHaXJIX3k2MlpzN09oQXh3WDQxSWp6SHJNdTVTNmhrMU1CX1JPU3A4dE9mMG40bzRSVGpIWnlLblkzVVZzY3RWUUlrczNtTWlWV0E3emdrZHdzbHB2N1ljWjFjbUl4REJ6ZTcxMVNiaWhYQndhUVBB?oc=5",
+        "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+        "source": "ETLegalWorld"
+      },
+      {
+        "title": "Data and Cyber Update - August 2026",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTd2bmJpcDdMc0g1MHNoTWl3LW0wQTdaMUJTZDBzYWFHM0prTGpjVGVaeGJhSzR0SzV2ekpkV09YMW9YeWVfLUl4TU5mT0pac2N6eFR5bTBsR1BPN1BMTGJPRXNyTnNqbk1jdFhuRUFQMDRaUWlrWl9VZ2pMcld0MmpJWQ?oc=5",
+        "pubDate": "Fri, 07 Aug 2026 07:00:00 GMT",
+        "source": "Stephenson Harwood"
       },
       {
         "title": "What Is GDPR?",
@@ -283,12 +289,6 @@
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xcW8wNExsYTZjd3dadUZXa0dCQWNnd0xCaTJJSFNyY2p2QkU0OGQ1eEx3TTNxV2NmQ0pMSkFzaEc1cDBhdlMxZGxrdzRmN1c4czkyRXVEeGZjTkFEWndvWkhZb3F2ck5DTGZGRDJLd1BmX3puVTZiTjRXR0FNQQ?oc=5",
         "pubDate": "Tue, 16 Jun 2026 14:55:08 GMT",
         "source": "Financier Worldwide"
-      },
-      {
-        "title": "Data and Cyber Update - June 2026",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSldWYzZJNE9pMjJjTndwZ002SThQb1NpZzlvUG93QWVvYWxVdy1HdmJIY2ItMklKc08zRUFIUG5fZ0ZVWUdfbjJJdUYzMDFiLWVRczkzU2xUSGZhUklRQkgzMXR4R2tfb3hsSzlZQmJnYmZUTnlIbGNidlo1akpiMA?oc=5",
-        "pubDate": "Thu, 02 Jul 2026 13:06:38 GMT",
-        "source": "Stephenson Harwood"
       },
       {
         "title": "GDPR set the tone for regulatory action — and the AI fine pushback to come",
