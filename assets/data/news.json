@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:43:56.564Z",
+  "generatedAt": "2026-12-18T06:36:03.653Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -7,12 +7,6 @@
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEV1Ti1ETWhLS1FLbkRzbkR0c04yeHIzWjNDaGhFY2RaMm5lWnNhV3JFRDV4UzJmNlJkc1c4a3BDRTJFeEhraG9lLWdBc3BjbFRmZ05CbkhjTjFMTmFyaDJVZnN5NFlIOTdBdEF6ekVtTjZkblprS3N2WXFXQzEyZEgwdE5xZXdFLXlhWE4xWjVUXzd1cE9tMQ?oc=5",
         "pubDate": "Fri, 31 Jul 2026 09:33:35 GMT",
         "source": "EY"
-      },
-      {
-        "title": "The Spy Who Loved Me: The Nvidia Scandal’s Lessons on CEO Risk",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR2N6aWRscnJ5QldJakZ3WWRJZDBxOVVWeHVDWFdzWGNZRl9CVWl5NXdFbmc0UFQ0Q2lBa19pdVBjWjBhbmk4UmFMcnhfZWdrQXhJbGpoZ2xhb0E0a25FQU5yeUNEY3hnTzZBMmZCV052am51TDd4TVZfVVNtbkZna3kyYmFUY3prY2RDcnA5Si1SZDY3U01reA?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
-        "source": "Corporate Compliance Insights"
       },
       {
         "title": "Trade Fraud and Customs Enforcement: What Companies Need to Know 2.0",
@@ -73,6 +67,12 @@
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRnlDTmtuMURZZnpQdFNkUUJkUVJtVUtPblJWbldSRTB5aHhhZ242bm51eEtYbmt4NG15cndyLUZRS2Y4Rkk2aUVfNVl1d19SaHpmTVF2QmR2bDBwR0Nob0hydHlnc2VTd2hUMW9vUlowd1pzZUtXaGJseTYzdmhsRFZHTVRvSmdTLV9tN3lfQUVSLWJ0anc?oc=5",
         "pubDate": "Wed, 03 Jun 2026 07:00:00 GMT",
         "source": "GOV.UK"
+      },
+      {
+        "title": "WHO staff become certified fraud examiners at first-of-its-kind training",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmgzeXU2OGFuZU9PaVpzTHFuSGlIY1BnTFM2dDdydGJFYUM3QzJTdXdnbFFldXI5WTA3c21xdTNYcTVzbk9ja3RQYmYxOFAzc0phVGdOOUVlWGtiR1JkaDVnaFNfV0k0RGNLa1hRQWp0eDZ5SWJYTHpGZEVlN3F6WGJqdE42WkxTVHBNUExZZVZsMGRscGRmQmhXSTR4eTY5QmdqaGVkWjk3ZEZjRlBBYmlrdU9rSmxMa3BmY2JzWUlQUHc?oc=5",
+        "pubDate": "Fri, 25 Oct 2024 07:00:00 GMT",
+        "source": "World Health Organization (WHO)"
       }
     ],
     "artificial+intelligence+enterprise+automation": [
@@ -119,21 +119,15 @@
         "source": "Atos"
       },
       {
-        "title": "Nigerian-born entrepreneur launches AI platform for business automation",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWS1pbUNibkVKamdqaDNTVDZweHA0bFhTbWhaZFBtZEdiajlnel9lS2QwRkVLNnF1NjhlVFRzd0tHcG5JR3Q1YVBwY0V5X2lwenZxTTNNY0U2OTJrQzZSN1EwVlFZV29hZmRZcTFTdXVpdEpnbHM0QjMxUVBHNHFXMnlzbUZWZktlTk9qLUJhR1Rnd3A0bnZKdmdJa0dxdUN4?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 09:16:17 GMT",
-        "source": "Businessamlive"
-      },
-      {
         "title": "The AI Enterprise Performance Gap: Turning AI Investment Into Business Value",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1M0QVBCdG8zZ1g4Y1FTZTE5VGVZQnlYRmVDSEdrVmZENG1NUmJwNEhVaTZ0WTd0c1VXOXh4Q1dpVWlNbG92X1JaQUkzUU5BOTc4cVZGSG9CY2pJSHpUR3pqbXJCTjFCOHh6ZGdRcnMwOVp2MXRzSl9RY2I3U0haLQ?oc=5",
         "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
         "source": "The Hackett Group"
       },
       {
-        "title": "Zoom Focuses on AI-Driven Automation Amid Enterprise Growth",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc0lzVnFITkVjempRWGttVi1XSE4zbEtjb0llUzJBVW5YWEZjcHE4S0ZmbS1UcG50d0RVaGZBa05qa2YtdWJyQmhQSWVXOEFDbzU5OE05VjVfVFd2OXlfMjFZMFYwTGFzSWJhTFB4YTBzTHVwLVAyTVRwVjBqZEdjWDc4VFg5TDlwWDBEM0JxM2llMGVZRXZiME1jald0QQ?oc=5",
-        "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+        "title": "OpenAI Unveils Half-Price AI Model to Target Enterprise Automation",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmN5THZQLTZnZjdTSDZmRlo2ZldLSFA4M3I3NnNPaDBQMWp2RUtjTjhpN1hWU01qbGk2UllUcG5vMk5uOEpxTHpxcUpiUXNoNUxqdXVFLVQ5Q2NhRmhwWkUtb0tDUEs3VVFiWXNtTFJQcGh1RjFYWVFWajB5T0d1bXhrUnlZOXh4YS1Hb3hDOTdTZFFndjlmVEItRXRmc3oyZ1ZBeVJvRjZkeGhXcnBkcDBMY0ZwVzdRdWkzcVRvOHhBZw?oc=5",
+        "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT",
         "source": "PYMNTS.com"
       },
       {
@@ -141,6 +135,12 @@
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV0NTMnZZamkxazQ2eVp1Unhra3dhN3dTdnRtMHFYank4NlhzMWUwUUJlaHZIMFVCRVRLVldCc1pvbGUtM0NKV2RiZHRURkliRkpTS1BwU1VqS3UxRHpFTUJJSkNTSmRaM0dXeGJMNG04d0FDN1Jxa3dUSE42QzJCMTRmd2duQ1QtamJHVlJlU01rdEUyZGcxM2FZNUxLV3VCMnlRZ2JjOWZOWFpONHBGQWhra28yNFV2S0dRUkVxQjdVdXgtYW9XakE0cHNZQQ?oc=5",
         "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
         "source": "IBM"
+      },
+      {
+        "title": "Nigerian-born entrepreneur launches AI platform for business automation",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWS1pbUNibkVKamdqaDNTVDZweHA0bFhTbWhaZFBtZEdiajlnel9lS2QwRkVLNnF1NjhlVFRzd0tHcG5JR3Q1YVBwY0V5X2lwenZxTTNNY0U2OTJrQzZSN1EwVlFZV29hZmRZcTFTdXVpdEpnbHM0QjMxUVBHNHFXMnlzbUZWZktlTk9qLUJhR1Rnd3A0bnZKdmdJa0dxdUN4?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 09:16:17 GMT",
+        "source": "Businessamlive"
       },
       {
         "title": "Indian AI companies showcase homegrown technologies at Dubai AI Festival 2026",
@@ -169,22 +169,22 @@
         "source": "Elets BFSI"
       },
       {
-        "title": "SEBI’s Regulatory Overhaul - Strengthening Corporate Governance and Deepening Capital Markets",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWHpNTU9ia01wSUxvZVYzbUF3WktLQW5JMFBLQWVyLUp5dUtudlpWU01qb0pKaDhlcFI2N2JOeDVwVEZxWExiSW1BQnROQ0hTR0hXNjhzWEgya1A5UDA4eUF3cExVWWx2OGpZdm4yeDc3cW9mU0JXZGdrV3RrR2dPV3ZDWXFmWlkzNDMzZmY4V0M3cTlCSzQ0YlExdE1uQzYtaFlGR3h5anJXNTZCSVNReWZWVjJmcHA5UWpKWlZBd3FrcXhiVllzeTBHbjJma2M?oc=5",
-        "pubDate": "Sat, 13 Jun 2026 07:00:00 GMT",
-        "source": "Vajiram & Ravi"
-      },
-      {
         "title": "SEBI, RBI launch ‘Demat 2.0’ pilot for corporate bond tokenisation",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUjVGYjdIcHZOVzNBRmpCenVBU0JzalJBbHEwSXRrakc1WWMwOUlWUzNFdHdNbmVReTBrNWIyODRqeEFSY0w5S2hEN3FjYkJ6TGVVZ0VCZ2dJeExmNDZ3ZmMxY0F3NnhhU1hJalNPNnFTcW9vckxackczZXdKMTBHb2dEOXluS2dkbFhob1o5MTlEQkdQSFAyaVM5emgyYkJXN05IdVAtelhlVDBLVEJSUE9ZY1J5M3JUN3dmaXBnZTZvWGhGNEl6aHltWllDMmU5Z2fSAdgBQVVfeXFMTzlfQlppRHVFeVMxQkYxODlSbklma3VIRUttYVBERV9TV2FUT3JxLXJTNTNzTjZPZHpBU3RzNEpSYzJGVDJsUkJjcHR0ZlpwS2NvMWw5dVIxTnhNT3lYU0dwR3oxcTRGMUNaSnpGU3c1TkxxSjdIaElVOFFaUktnRUlrTE9JOXFTQlBkME83aEdUQnJaczI1VXhZOUM4UjdtaHhMRXFCYWY5NXhBU1IyYmI3cVc1U0YtN3QxaFVOTEI1OXhRbzhqYUFpM2tsMEpUemFoOGVvRlZw?oc=5",
         "pubDate": "Thu, 10 Sep 2026 07:00:00 GMT",
         "source": "The Indian Express"
       },
       {
-        "title": "Listing rules on corporate governance to prevail over RBI’s for listed banks, clarifies SEBI",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX2JIOTF5U0podE81TWVCXzAtUDRQYm5zaC1MU0l1WUJyaWRNeE1kRF9JSDJqcGVBT1lIeC1qdFRiQWxKcG1RNGl1THNNUWJZaFlNTV9hdGxCVUQzRU1UZmhOeUhmejNURG1IRDE4OGNGZXRxQjR0d2llTFJONXQwMzNUSlVEWjc2ZFBwZDRmR0JRYXlEVU9WWEZQbEZFWERuRXI1aExpSldiZTJDcU85RE5KSF9idkJnQzhwNTFvM3Y4dWx6T2xLamhhTDdQQ3FGSDdDVmZ5MkZ3SUp0SklkR0pR0gHnAUFVX3lxTE1wby1QVExDbTlUeFdxY25vRzdLNUVnaEw4a3JJN0l5emFFak1iWDFvMFY0WE92THh6LWNSTno5a1VxYkNwX1d4NFZnSzNNc1k5MEhVQjFjelBjYlRQejl5RmM1cHBYc1paSjE1aF9ySG9lMGpVbmlKOW5qMFdDcnJxZVhlejFDSXQydFljUjdiN3M5LUlCcFdNY1VSTkxJZFlmT1BMWmUzYUZoeld6RG5JRWI2b21MOW9zYjY3V0kwTzdLN2NWRWtIRmZCVHozQU4zc3hQVVdvQkNjdFF4UzlsMlpNa3R0SQ?oc=5",
-        "pubDate": "Sun, 08 Feb 2026 08:00:00 GMT",
-        "source": "Moneycontrol.com"
+        "title": "SEBI’s Regulatory Overhaul - Strengthening Corporate Governance and Deepening Capital Markets",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWHpNTU9ia01wSUxvZVYzbUF3WktLQW5JMFBLQWVyLUp5dUtudlpWU01qb0pKaDhlcFI2N2JOeDVwVEZxWExiSW1BQnROQ0hTR0hXNjhzWEgya1A5UDA4eUF3cExVWWx2OGpZdm4yeDc3cW9mU0JXZGdrV3RrR2dPV3ZDWXFmWlkzNDMzZmY4V0M3cTlCSzQ0YlExdE1uQzYtaFlGR3h5anJXNTZCSVNReWZWVjJmcHA5UWpKWlZBd3FrcXhiVllzeTBHbjJma2M?oc=5",
+        "pubDate": "Sat, 13 Jun 2026 07:00:00 GMT",
+        "source": "Vajiram & Ravi"
+      },
+      {
+        "title": "Sebi, RBI jointly work on corporate bond derivatives framework",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX3U0YllZYmVGMDd5VUV5QjE2d0V6RkMtcG5FeUV4TG1SdWJnT3VJVVlWSFVyV3dLb2dTdnplU3k5RXprLUNNWndDM3JtbUJ0N2lMTGVlQnV3X2ZuOHlxWW92TExad0JKMkpfcGVjY0UweWlqWmtsMTFWZi1Jc2pmUWVWRlpwVy12eGFXb0dIWGMtVnVsalpCbjU3OEM4bFNCa01Db0FzWkRLeWVmY2RV0gG2AUFVX3lxTFBtUzBSbVlyaE1Gc0RfM0plMGd2YnlyRlYtYUNUQm15VWM3RE1SQ3dKVjBMdGloTW5jVkxUQUxzZTQzemd6by1kVVFBZ0MtUzRMeVVBQUJPNXJJMHNMNmYtMXlpdTdha2JqbDVyRzhwanFORU1GNDFzcnJZcG4yMlJ6Q0pkNkVsVGVRNHYwTUVucXFsSE5PNE1kcGJ2RXdFckcxTkxlZFlVbFk5SlVqbGtyYkVENmF3?oc=5",
+        "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT",
+        "source": "The Financial Express"
       },
       {
         "title": "SEBI, RBI working to launch derivatives on corporate bond indices: Tuhin Kanta Pandey",
@@ -199,10 +199,10 @@
         "source": "The Tribune"
       },
       {
-        "title": "Corporate Governance Report Must Be Placed Before Full Board, SEBI Clarifies",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdm1mNVhDdms4U3VBMnJfQWNWZWtwWExhN1lQWlFPV19yRXRoV0VCeXNhTkR2VW92dG12MldGbThaRFhYZGpmRDNvMjdCelMyX1FaNjFEck9wY01DQ3h4eXE0eHlEVGp2V1NPOVYwMThMclFWUDR6ZmN3cWpqNUJyUTdVcmxHc09Kbmc?oc=5",
-        "pubDate": "Fri, 06 Feb 2026 08:00:00 GMT",
-        "source": "TaxGuru"
+        "title": "Listing rules on corporate governance to prevail over RBI’s for listed banks, clarifies SEBI",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX2JIOTF5U0podE81TWVCXzAtUDRQYm5zaC1MU0l1WUJyaWRNeE1kRF9JSDJqcGVBT1lIeC1qdFRiQWxKcG1RNGl1THNNUWJZaFlNTV9hdGxCVUQzRU1UZmhOeUhmejNURG1IRDE4OGNGZXRxQjR0d2llTFJONXQwMzNUSlVEWjc2ZFBwZDRmR0JRYXlEVU9WWEZQbEZFWERuRXI1aExpSldiZTJDcU85RE5KSF9idkJnQzhwNTFvM3Y4dWx6T2xLamhhTDdQQ3FGSDdDVmZ5MkZ3SUp0SklkR0pR0gHnAUFVX3lxTE1wby1QVExDbTlUeFdxY25vRzdLNUVnaEw4a3JJN0l5emFFak1iWDFvMFY0WE92THh6LWNSTno5a1VxYkNwX1d4NFZnSzNNc1k5MEhVQjFjelBjYlRQejl5RmM1cHBYc1paSjE1aF9ySG9lMGpVbmlKOW5qMFdDcnJxZVhlejFDSXQydFljUjdiN3M5LUlCcFdNY1VSTkxJZFlmT1BMWmUzYUZoeld6RG5JRWI2b21MOW9zYjY3V0kwTzdLN2NWRWtIRmZCVHozQU4zc3hQVVdvQkNjdFF4UzlsMlpNa3R0SQ?oc=5",
+        "pubDate": "Sun, 08 Feb 2026 08:00:00 GMT",
+        "source": "Moneycontrol.com"
       },
       {
         "title": "Sebi explores tokenisation of corporate bonds for faster settlements",
@@ -211,16 +211,16 @@
         "source": "Business Standard"
       },
       {
-        "title": "Sebi, RBI jointly work on corporate bond derivatives framework",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX3U0YllZYmVGMDd5VUV5QjE2d0V6RkMtcG5FeUV4TG1SdWJnT3VJVVlWSFVyV3dLb2dTdnplU3k5RXprLUNNWndDM3JtbUJ0N2lMTGVlQnV3X2ZuOHlxWW92TExad0JKMkpfcGVjY0UweWlqWmtsMTFWZi1Jc2pmUWVWRlpwVy12eGFXb0dIWGMtVnVsalpCbjU3OEM4bFNCa01Db0FzWkRLeWVmY2RV0gG2AUFVX3lxTFBtUzBSbVlyaE1Gc0RfM0plMGd2YnlyRlYtYUNUQm15VWM3RE1SQ3dKVjBMdGloTW5jVkxUQUxzZTQzemd6by1kVVFBZ0MtUzRMeVVBQUJPNXJJMHNMNmYtMXlpdTdha2JqbDVyRzhwanFORU1GNDFzcnJZcG4yMlJ6Q0pkNkVsVGVRNHYwTUVucXFsSE5PNE1kcGJ2RXdFckcxTkxlZFlVbFk5SlVqbGtyYkVENmF3?oc=5",
-        "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT",
-        "source": "The Financial Express"
+        "title": "Corporate Governance Report Must Be Placed Before Full Board, SEBI Clarifies",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdm1mNVhDdms4U3VBMnJfQWNWZWtwWExhN1lQWlFPV19yRXRoV0VCeXNhTkR2VW92dG12MldGbThaRFhYZGpmRDNvMjdCelMyX1FaNjFEck9wY01DQ3h4eXE0eHlEVGp2V1NPOVYwMThMclFWUDR6ZmN3cWpqNUJyUTdVcmxHc09Kbmc?oc=5",
+        "pubDate": "Fri, 06 Feb 2026 08:00:00 GMT",
+        "source": "TaxGuru"
       },
       {
-        "title": "SEBI draws line between listing norms and RBI rules in guidance to PNB",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb21fSzFOWkhranJ3UlZnZzFUelVLSF83Z0NrelRoNldHT3JfT0c3dGU1dlh1SFQ4SXViSjNXYnlOaE1oU1JqaUFOaElNdU5MNWF5NzBYYUxnajIyb2s0SDY4R2F5eHhLbzhfN1dLTXVRd3JOVzNLN3JMRENsV1ZqRmVuSjlCM3YwNjItTG45QzRhNEVVREozS3ZSckk1YWJpM0F3TlVwTUcwUFl1OFhQeW5QRUF6SGk1Q25QLW5rZ2pNLVZNMHppeF9ld2U3ZURYTlA3Y0diWdIB3AFBVV95cUxOTHlucnNfTUJ2MHcwU0RUeExyMnRia2tFd2RLNW5sOTdvU25SaUprV0sxRllNWTVWY09VUWItWG5ZTl9uc1k1WHpnSlAxanhyVml1aUM2b3dhT2lUaTZmcnRYUFdJYlhOM2o1WVE3LXlzd0xmNm5pS3BnMlFuWWVOWlRnd1pnaGw3Zk9iUWJhTGhrMDN4WGlnR0Jpbzl0NDhJYlRkQ0s2Vi0xTTZuTHpjUzBlY2tnMGI0c1lmZ3VNWEtyYmlyX19LbkZib2h0OXdXdGoybVZhTGs1d0RM?oc=5",
-        "pubDate": "Sun, 08 Feb 2026 08:00:00 GMT",
-        "source": "Business Today"
+        "title": "What DPDPA, RBI, and SEBI demand from the digital Indian workforce",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOempEVkNlMS1iZ19JR29ZMGctUm9sLXN2R2lMdWUwYkdXWkZqU2VCS0hsOXJEcWt6QWl1M1pMUXdrWjUtT3ZSdmlRQVo0bmh5SDN6djdDTDhfME81UXF5M2k3WEFuMlRleDFxVWQ4cFI2NlB1eUVocEY1ejBQcEtmTFJwZ3U5b2t6enlZejFDcGxoNV9nZTlVYk9DeGV4U1VhbWlGRVNKUmotS0liUkJTbGR3MlU5MmxEZTZJbmtfZTdvaEYyZ1hjSk5yYzg3SXNncUJnTDVYOVNRTnRJcm1lb2NENTNQZ9IB6wFBVV95cUxQSGQ5aWswVmhIMk5UNWx5WlJVOHRNRDJYcnVzc1VhTVpxM0Z5eWFqTmI3OW1YU0M5SmdXTjJfZDdtd0JLUVAwWGRZV0FMaVRORFpPR3NQbzhjakJiSDlZNm1FU1AydWE4LWM1Tk5QLWJzOVREbC1NcTJVTUdqQjE5LUNjeGZTUHZIa1k1TzJqdVpXNmJOYnZPc1ZZTEY3cDRya3p3ajFscmEweGZDVEotUEpqc1NpRFBfV241ZXE1aXlyWlM4MEY3dkRCQmFwcEhZeFhfMkFmbWZ2S3J1cDR0ZUVQdXZrUTV6dHQ0?oc=5",
+        "pubDate": "Thu, 06 Aug 2026 07:00:00 GMT",
+        "source": "ETLegalWorld"
       }
     ],
     "data+privacy+GDPR+cybersecurity": [
@@ -273,12 +273,6 @@
         "source": "Stephenson Harwood"
       },
       {
-        "title": "GDPR set the tone for regulatory action — and the AI fine pushback to come",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEFOTlpodFFQY0pTQ2lkdE5jQXczeVZCZ29pODE1ZVlCOVN1VGVVX3dnMnNTbEdIVzhDemhTSUtpUjBuTTlSVXMwUkYyLTRoRkJOTDFzcnloNDhjQUR3a3FyUkNUeG5uRHdqMnl4M1JCclBpLUZUQ0lGUG15bWZpdFZIVURhX2Z3ZkY3eUlBUFdTUnVCQXZjOVpTXzJrZzlyVkFmRFJqbjJJbUROX0d4aEllV1FySE9VVHdR?oc=5",
-        "pubDate": "Fri, 29 May 2026 07:00:00 GMT",
-        "source": "csoonline.com"
-      },
-      {
         "title": "What Is GDPR?",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MNlhEb0xuTDdYRC02S3lWVHUxYUlGQnE2UTJzRzg1Vk9kVF9ITE9uM1F6NmVhWEhIbldJYWdZZWFkd1EyOC1LS3lXNW1nbFRXOHNDVlhuaWMydw?oc=5",
         "pubDate": "Sat, 27 Jun 2026 07:00:00 GMT",
@@ -291,10 +285,16 @@
         "source": "Financier Worldwide"
       },
       {
-        "title": "U.S. Supreme Court FTC Ruling Prompts Fresh Scrutiny of EU-U.S. Data Privacy Framework",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb3VOOHBXQmQ5VXBua2FRU1RfY0N6V1B2MlRsYW5uUk95dTFESWdCNVJpTXFJcEp1VGJpOUxLZ3VmLXhEMFZLUHgzRUhKNktBeHBydHM0NWRFODRDRmtEcGZ5bnI1ZzUyYkU4a3JyeXNwbnpTTGxMbnpPVjNYM045ZENUM1dRSld2OHJrQWVtQmQxY3JFY29RdnYxcE5UTFhXVWRzYTZ3dVdJcjhpZ0sycDhpdFR3elJWNnVvdV9PTlpMUnBlN2ZDcjdUeDJuTUt2RWcxVGZseklFZw?oc=5",
-        "pubDate": "Thu, 02 Jul 2026 07:00:00 GMT",
-        "source": "Hunton Andrews Kurth LLP"
+        "title": "GDPR set the tone for regulatory action — and the AI fine pushback to come",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEFOTlpodFFQY0pTQ2lkdE5jQXczeVZCZ29pODE1ZVlCOVN1VGVVX3dnMnNTbEdIVzhDemhTSUtpUjBuTTlSVXMwUkYyLTRoRkJOTDFzcnloNDhjQUR3a3FyUkNUeG5uRHdqMnl4M1JCclBpLUZUQ0lGUG15bWZpdFZIVURhX2Z3ZkY3eUlBUFdTUnVCQXZjOVpTXzJrZzlyVkFmRFJqbjJJbUROX0d4aEllV1FySE9VVHdR?oc=5",
+        "pubDate": "Fri, 29 May 2026 07:00:00 GMT",
+        "source": "csoonline.com"
+      },
+      {
+        "title": "Skadden’s GDPR Risk Compass: A Data-Driven Starting Point for Enforcement Risk Discussions",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYWNBSm1sSkp2X0xCV3ZqQXE0TzNrYjZLTEJUWjU0Y2NiQVJZb2NmUV9yZk5oa0JZdlV1RkpKUFJtU01FXzZaSzI3VmxsUUJZSHVnM1YtRUp4OEFqRW12clNMbDBVX1c3cmxQVnJ1bEppTVR4eWZkVUZMMV9aWHU3NjFrb18wVkU?oc=5",
+        "pubDate": "Thu, 18 Jun 2026 07:00:00 GMT",
+        "source": "Skadden, Arps, Slate, Meagher & Flom"
       }
     ]
   }
