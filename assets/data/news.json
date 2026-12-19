@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:11:21.892Z",
+  "generatedAt": "2026-12-19T18:27:56.369Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -13,12 +13,6 @@
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEV1Ti1ETWhLS1FLbkRzbkR0c04yeHIzWjNDaGhFY2RaMm5lWnNhV3JFRDV4UzJmNlJkc1c4a3BDRTJFeEhraG9lLWdBc3BjbFRmZ05CbkhjTjFMTmFyaDJVZnN5NFlIOTdBdEF6ekVtTjZkblprS3N2WXFXQzEyZEgwdE5xZXdFLXlhWE4xWjVUXzd1cE9tMQ?oc=5",
         "pubDate": "Fri, 31 Jul 2026 09:33:35 GMT",
         "source": "EY"
-      },
-      {
-        "title": "The Spy Who Loved Me: The Nvidia Scandal’s Lessons on CEO Risk",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR2N6aWRscnJ5QldJakZ3WWRJZDBxOVVWeHVDWFdzWGNZRl9CVWl5NXdFbmc0UFQ0Q2lBa19pdVBjWjBhbmk4UmFMcnhfZWdrQXhJbGpoZ2xhb0E0a25FQU5yeUNEY3hnTzZBMmZCV052am51TDd4TVZfVVNtbkZna3kyYmFUY3prY2RDcnA5Si1SZDY3U01reA?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
-        "source": "Corporate Compliance Insights"
       },
       {
         "title": "Trade Fraud and Customs Enforcement: What Companies Need to Know 2.0",
@@ -45,12 +39,6 @@
         "source": "Winston Taylor"
       },
       {
-        "title": "Fraud Alert | Office of Compliance and Privacy Services",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85aTZvMElHcmh2NXJiS0JwNFZ3SnU3MEl1d0NHbUV5dkhIbkVLNV9ZWXN3SWo2TVFFSzFzRlEtWWpITV9mVHZlellrM2FZOENCeUhEb2ZkdXNCeEE?oc=5",
-        "pubDate": "Tue, 07 Jul 2026 07:00:00 GMT",
-        "source": "University of Vermont"
-      },
-      {
         "title": "The implications of using AI in fraud prevention and detection",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFFTTXI0VWF6MjRMOFNKUXBVTFpkTTZOeEdHczhLUExNYW54MENXZ1k5RHVkYmY3bkY0MHN1c09VU0lWcjV2UnVoQ3ZvNUc3T2pvV29TMnJSTUVhMm42UmZFdUdRVEh6cTlUYldrUXBBWjRoX28zdW1pS1NyNXZNTjdkdlU5Q2R3SlhWd3FkUk1vTlZmV3doTkFHOXhlMUZIc0pJM0JtbVM3Z2NaVlhwZWV3TTY0RGZlamg2Zg?oc=5",
         "pubDate": "Thu, 21 May 2026 17:27:58 GMT",
@@ -73,6 +61,18 @@
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRnlDTmtuMURZZnpQdFNkUUJkUVJtVUtPblJWbldSRTB5aHhhZ242bm51eEtYbmt4NG15cndyLUZRS2Y4Rkk2aUVfNVl1d19SaHpmTVF2QmR2bDBwR0Nob0hydHlnc2VTd2hUMW9vUlowd1pzZUtXaGJseTYzdmhsRFZHTVRvSmdTLV9tN3lfQUVSLWJ0anc?oc=5",
         "pubDate": "Wed, 03 Jun 2026 07:00:00 GMT",
         "source": "GOV.UK"
+      },
+      {
+        "title": "WHO staff become certified fraud examiners at first-of-its-kind training",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmgzeXU2OGFuZU9PaVpzTHFuSGlIY1BnTFM2dDdydGJFYUM3QzJTdXdnbFFldXI5WTA3c21xdTNYcTVzbk9ja3RQYmYxOFAzc0phVGdOOUVlWGtiR1JkaDVnaFNfV0k0RGNLa1hRQWp0eDZ5SWJYTHpGZEVlN3F6WGJqdE42WkxTVHBNUExZZVZsMGRscGRmQmhXSTR4eTY5QmdqaGVkWjk3ZEZjRlBBYmlrdU9rSmxMa3BmY2JzWUlQUHc?oc=5",
+        "pubDate": "Fri, 25 Oct 2024 07:00:00 GMT",
+        "source": "World Health Organization (WHO)"
+      },
+      {
+        "title": "10 Global Compliance Concerns for 2026",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYWxvS1B5U3FXUThwY0l3MjZmc2lXUVYyUkJ6RlRRbFpTbTlWVjZoQ2QxemdFTklDenU3SF85SHhEVi1mNWhQUjFacmNjdFVrenJ6cUJ5NWVmY0xXTk53dDJYRWZEdkRHVHk3M2VKMlI5RERpc0JWUnpMbmUtSnZoNXJvTkxzM0E?oc=5",
+        "pubDate": "Wed, 10 Dec 2025 08:00:00 GMT",
+        "source": "Thomson Reuters"
       }
     ],
     "artificial+intelligence+enterprise+automation": [
@@ -81,6 +81,12 @@
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbkxFSml0RXlMT1pGYVBKaHpMUDlYLTVvSU92WU80aGJJMFQtQXBDQTAzekc2ZUlzOTJ0RjdBTTcxeXVvdVpyQVZQYkppZktEWDB1NlIxeXNDWUNRN1JXYVhRNFJmTEZmaEdYOFZubC1IdkhIWEtqcFdXaWhzVFJpX3pNcVg4UXNZVm1n?oc=5",
         "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
         "source": "Lexology"
+      },
+      {
+        "title": "AI Agents vs Traditional Automation: What Enterprises Need to Know",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHkyU3pQeEItcXduV0FQLTlIMWtlQW82WmlSbDNYYmZSeVd3U01NVTdMUnI4TmxNYy1Gd1lvLVdXaEFSMVFyTHNzSDJCbDNaRndnaVgzaTBlN3djQUFxcDZwZEZEVU55X2FLZzZIVkliSm91Q1o0X2oxUEJ2cmdEVEpSYi1GNEZyVFdCZjFSVzJaS0hkOHlGZnlNa2lDajRSZVhRa0Vka285UQ?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 08:38:30 GMT",
+        "source": "Nasscom"
       },
       {
         "title": "3 AI Productivity Stocks to Watch as Enterprise Automation Reshapes Margins",
@@ -95,12 +101,6 @@
         "source": "IT Voice Media"
       },
       {
-        "title": "AI Agents vs Traditional Automation: What Enterprises Need to Know",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHkyU3pQeEItcXduV0FQLTlIMWtlQW82WmlSbDNYYmZSeVd3U01NVTdMUnI4TmxNYy1Gd1lvLVdXaEFSMVFyTHNzSDJCbDNaRndnaVgzaTBlN3djQUFxcDZwZEZEVU55X2FLZzZIVkliSm91Q1o0X2oxUEJ2cmdEVEpSYi1GNEZyVFdCZjFSVzJaS0hkOHlGZnlNa2lDajRSZVhRa0Vka285UQ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 08:38:30 GMT",
-        "source": "Nasscom"
-      },
-      {
         "title": "ServiceNow Launches AI Workflow Factory for Enterprise Automation",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTVRQzhrSXpCTXhrczBBVXpBbkUxZXo5cVkwUDdUXzVZNTRVd2pWSDdONENRR2Q2SldjZU5qNGsxUWlqemFXUG15RnVGancwM3lWZFpIR01rdEVxenFjeDVDQlVkcm1CU1hXRkJJTHhPR0FGRGs0WVgtVVRzZFl5LXpBdW9BSkRwdTdBNWM2eVAzM09HeWtkVFEycmVFYlk1S3dqSWUtMXQ0YnVOSWpqQmlzaVVSdw?oc=5",
         "pubDate": "Wed, 16 Dec 2026 09:16:33 GMT",
@@ -111,12 +111,6 @@
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWFWVnZyVzMzYVd1R3ozNjZsVkdFaHp4TlV0LUtCZExESVpsY1c4bm4xV0xFcGMzWFZFWkk0NE9OQ0lqeXJMdGp4SHNhRzUtYU9MUGtoN1pQc0JLS243d2xTbHZoUnpNN0t5ZGplM3dhYU1DTWtCT2s3RG1KTE92S2dJeU80X09RbnlFNFY5QndMdWZfUHRKU1J4SFZLMElnN29oLS1IODdDRmVuQndMVw?oc=5",
         "pubDate": "Thu, 10 Dec 2026 09:09:42 GMT",
         "source": "InfoWorld"
-      },
-      {
-        "title": "AI agents, bigger ambitions: How UiPath plans to transform the future of business in the Middle East",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT0MybnBxR2hvMlRoVDg5dHQzcHNJTThmY05VYTdGTXExZ1FWLW9RWGdRSXZKeUZKbWVlQmQ3bXVBRGlua1pzTUNMTFVJUnpHeFR4dFlMNzlicGFPNlhNOXNPbzVoTXhnMW53T0tuZ3h3U0ZndzlvdkhTOWdMUHVSbmNXcU1FcmdrS1hvd2FJRVNZZ1ozSDZJUTBVbEltaTVZVGVycV9ZR2I1Q2s0Nk5GWkVmRmpXcjJrOWJnbkJFakdGb2w2UlFyb20yZlNUVzlpRnhWYkRoZG42cS1IelIwTS1YclBXVy1lZTZoVw?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 06:00:34 GMT",
-        "source": "Gulf Business"
       },
       {
         "title": "Trustworthy and efficient generative AI and large language models for business process automation: a critical review",
@@ -131,22 +125,28 @@
         "source": "Atos"
       },
       {
-        "title": "Jio and Accenture bet $480 million on AI-powered enterprise automation",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWZrc3FjY2E3ek94d2ZlNmxTeGpMOThnbXpTSllHNmx1Ml9COHIxbDZBUzA0MnhKSVZpdmhTOHFHTEFLTmdwOXFkX21tRk44NUxGWnhSUjVZdjdjVk9wQWNTa3hRMnE0eENoR25hbFFGQUcwUnZ5UHBWS2NZUXg4WEtSQ0RtOFJEV0R2TUp3ejFkcm5pS0IycEo0R1Z5VzZ3cmpmZ1VR?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 04:35:41 GMT",
-        "source": "Indian Television Dot Com"
-      },
-      {
         "title": "ServiceNow unveils new AI tools to speed enterprise automation",
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVlHVGRwWXNVbXFQczEzY0NvTmFSQ29tU1M3dTQ4SlFJUk91ejcxWWY1Q0R6U1BiUlR3LXpWVXYwY0VHRy1LS2pzNXhrLU9OSnJWTnVHdTVmSmMwVFgyTHF5QW9RTmFWdnBMcEZlZVFoZ0huUk9COFI1UTAtM1JZTTlzZUZsWVJRb1lkSTFPU25MSzdXQnpGSHNSejZ2TnUxVjEyZGVRQ2NmektfOGNYVFdoUk83Zmw4SDJLN3dENGZ1OXRSdVBTTlZJdGw5V3JScUp4Sk52OEVnQdIB3wFBVV95cUxPbU13Sl83UHl2VjhMVE1TaWxxVHhXd2pvR0hrQjdRbTJBaUVISnloNjVSSHZkLVUydDhaQXhzU2pSMEhxeTVTenZpcVF5anVnYXh1ZWZDdERSbllOczl6Y3oxY0lYRHduT19LYXJtVWNnWkxfUHJzdk9xNTNuckZvR3Bydkl5WUZyX3JZNnhLSHRoaXVpRUplRDVYN3hhZ2NZTjh4ckpOeUlBWE1OZENDV1VMektMY08waTdQa3pQX1BxMU1LRjZPWlVfckNwdnBWN0d4bFlNUW83OVJuckln?oc=5",
         "pubDate": "Tue, 06 Oct 2026 13:42:44 GMT",
         "source": "ET CIO"
       },
       {
+        "title": "Jio and Accenture bet $480 million on AI-powered enterprise automation",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWZrc3FjY2E3ek94d2ZlNmxTeGpMOThnbXpTSllHNmx1Ml9COHIxbDZBUzA0MnhKSVZpdmhTOHFHTEFLTmdwOXFkX21tRk44NUxGWnhSUjVZdjdjVk9wQWNTa3hRMnE0eENoR25hbFFGQUcwUnZ5UHBWS2NZUXg4WEtSQ0RtOFJEV0R2TUp3ejFkcm5pS0IycEo0R1Z5VzZ3cmpmZ1VR?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 04:35:41 GMT",
+        "source": "Indian Television Dot Com"
+      },
+      {
         "title": "OpenAI Unveils Half-Price AI Model to Target Enterprise Automation",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmN5THZQLTZnZjdTSDZmRlo2ZldLSFA4M3I3NnNPaDBQMWp2RUtjTjhpN1hWU01qbGk2UllUcG5vMk5uOEpxTHpxcUpiUXNoNUxqdXVFLVQ5Q2NhRmhwWkUtb0tDUEs3VVFiWXNtTFJQcGh1RjFYWVFWajB5T0d1bXhrUnlZOXh4YS1Hb3hDOTdTZFFndjlmVEItRXRmc3oyZ1ZBeVJvRjZkeGhXcnBkcDBMY0ZwVzdRdWkzcVRvOHhBZw?oc=5",
         "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT",
         "source": "PYMNTS.com"
+      },
+      {
+        "title": "The AI Enterprise Performance Gap: Turning AI Investment Into Business Value",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1M0QVBCdG8zZ1g4Y1FTZTE5VGVZQnlYRmVDSEdrVmZENG1NUmJwNEhVaTZ0WTd0c1VXOXh4Q1dpVWlNbG92X1JaQUkzUU5BOTc4cVZGSG9CY2pJSHpUR3pqbXJCTjFCOHh6ZGdRcnMwOVp2MXRzSl9RY2I3U0haLQ?oc=5",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "source": "The Hackett Group"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
@@ -163,16 +163,16 @@
         "source": "PW"
       },
       {
+        "title": "SEBI and RBI working together on corporate bond index derivatives to deepen debt market: Tuhin Kanta Pandey",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPakpHS3NXVjZ0Qm5kRFU4TGlKdFJMUllZTXItV2ZnTXJDQ0oxcHBnbEF6eF9kYm95cHBaYXphWktTaDRZZzgtOVdpWi1pYTBCVlZzbnlBaXJvUXI4TUR0S2JMUV9xdlNtSTA0dE5TTzkwUElTUnhNb2JndUVRQjRCaVlZclRVcGRnNHdIcmpQMlJUMXdWeTFVVkszN0JLVmRHaWZsZU5NeXh6dTR1QnBnZ2xPMnJRYzVHZ3BxbTUyVS1YcHc3VXRuQVF2U1lRQ3M3NS1fdXQ4dkFpMDlXRGJUc1BSZHljenl0aEY2R3NOcEZjejZmX0HSAfsBQVVfeXFMUHhyYlNJcVdSRWY1MXdCc0RsVjlkbEdxdm41blJYZEtFczRVU0MyRzI0UGNGcm5SNXNQUXhWLXNRQmI1Q2pkMlZoNnVpcnpVcUZBVjRJWmFUU3FENG12QjNVMnlGaUNpNXRDUEVXei1BeVJmMHExUnExd2JibVRpcFdpSjBIcFhMTnpDQWlIaV84dTNDYjFvOEtVV3gxMzRpeWxsSnl4Nkt2Q29WNnVHelV1UDNkNFVHZDM3dmcyZVRHbWFJRUJENUFCcS12a3kxZHZYbjQ1b05wbkhuZFQwT1ZwcWdXUkJZSUtMeDNKMTRuN1YzRzhIOVJ6cTA?oc=5",
+        "pubDate": "Tue, 17 Nov 2026 15:51:36 GMT",
+        "source": "bfsi.economictimes.indiatimes.com"
+      },
+      {
         "title": "SEBI chief says regulator is working with RBI and Finance Ministry to improve corporate bond secondary market liquidity",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTW9MVWxGT3N2WW14YTZVX3JZQ2pCNmY1cDQ5Mk55N3pvZ2s0RjFTUmZsTXE3Z1RBTUptOHlLaUlqcnVDbnRNYWdzQlNONDE3ZzAxX01SdG9GLWVCOEFjTzNDRWRyMm9XdTQ1ZUhPSENLZWVnRWttN3EtdzRzaTVtVDZaT21lWlZXRVVtekZGbFlTa2FPYndicEM5SE9iVXh4?oc=5",
         "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
         "source": "Elets BFSI"
-      },
-      {
-        "title": "What DPDPA, RBI, and SEBI demand from the digital Indian workforce",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOempEVkNlMS1iZ19JR29ZMGctUm9sLXN2R2lMdWUwYkdXWkZqU2VCS0hsOXJEcWt6QWl1M1pMUXdrWjUtT3ZSdmlRQVo0bmh5SDN6djdDTDhfME81UXF5M2k3WEFuMlRleDFxVWQ4cFI2NlB1eUVocEY1ejBQcEtmTFJwZ3U5b2t6enlZejFDcGxoNV9nZTlVYk9DeGV4U1VhbWlGRVNKUmotS0liUkJTbGR3MlU5MmxEZTZJbmtfZTdvaEYyZ1hjSk5yYzg3SXNncUJnTDVYOVNRTnRJcm1lb2NENTNQZ9IB6wFBVV95cUxQSGQ5aWswVmhIMk5UNWx5WlJVOHRNRDJYcnVzc1VhTVpxM0Z5eWFqTmI3OW1YU0M5SmdXTjJfZDdtd0JLUVAwWGRZV0FMaVRORFpPR3NQbzhjakJiSDlZNm1FU1AydWE4LWM1Tk5QLWJzOVREbC1NcTJVTUdqQjE5LUNjeGZTUHZIa1k1TzJqdVpXNmJOYnZPc1ZZTEY3cDRya3p3ajFscmEweGZDVEotUEpqc1NpRFBfV241ZXE1aXlyWlM4MEY3dkRCQmFwcEhZeFhfMkFmbWZ2S3J1cDR0ZUVQdXZrUTV6dHQ0?oc=5",
-        "pubDate": "Thu, 06 Aug 2026 07:00:00 GMT",
-        "source": "ETLegalWorld"
       },
       {
         "title": "SEBI, RBI Launch ‘Demat 2.0’ Pilot for Tokenised Corporate Bonds, 3 Issuers Raise ₹1,025 Crore",
@@ -205,16 +205,16 @@
         "source": "Livemint"
       },
       {
-        "title": "RBI, SEBI launch India’s first tokenised corporate bond pilot",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnotaFFGMmdqQ2NXUEdkbnBTWUhMOXQ3VFlMdnhMQzVLMU0zUGJId1pmQV9BbmdFWWlJWkZuRjlCS1FYMVdOQllfbTI2bjBYeS1rMDlvdGk1M3dEVjZhaGJiVEhRdUVySi1EcVI0eVd5MW5KNHd1c3pKYkZJQUZWRzAtaVdMTUlaZHE3d19LUE5MTXRFWHdORm5udUFfV0JPa1BLMFlR0gGqAUFVX3lxTE04M21nckMzN1lDSHVVdkxhVk91TFlrbmd4SjVEZFJ5dS1xaXBRcHhpamkwX25MQ18tUTdWVVdySWJLVi1kTVRzM1JsdzlvQS11NXZvcUJIbElHZ05WaW5GNkVGeXNEdjdfRVQ0TVpzZ2tORmdDUTRoVlVtOXFZeFBBQm55Y3VJaDU0VllEdFhTZEh1THgwVHpnWWpiVjY0ZkQ0ZVpYZjMwb3RR?oc=5",
-        "pubDate": "Thu, 10 Sep 2026 07:00:00 GMT",
-        "source": "The Tribune"
-      },
-      {
         "title": "As AI poses threat to critical financial systems, how regulators are stepping up vigil",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmlIUVBab3NJT2J6NGRkZl9TUVJJTUxHUWxneGF2emRDZDVDczRFU0tUUXhlVXc3Y3VhTnU2cThod2M0MUdmYUl1dUVMUWZKSG9NM3NnMWhJYkNQaHg2cTdLaHhIOHZoWTI3MWlpaE9SUmVHVE5KYmRDUTROeUszSmhSSVpBcnAwdThqLTctU2k5RERNN1hnLVdGT1psV0pFb0pPd1plYzhOUnBJeWFoUUd3YTNlaGgwYzQzMi1NbFJGeXFIZE9HUm01QdIB0gFBVV95cUxPdmMyR2JUdkZMZko4Z1BOczZmN2EycndSb2dXd2p3WkFKb2hqdW1QOE1SQVJ5TENwOWMya2IyMHVZdmZXTFJEVlVYZ29xbG0tbWJKZ25mbjdzdFlfSjNvUnFXUkphYnQzTEhvcjg5X1U1Sy1BYWRuUm5uM20zUDktRktRTGc1VG9fZ21WNS1FamVKSDZ6cDdxM2ZvNngtZmJGcVBaWHJfbzg0N1JhZVZIYk1ySXZhcWlrVFpQa3g2enVtUFZlR01NcjV4SVc3SXV0aEE?oc=5",
         "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT",
         "source": "The Indian Express"
+      },
+      {
+        "title": "RBI, SEBI launch India’s first tokenised corporate bond pilot",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnotaFFGMmdqQ2NXUEdkbnBTWUhMOXQ3VFlMdnhMQzVLMU0zUGJId1pmQV9BbmdFWWlJWkZuRjlCS1FYMVdOQllfbTI2bjBYeS1rMDlvdGk1M3dEVjZhaGJiVEhRdUVySi1EcVI0eVd5MW5KNHd1c3pKYkZJQUZWRzAtaVdMTUlaZHE3d19LUE5MTXRFWHdORm5udUFfV0JPa1BLMFlR0gGqAUFVX3lxTE04M21nckMzN1lDSHVVdkxhVk91TFlrbmd4SjVEZFJ5dS1xaXBRcHhpamkwX25MQ18tUTdWVVdySWJLVi1kTVRzM1JsdzlvQS11NXZvcUJIbElHZ05WaW5GNkVGeXNEdjdfRVQ0TVpzZ2tORmdDUTRoVlVtOXFZeFBBQm55Y3VJaDU0VllEdFhTZEh1THgwVHpnWWpiVjY0ZkQ0ZVpYZjMwb3RR?oc=5",
+        "pubDate": "Thu, 10 Sep 2026 07:00:00 GMT",
+        "source": "The Tribune"
       },
       {
         "title": "Corporate Governance Report Must Be Placed Before Full Board, SEBI Clarifies",
