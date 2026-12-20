@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:09:37.175Z",
+  "generatedAt": "2026-12-20T00:58:17.674Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -279,16 +279,16 @@
         "source": "Coursera"
       },
       {
-        "title": "WORLDWATCH: Data privacy and protection",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xcW8wNExsYTZjd3dadUZXa0dCQWNnd0xCaTJJSFNyY2p2QkU0OGQ1eEx3TTNxV2NmQ0pMSkFzaEc1cDBhdlMxZGxrdzRmN1c4czkyRXVEeGZjTkFEWndvWkhZb3F2ck5DTGZGRDJLd1BmX3puVTZiTjRXR0FNQQ?oc=5",
-        "pubDate": "Tue, 16 Jun 2026 14:55:08 GMT",
-        "source": "Financier Worldwide"
-      },
-      {
         "title": "GDPR set the tone for regulatory action — and the AI fine pushback to come",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEFOTlpodFFQY0pTQ2lkdE5jQXczeVZCZ29pODE1ZVlCOVN1VGVVX3dnMnNTbEdIVzhDemhTSUtpUjBuTTlSVXMwUkYyLTRoRkJOTDFzcnloNDhjQUR3a3FyUkNUeG5uRHdqMnl4M1JCclBpLUZUQ0lGUG15bWZpdFZIVURhX2Z3ZkY3eUlBUFdTUnVCQXZjOVpTXzJrZzlyVkFmRFJqbjJJbUROX0d4aEllV1FySE9VVHdR?oc=5",
         "pubDate": "Fri, 29 May 2026 07:00:00 GMT",
         "source": "csoonline.com"
+      },
+      {
+        "title": "WORLDWATCH: Data privacy and protection",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xcW8wNExsYTZjd3dadUZXa0dCQWNnd0xCaTJJSFNyY2p2QkU0OGQ1eEx3TTNxV2NmQ0pMSkFzaEc1cDBhdlMxZGxrdzRmN1c4czkyRXVEeGZjTkFEWndvWkhZb3F2ck5DTGZGRDJLd1BmX3puVTZiTjRXR0FNQQ?oc=5",
+        "pubDate": "Tue, 16 Jun 2026 14:55:08 GMT",
+        "source": "Financier Worldwide"
       },
       {
         "title": "Google Fined €403 Million for GDPR Violations Over Users’ Location Data",
