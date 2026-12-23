@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:17:34.656Z",
+  "generatedAt": "2026-12-23T22:56:48.422Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -39,12 +39,6 @@
         "source": "Compliance Week"
       },
       {
-        "title": "French Investigators Freeze Ardian-Owned Santé Cie’s Assets",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLU55RFRxdHgwQzdIdE9sOTlCbVRUWXM0cGY3NC1hZUVhaldJUXZHdklkODQxd3E5MFhHczhRVVM1WFRZSEpYNEpPNDUyOUJRRHotQnZIMDZMaVd1NGx1dEVrTWJuLXRydVJ6aV9KNW44NEVYam04V0FmZHVUYkVzQVA5SFE4RS11OThEc0E0YzBmTVBTZWppZGN3TEI0Vnd0SDFFY2ZCVVNYRGIzbzFB?oc=5",
-        "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
-        "source": "Bloomberg.com"
-      },
-      {
         "title": "The implications of using AI in fraud prevention and detection",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFFTTXI0VWF6MjRMOFNKUXBVTFpkTTZOeEdHczhLUExNYW54MENXZ1k5RHVkYmY3bkY0MHN1c09VU0lWcjV2UnVoQ3ZvNUc3T2pvV29TMnJSTUVhMm42UmZFdUdRVEh6cTlUYldrUXBBWjRoX28zdW1pS1NyNXZNTjdkdlU5Q2R3SlhWd3FkUk1vTlZmV3doTkFHOXhlMUZIc0pJM0JtbVM3Z2NaVlhwZWV3TTY0RGZlamg2Zg?oc=5",
         "pubDate": "Thu, 21 May 2026 17:27:58 GMT",
@@ -73,6 +67,12 @@
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmgzeXU2OGFuZU9PaVpzTHFuSGlIY1BnTFM2dDdydGJFYUM3QzJTdXdnbFFldXI5WTA3c21xdTNYcTVzbk9ja3RQYmYxOFAzc0phVGdOOUVlWGtiR1JkaDVnaFNfV0k0RGNLa1hRQWp0eDZ5SWJYTHpGZEVlN3F6WGJqdE42WkxTVHBNUExZZVZsMGRscGRmQmhXSTR4eTY5QmdqaGVkWjk3ZEZjRlBBYmlrdU9rSmxMa3BmY2JzWUlQUHc?oc=5",
         "pubDate": "Fri, 25 Oct 2024 07:00:00 GMT",
         "source": "World Health Organization (WHO)"
+      },
+      {
+        "title": "10 Global Compliance Concerns for 2026",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYWxvS1B5U3FXUThwY0l3MjZmc2lXUVYyUkJ6RlRRbFpTbTlWVjZoQ2QxemdFTklDenU3SF85SHhEVi1mNWhQUjFacmNjdFVrenJ6cUJ5NWVmY0xXTk53dDJYRWZEdkRHVHk3M2VKMlI5RERpc0JWUnpMbmUtSnZoNXJvTkxzM0E?oc=5",
+        "pubDate": "Wed, 10 Dec 2025 08:00:00 GMT",
+        "source": "Thomson Reuters"
       }
     ],
     "artificial+intelligence+enterprise+automation": [
@@ -101,22 +101,16 @@
         "source": "Nasscom"
       },
       {
-        "title": "The most expensive job in enterprise AI is about to be automated",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWFWVnZyVzMzYVd1R3ozNjZsVkdFaHp4TlV0LUtCZExESVpsY1c4bm4xV0xFcGMzWFZFWkk0NE9OQ0lqeXJMdGp4SHNhRzUtYU9MUGtoN1pQc0JLS243d2xTbHZoUnpNN0t5ZGplM3dhYU1DTWtCT2s3RG1KTE92S2dJeU80X09RbnlFNFY5QndMdWZfUHRKU1J4SFZLMElnN29oLS1IODdDRmVuQndMVw?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
-        "source": "InfoWorld"
-      },
-      {
         "title": "IndiGo Ventures Invests in Enterprise AI Startup NuPlay AI, Extends Series A Funding",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZDh5RmdDcEpSb0c0bG1xZWZpakNpcVBmUFNCZnc2YmJXV0l6UFJrc080NDdCcm00V2dBNER6bFRCcVB4QUo5ek44bUVqZEdoV1RGazlyX0ZqRXMycTFYRXpQRHhlaC1ieXZkRndhdVJJNWdnRFZzX0hHZ1FaNHpkYmlwajd2M3FKWXlMOVU5eEg5dzhPRTdnQmxwNHpNY3RmLUZmRk9XQzZrSFF4Mm5vcWhfcHdhdS1CdGVxcVFQcldJdw?oc=5",
         "pubDate": "Mon, 21 Dec 2026 12:45:54 GMT",
         "source": "Indian Startup Times"
       },
       {
-        "title": "Trustworthy and efficient generative AI and large language models for business process automation: a critical review",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYnloZGlSTWhUcjd0Y2gwLVp1dmJfcFBoS1R4bUxma2pEY01LRzJyUExMZUZDSDZGWmZWN2lQZ0hOMjV6cWZlQUQwclBSWG80TmhtVzNxT1k5YjFGTzhSMXBPeWk2RmVicHhjTmdabk5JcFBjMC1CRGxaRExFZnBYUUZCVDVqbURxQ0FKRmtzSmtQYUh4Nl9ySmZRNGQ3LW9MYXc?oc=5",
-        "pubDate": "Tue, 17 Nov 2026 03:23:59 GMT",
-        "source": "Frontiers"
+        "title": "The most expensive job in enterprise AI is about to be automated",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWFWVnZyVzMzYVd1R3ozNjZsVkdFaHp4TlV0LUtCZExESVpsY1c4bm4xV0xFcGMzWFZFWkk0NE9OQ0lqeXJMdGp4SHNhRzUtYU9MUGtoN1pQc0JLS243d2xTbHZoUnpNN0t5ZGplM3dhYU1DTWtCT2s3RG1KTE92S2dJeU80X09RbnlFNFY5QndMdWZfUHRKU1J4SFZLMElnN29oLS1IODdDRmVuQndMVw?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "source": "InfoWorld"
       },
       {
         "title": "ServiceNow Launches AI Workflow Factory for Enterprise Automation",
@@ -125,16 +119,16 @@
         "source": "HPCwire"
       },
       {
-        "title": "When not to automate workflows: An enterprise guide",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSlZ6X1ZENklpSGxXVTBpV0ltWnFFNnB3eEdPY1FzQzl3TWJmUGJiM20xc202WXk2cWtzZU05SGFxa3RSWVJhOVk4U0JhZmpJSldVRjhMSFd3Y0Z6TUU1WFhuX0V2TWdtUkpDbmpVczJKYTBrM2FoU0xhcEJNODlPcXA4Q1EzUm5lUFQySVdlV0JlWVVY?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
-        "source": "TechTarget"
+        "title": "Trustworthy and efficient generative AI and large language models for business process automation: a critical review",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYnloZGlSTWhUcjd0Y2gwLVp1dmJfcFBoS1R4bUxma2pEY01LRzJyUExMZUZDSDZGWmZWN2lQZ0hOMjV6cWZlQUQwclBSWG80TmhtVzNxT1k5YjFGTzhSMXBPeWk2RmVicHhjTmdabk5JcFBjMC1CRGxaRExFZnBYUUZCVDVqbURxQ0FKRmtzSmtQYUh4Nl9ySmZRNGQ3LW9MYXc?oc=5",
+        "pubDate": "Tue, 17 Nov 2026 03:23:59 GMT",
+        "source": "Frontiers"
       },
       {
-        "title": "3 AI Productivity Stocks to Watch as Enterprise Automation Reshapes Margins",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHZxdi14UGlfbTNoYVdrc21vWVJJb3B5N05CRmtNMzJzazZLM3VpMVNZdnl5RXlUYndQRlJJbmRPeHpoc2RaZkJrZ1R1cUNGYW8tRGxhbkhRRW1maVd0WXJCV2tDRmpwSTRCaU1rWjkyMUVMYVFsQ25CWmtTS01FaU9sWkpHY1J6bDYtSGVocjZkS3BpZXVUb1B1Qm95aVhCU1NTblJCblVMenFtX1JPUnB2VVUwUG5ycmd4R2ViZHFkalnSAcgBQVVfeXFMUFI0WWlsNWZ3V0FqaUQ3a3Eybk4tUTNSN1RadW81RzNnd3FxZEhPOHlRNW9qSnRqd0hhc09ESlRIbmFjTHFGZVBoaFowVmxhVEFPQnpWYVdlakNFWEhIYXdRVlhvSmFYOHcxbnBmc2pJU0Fjdk82bzJ1OXhUYTlDSFRUUDNhbFBJcHpDWGF0ZEZZWFdxZnlFdWFwczJHbDhKSHh5NFpIN1l1ei1UME1Mam1NYWZLTGd5SndBWHdlRjhBQXdybFpMWVM?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 09:09:58 GMT",
-        "source": "Simply Wall St"
+        "title": "Duke signs first jersey patch deal with AI automation company Serval",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQmJEaHByeFBJX3gyc3VselQyT256WEhJa0s5LTQxcUgtX295NHdpdll6U3l2VG84a2owTFBHdk0zVnlfUDNiSWZUaVQtOVZOYkx1bnRuQUdnWmNDRFItNTE1RE1PMk5ueEZya3ZQTUlRNlpSbVFUYUloM1pTR3dWcHZiYXVaVWxZRC10VFlZWlJheHBXWmhTTWNlSjFEemtBVk1OWnZWcWtxaU9aU0dKM2l5Q1ZjQ1VpaGp4WC1MOExWZWlieFE?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 17:42:28 GMT",
+        "source": "Sports Business Journal"
       },
       {
         "title": "From automation to autonomy: Why enterprises are embracing agentic AI",
@@ -143,10 +137,16 @@
         "source": "Atos"
       },
       {
-        "title": "OpenAI Unveils Half-Price AI Model to Target Enterprise Automation",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmN5THZQLTZnZjdTSDZmRlo2ZldLSFA4M3I3NnNPaDBQMWp2RUtjTjhpN1hWU01qbGk2UllUcG5vMk5uOEpxTHpxcUpiUXNoNUxqdXVFLVQ5Q2NhRmhwWkUtb0tDUEs3VVFiWXNtTFJQcGh1RjFYWVFWajB5T0d1bXhrUnlZOXh4YS1Hb3hDOTdTZFFndjlmVEItRXRmc3oyZ1ZBeVJvRjZkeGhXcnBkcDBMY0ZwVzdRdWkzcVRvOHhBZw?oc=5",
-        "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT",
-        "source": "PYMNTS.com"
+        "title": "Why IBM Ventures invested in Leena AI: Accelerating business outcomes with domain agents",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUUZQeHJYUE1hWDlMcFQ1QzN6SDFWYmNxVC1ubWVSUWhJZVdTeTg1X3RFSmxTTnJwVDNVQjFaTms3SXJ3endJUm9JRkttUk9hT0c4UzhDWi1uQWluUlplSjh0RHJYVzBodWlrQ0dZXzBtZ0xQZ3FCQlhqX3NXQWhoTFh1dVJ0Z0JpNjdSaks0VnV5dzFST045N2VycWViYTlneG5zNkdTb3Y5aThKTjdQbDZVZ0kxal9wTEJwUEJybllaam8?oc=5",
+        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+        "source": "IBM"
+      },
+      {
+        "title": "3 AI Productivity Stocks to Watch as Enterprise Automation Reshapes Margins",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHZxdi14UGlfbTNoYVdrc21vWVJJb3B5N05CRmtNMzJzazZLM3VpMVNZdnl5RXlUYndQRlJJbmRPeHpoc2RaZkJrZ1R1cUNGYW8tRGxhbkhRRW1maVd0WXJCV2tDRmpwSTRCaU1rWjkyMUVMYVFsQ25CWmtTS01FaU9sWkpHY1J6bDYtSGVocjZkS3BpZXVUb1B1Qm95aVhCU1NTblJCblVMenFtX1JPUnB2VVUwUG5ycmd4R2ViZHFkalnSAcgBQVVfeXFMUFI0WWlsNWZ3V0FqaUQ3a3Eybk4tUTNSN1RadW81RzNnd3FxZEhPOHlRNW9qSnRqd0hhc09ESlRIbmFjTHFGZVBoaFowVmxhVEFPQnpWYVdlakNFWEhIYXdRVlhvSmFYOHcxbnBmc2pJU0Fjdk82bzJ1OXhUYTlDSFRUUDNhbFBJcHpDWGF0ZEZZWFdxZnlFdWFwczJHbDhKSHh5NFpIN1l1ei1UME1Mam1NYWZLTGd5SndBWHdlRjhBQXdybFpMWVM?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 09:09:58 GMT",
+        "source": "Simply Wall St"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
@@ -179,6 +179,12 @@
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZDJyUVNEV3A1ejJlOVhLLUQtUEFCN0R6cDNoSHR5QWNBamF0YkoxX1RZLTFDQndzX240QkUzUG1EM2NnUEVBTnhtNjVUaDdMMzkwdEJyNFI4MjdPWWRGLV9rN1J6Y3lKSzVuNjZHdEp4eWJ2aF9ncHBlZWZ5RDE3VEd4b2dHLTctSGxkbUwzbFpmNTNtNjl0Y3hKbml3MG5PbkRqdWhHZ1IySi1aQ3lwZWp2RklCRWo2UDFkQjFoZ1E5dGo1Q2dnLWE5VQ?oc=5",
         "pubDate": "Fri, 11 Sep 2026 06:08:34 GMT",
         "source": "Moneylife"
+      },
+      {
+        "title": "SEBI, RBI launch Demat 2.0 pilot for tokenised corporate bonds",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWTllV2pCcGdUYVRrNWRwSktxOVVIV2NfR2czRU5FVTRMa29zdFlBUU12N3FDVWJVREdaeGRSeDNFcEgwM1lhTVhfem56SUwxSENpb0pqZkljeHliOHY2eUpRRUJ4MGg1ZTFhOWp6LThybFJLOFdsVkhlV1E3dzFaclN2NTJLSnBhQzNkTU9lTV9WcUpOYnBOb0dxbXJON1dUdmJnc3l0UDg4dW55ZEpBdzdUSjhlQWN4dmVNRWx0NXFqSkHSAcoBQVVfeXFMUG9UN2pYNjhDWDliYjZPc1Vxenc0b25jQ1hnbzZIUHMzekZfVjI4dXBxb3BuTk5DZlhDT0Y4X2tuanVnMUNydEk1UzlmckY5STJSY3BlZXIwZHNQM3pVTzFWZTFJWUFVdkEyRlhhLURrOEZvakdsVmhqZnpyRDBCUlRCOTJHemFBMG1nZ25YV2RRX1BsWTA2VHRzRTRHcDkxRlBVTmRvbGhfcXR0UEZxY3IxZzZwbk04cWRORUpSb01XMXF0dmdkbjRvdw?oc=5",
+        "pubDate": "Thu, 10 Sep 2026 07:00:00 GMT",
+        "source": "BusinessLine"
       },
       {
         "title": "SEBI, RBI working on derivatives linked to corporate bond indices: SEBI chief",
@@ -215,12 +221,6 @@
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaW11VmJCcWdmWU5QS2FCekw4ZGE5VVhBUlJNRDZBY0tjcDkxZXFnY29Ob3A1NjQydV9YZVBQYjhXQkVBbUxrTmRwZ0RPdjRfalZUQWh6Mk11OGtoTFp2WFRZN2FuM0xva19TbC1EN1EzMVlmMGtWV1FKLTVpWnFoeFFnTy1WcEZkRjM2c1lCYzNKXzNzS0Q2TkU3T0o0TzBlOTFtbElWdml2VzhnSjV4RVdBd1U0Q2hKTUwwVGo2MnM0V0FtTWdyb1VURTNFcDB10gHWAUFVX3lxTE5QZkR1dS1iaWZxRDB2eUdLMUxJb1JvZkctYmhlXzlHYUpvUW8wYmQxM3JudjFPZjJYbERoSFhla28tcVJRM0xvbzN0SVJYdWFjaWJMSlpUQnBFUnM1Z0JIeEdLNEpqSVNrQ0dvaEpZLVZJZmUxMWZIMFRMQkNCWVJhZ1R0bEhYaUVmUldIR3EzNU9BMDl5MzczcUZfakwzT3hROXp6ZXdCTEdqZmN1cVRIanhKRDJWb19vZ2ViVkpVa3F3SVRTcThIZk9KbXFndDdDQXRmdGc?oc=5",
         "pubDate": "Tue, 26 May 2026 07:00:00 GMT",
         "source": "Business Standard"
-      },
-      {
-        "title": "Lending PAs And Wealthtech In A Converging RBI SEBI IRDAI Regulatory Landscape",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQTlXR2NTcG1GU285SkJQQ1ZOUVMyeGVISGJ4cHVaY0hodnNLUWR4ZDhiUjlJWmZfQVJuVmxYNktLTjdRSHQ4MUYxVmpQS1lFa0dCeDItb1hCYTB3eDJPc0JoWnNVU1BmWXNiZDhrWFpBLVpSemtkY0RFQ2FWa0JMT0dFZzQzU2pmbjNmWUxjX3dVbnRkcHg1dXgzODRTR1U0NGQwSFF1SEhfdHczN1l0anhtUjd3RTR3MEVNRzZuajY2ZFU1MWJBc2xHSXdOQQ?oc=5",
-        "pubDate": "Fri, 30 Jan 2026 08:00:00 GMT",
-        "source": "Legal 500"
       }
     ],
     "data+privacy+GDPR+cybersecurity": [
@@ -267,6 +267,12 @@
         "source": "Cybersecurity Insiders"
       },
       {
+        "title": "Trust Issues: September 2026",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSmppYUw4Z09QVTFHZ0pDWTFiV1BkOTFHXzFER3YxOGJVa3NRT0xXaG5iRk5vU2J6a0xhS2xDWkFGRFcxUDdWcWc1eExhbE4tZ0ZVbks3aG9DSDNNMjI1aDk4OU5kdjAyNzVRVU5Xd3FvdTlzN0FYX2gyd1VSWm5RS1Zoa1lueG5JTzhFVElldnFEdw?oc=5",
+        "pubDate": "Mon, 14 Sep 2026 07:00:00 GMT",
+        "source": "Davis Wright Tremaine"
+      },
+      {
         "title": "What Is GDPR?",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MNlhEb0xuTDdYRC02S3lWVHUxYUlGQnE2UTJzRzg1Vk9kVF9ITE9uM1F6NmVhWEhIbldJYWdZZWFkd1EyOC1LS3lXNW1nbFRXOHNDVlhuaWMydw?oc=5",
         "pubDate": "Sat, 27 Jun 2026 07:00:00 GMT",
@@ -289,12 +295,6 @@
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSldWYzZJNE9pMjJjTndwZ002SThQb1NpZzlvUG93QWVvYWxVdy1HdmJIY2ItMklKc08zRUFIUG5fZ0ZVWUdfbjJJdUYzMDFiLWVRczkzU2xUSGZhUklRQkgzMXR4R2tfb3hsSzlZQmJnYmZUTnlIbGNidlo1akpiMA?oc=5",
         "pubDate": "Mon, 15 Jun 2026 07:00:00 GMT",
         "source": "Stephenson Harwood"
-      },
-      {
-        "title": "Skadden’s GDPR Risk Compass: A Data-Driven Starting Point for Enforcement Risk Discussions",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYWNBSm1sSkp2X0xCV3ZqQXE0TzNrYjZLTEJUWjU0Y2NiQVJZb2NmUV9yZk5oa0JZdlV1RkpKUFJtU01FXzZaSzI3VmxsUUJZSHVnM1YtRUp4OEFqRW12clNMbDBVX1c3cmxQVnJ1bEppTVR4eWZkVUZMMV9aWHU3NjFrb18wVkU?oc=5",
-        "pubDate": "Thu, 18 Jun 2026 07:00:00 GMT",
-        "source": "Skadden, Arps, Slate, Meagher & Flom"
       }
     ]
   }
