@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:00:04.946Z",
+  "generatedAt": "2026-12-23T17:17:34.656Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -33,6 +33,18 @@
         "source": "Morgan Lewis"
       },
       {
+        "title": "Practitioner lessons from Prudential Life of Japan’s scandal",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWpmTTN0ckdFU3I5b0lkN2xoUTJiczVReGl4YlpYX1FjLWJaR0tIMk1BU2JZOXVzYUxCZEFQbjlKMzFVZmRXY1dGOHRZRlo0MDh2enFCTnhJbzhhcS1qWEd0X19oWEpqek9OdmZmSEZuR25UNUdleV9lVnFUdmpuWUJGZG9xME9NZGZBbmhBd1JIVkRjVGxMc1Y3dXUzbWJ3Ynh1V1hrLXBFZw?oc=5",
+        "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
+        "source": "Compliance Week"
+      },
+      {
+        "title": "French Investigators Freeze Ardian-Owned Santé Cie’s Assets",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLU55RFRxdHgwQzdIdE9sOTlCbVRUWXM0cGY3NC1hZUVhaldJUXZHdklkODQxd3E5MFhHczhRVVM1WFRZSEpYNEpPNDUyOUJRRHotQnZIMDZMaVd1NGx1dEVrTWJuLXRydVJ6aV9KNW44NEVYam04V0FmZHVUYkVzQVA5SFE4RS11OThEc0E0YzBmTVBTZWppZGN3TEI0Vnd0SDFFY2ZCVVNYRGIzbzFB?oc=5",
+        "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
+        "source": "Bloomberg.com"
+      },
+      {
         "title": "The implications of using AI in fraud prevention and detection",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFFTTXI0VWF6MjRMOFNKUXBVTFpkTTZOeEdHczhLUExNYW54MENXZ1k5RHVkYmY3bkY0MHN1c09VU0lWcjV2UnVoQ3ZvNUc3T2pvV29TMnJSTUVhMm42UmZFdUdRVEh6cTlUYldrUXBBWjRoX28zdW1pS1NyNXZNTjdkdlU5Q2R3SlhWd3FkUk1vTlZmV3doTkFHOXhlMUZIc0pJM0JtbVM3Z2NaVlhwZWV3TTY0RGZlamg2Zg?oc=5",
         "pubDate": "Thu, 21 May 2026 17:27:58 GMT",
@@ -61,18 +73,6 @@
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmgzeXU2OGFuZU9PaVpzTHFuSGlIY1BnTFM2dDdydGJFYUM3QzJTdXdnbFFldXI5WTA3c21xdTNYcTVzbk9ja3RQYmYxOFAzc0phVGdOOUVlWGtiR1JkaDVnaFNfV0k0RGNLa1hRQWp0eDZ5SWJYTHpGZEVlN3F6WGJqdE42WkxTVHBNUExZZVZsMGRscGRmQmhXSTR4eTY5QmdqaGVkWjk3ZEZjRlBBYmlrdU9rSmxMa3BmY2JzWUlQUHc?oc=5",
         "pubDate": "Fri, 25 Oct 2024 07:00:00 GMT",
         "source": "World Health Organization (WHO)"
-      },
-      {
-        "title": "10 Global Compliance Concerns for 2026",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYWxvS1B5U3FXUThwY0l3MjZmc2lXUVYyUkJ6RlRRbFpTbTlWVjZoQ2QxemdFTklDenU3SF85SHhEVi1mNWhQUjFacmNjdFVrenJ6cUJ5NWVmY0xXTk53dDJYRWZEdkRHVHk3M2VKMlI5RERpc0JWUnpMbmUtSnZoNXJvTkxzM0E?oc=5",
-        "pubDate": "Wed, 10 Dec 2025 08:00:00 GMT",
-        "source": "Thomson Reuters"
-      },
-      {
-        "title": "Compliance, Enforcement and Investigations in Asia – 2024 Reflections and What We’re Watching in 2025",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUnlLc3NKbUNEMXIydks4WHFPemFRcm5RQTFqV0JqQjNKMFE0TjJRM2luRGRfRXRUN1o2ekVJa1dpUXVOOXRoX19ZajVMVVRpaGlsVlp1amdFUHNGc0RJTzRHLVZJYnl6R3hfcWd6VzhkclBuUmFHUGVYdkRIT0NvLUpFZ1Y0b2tHTzZBSGpRWU1hQUNxYjQ2M3BuU2Z1LUtlcUZRWnZadm9iQ0FKUTRPXzhXU0tRZWNUTlZrdk9aZGY5TXhsZEU2OEtGUnpQMTJU?oc=5",
-        "pubDate": "Mon, 13 Jan 2025 08:00:00 GMT",
-        "source": "Ropes & Gray"
       }
     ],
     "artificial+intelligence+enterprise+automation": [
@@ -89,16 +89,16 @@
         "source": "Built In"
       },
       {
-        "title": "AI Agents vs Traditional Automation: What Enterprises Need to Know",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHkyU3pQeEItcXduV0FQLTlIMWtlQW82WmlSbDNYYmZSeVd3U01NVTdMUnI4TmxNYy1Gd1lvLVdXaEFSMVFyTHNzSDJCbDNaRndnaVgzaTBlN3djQUFxcDZwZEZEVU55X2FLZzZIVkliSm91Q1o0X2oxUEJ2cmdEVEpSYi1GNEZyVFdCZjFSVzJaS0hkOHlGZnlNa2lDajRSZVhRa0Vka285UQ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 08:38:30 GMT",
-        "source": "Nasscom"
-      },
-      {
         "title": "Coforge expands Azure AI capabilities to automate IT operations",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVHRm1RMUdEcmQ3NnQzak1hTlNzYmxpRTJqajZNWEJjanppRUg5UGdPclg4S1BCUjdtRHp5VU1kNTlPRWVyY1hJVUNicVVDbG1mMGlVU1B0NVRKLWVibnljXzVBa1lKVV9XWWwwbS1wT1h6eV9mS1NQNm1xMnNzam5udWhLZnpyZlBWNFZYakFVM2V0MFRQZk5wd2xLaWdLT25FVXpJMV84T0ZJRUJBd1RGb0l5aWpWdWfSAboBQVVfeXFMT1V1R0ZtUTFHRHJkNzZ0M2pNYU5Tc2JsaUUyamo2TVhCY2p6aUVIOVBnT3JYOEtQQlI3bUR6eVVNZDU5T0VlcmNYSVVDYnFVQ2xtZjBpVVNQdDVUSi1lYm55Y181QWtZSlVfV1lsMG0tcE9YenlfZktTUDZtcTJzc2pubnVoS2Z6cmZQVjRWWGpBVTNldDBUUGZOcHdsS2lnS09uRVV6STFfOE9GSUVCQXdURm9JeWlqVnVn?oc=5",
         "pubDate": "Mon, 21 Dec 2026 13:28:10 GMT",
         "source": "DQ"
+      },
+      {
+        "title": "AI Agents vs Traditional Automation: What Enterprises Need to Know",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHkyU3pQeEItcXduV0FQLTlIMWtlQW82WmlSbDNYYmZSeVd3U01NVTdMUnI4TmxNYy1Gd1lvLVdXaEFSMVFyTHNzSDJCbDNaRndnaVgzaTBlN3djQUFxcDZwZEZEVU55X2FLZzZIVkliSm91Q1o0X2oxUEJ2cmdEVEpSYi1GNEZyVFdCZjFSVzJaS0hkOHlGZnlNa2lDajRSZVhRa0Vka285UQ?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 08:38:30 GMT",
+        "source": "Nasscom"
       },
       {
         "title": "The most expensive job in enterprise AI is about to be automated",
@@ -131,16 +131,16 @@
         "source": "TechTarget"
       },
       {
-        "title": "From automation to autonomy: Why enterprises are embracing agentic AI",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkxSYTBEWGxRdFlUck16Y2JpcC02d3BfaHB0ZGtPX2RzbzhELWx4V2pWRWpadGNfNVU1VnY5RVd0cVZjc1hPLXFNcF9IOUdKVU9VLVJSanE0a0xPY3ZPNGdTeUlrWUd6aUMyemg3VUpkQkEzY0JUNDBqT2dzTWlXZTJjX0lwZ2ptaDFrQ1pIZmNrZ3VLcVQ1Ri1mekU1NHhWbkwwZg?oc=5",
-        "pubDate": "Mon, 19 Oct 2026 23:43:29 GMT",
-        "source": "Atos"
-      },
-      {
         "title": "3 AI Productivity Stocks to Watch as Enterprise Automation Reshapes Margins",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHZxdi14UGlfbTNoYVdrc21vWVJJb3B5N05CRmtNMzJzazZLM3VpMVNZdnl5RXlUYndQRlJJbmRPeHpoc2RaZkJrZ1R1cUNGYW8tRGxhbkhRRW1maVd0WXJCV2tDRmpwSTRCaU1rWjkyMUVMYVFsQ25CWmtTS01FaU9sWkpHY1J6bDYtSGVocjZkS3BpZXVUb1B1Qm95aVhCU1NTblJCblVMenFtX1JPUnB2VVUwUG5ycmd4R2ViZHFkalnSAcgBQVVfeXFMUFI0WWlsNWZ3V0FqaUQ3a3Eybk4tUTNSN1RadW81RzNnd3FxZEhPOHlRNW9qSnRqd0hhc09ESlRIbmFjTHFGZVBoaFowVmxhVEFPQnpWYVdlakNFWEhIYXdRVlhvSmFYOHcxbnBmc2pJU0Fjdk82bzJ1OXhUYTlDSFRUUDNhbFBJcHpDWGF0ZEZZWFdxZnlFdWFwczJHbDhKSHh5NFpIN1l1ei1UME1Mam1NYWZLTGd5SndBWHdlRjhBQXdybFpMWVM?oc=5",
         "pubDate": "Sat, 19 Dec 2026 09:09:58 GMT",
         "source": "Simply Wall St"
+      },
+      {
+        "title": "From automation to autonomy: Why enterprises are embracing agentic AI",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkxSYTBEWGxRdFlUck16Y2JpcC02d3BfaHB0ZGtPX2RzbzhELWx4V2pWRWpadGNfNVU1VnY5RVd0cVZjc1hPLXFNcF9IOUdKVU9VLVJSanE0a0xPY3ZPNGdTeUlrWUd6aUMyemg3VUpkQkEzY0JUNDBqT2dzTWlXZTJjX0lwZ2ptaDFrQ1pIZmNrZ3VLcVQ1Ri1mekU1NHhWbkwwZg?oc=5",
+        "pubDate": "Mon, 19 Oct 2026 23:43:29 GMT",
+        "source": "Atos"
       },
       {
         "title": "OpenAI Unveils Half-Price AI Model to Target Enterprise Automation",
@@ -217,10 +217,10 @@
         "source": "Business Standard"
       },
       {
-        "title": "SEBI, RBI Plan Corporate Bond Index Derivatives",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNU40dmRzRzVYZkU5TUVVNVZnSkJ6dzdtalNaend4U0RkTGVraHZPU2gxcW44QVY0eUZsZkhSVE9HQVRtR25ONlNHUzhsWEZDWFplOXJNbWRjYWgwRnJuMEo2MHFwLTZvYTg0MXNyc1VFR3plMW5DQlVBZlFsMXdSellveUJscUNPQXhxSQ?oc=5",
-        "pubDate": "Tue, 09 Jun 2026 07:00:00 GMT",
-        "source": "Kotak Neo"
+        "title": "Lending PAs And Wealthtech In A Converging RBI SEBI IRDAI Regulatory Landscape",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQTlXR2NTcG1GU285SkJQQ1ZOUVMyeGVISGJ4cHVaY0hodnNLUWR4ZDhiUjlJWmZfQVJuVmxYNktLTjdRSHQ4MUYxVmpQS1lFa0dCeDItb1hCYTB3eDJPc0JoWnNVU1BmWXNiZDhrWFpBLVpSemtkY0RFQ2FWa0JMT0dFZzQzU2pmbjNmWUxjX3dVbnRkcHg1dXgzODRTR1U0NGQwSFF1SEhfdHczN1l0anhtUjd3RTR3MEVNRzZuajY2ZFU1MWJBc2xHSXdOQQ?oc=5",
+        "pubDate": "Fri, 30 Jan 2026 08:00:00 GMT",
+        "source": "Legal 500"
       }
     ],
     "data+privacy+GDPR+cybersecurity": [
@@ -255,16 +255,16 @@
         "source": "Garrigues"
       },
       {
-        "title": "A GDPR-ready processor still has work to do for India’s DPDP Act",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGRVTUc0alRIQk5PaUl5NWs4ODF2cFJTNjEwWERyRGRkdWlOTlB1X29XX0JtTkdyWTdueUNZTmhsYzM1aXdWeDVUU0VxRWIwenZ6NU9sQkt3cTRGb0EyX25udlFyNnFFOWI4aE1PYnNUdTJNT0J1NUFoV1MtNnRCNXkxejNNWHNqQ0czVEJ5OGloVTg1NWdBMVJoNndCRHBpMjVfUUxR?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
-        "source": "Cybersecurity Insiders"
-      },
-      {
         "title": "DPDP framework needs clearer cyber security benchmarks, say legal experts",
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN21UeTlDQnJ2UUNVTlFhNUJIRkxnVkNDZU1QWUdQXzlDaVhhSF9iVmduZVl5TTlmeXh4ZFJIZHVvU3c4SlFrSFFkeGI3eGpIOGM3aU1NalJUU2h5a09Nem1vRUhjYk5fVXpFWm4wTXEwR2Q4MnZlbHFrTWlqalR0SXZpYUhSeGZsWi12OWV1Y1gxZGVacF9Va1IwNHNXcmxFS1VFTWJhaEd3cXgxT3RGWERZOEpra0VMUG05RFg3dGN4UzhZTDRTUnpWZVU0dkNFY0oyMWNycXXSAd4BQVVfeXFMTnE0WUUwQW1SYmNvTDBTUlBJVjdjdVlCMThzdVlBNVVmbmpKUGJZbzZRRU1UVFdwano5ZkUzNjBQS01XYjJwekxpcjM1YU40THI3RHNNdFY4QVJEUnk0eV9pal9haEdsOGdhRDZjQTFHaXJIX3k2MlpzN09oQXh3WDQxSWp6SHJNdTVTNmhrMU1CX1JPU3A4dE9mMG40bzRSVGpIWnlLblkzVVZzY3RWUUlrczNtTWlWV0E3emdrZHdzbHB2N1ljWjFjbUl4REJ6ZTcxMVNiaWhYQndhUVBB?oc=5",
         "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
         "source": "ETLegalWorld"
+      },
+      {
+        "title": "A GDPR-ready processor still has work to do for India’s DPDP Act",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGRVTUc0alRIQk5PaUl5NWs4ODF2cFJTNjEwWERyRGRkdWlOTlB1X29XX0JtTkdyWTdueUNZTmhsYzM1aXdWeDVUU0VxRWIwenZ6NU9sQkt3cTRGb0EyX25udlFyNnFFOWI4aE1PYnNUdTJNT0J1NUFoV1MtNnRCNXkxejNNWHNqQ0czVEJ5OGloVTg1NWdBMVJoNndCRHBpMjVfUUxR?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
+        "source": "Cybersecurity Insiders"
       },
       {
         "title": "What Is GDPR?",
