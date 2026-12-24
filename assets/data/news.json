@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:56:48.422Z",
+  "generatedAt": "2026-12-24T03:15:26.071Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -89,22 +89,10 @@
         "source": "Built In"
       },
       {
-        "title": "Coforge expands Azure AI capabilities to automate IT operations",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVHRm1RMUdEcmQ3NnQzak1hTlNzYmxpRTJqajZNWEJjanppRUg5UGdPclg4S1BCUjdtRHp5VU1kNTlPRWVyY1hJVUNicVVDbG1mMGlVU1B0NVRKLWVibnljXzVBa1lKVV9XWWwwbS1wT1h6eV9mS1NQNm1xMnNzam5udWhLZnpyZlBWNFZYakFVM2V0MFRQZk5wd2xLaWdLT25FVXpJMV84T0ZJRUJBd1RGb0l5aWpWdWfSAboBQVVfeXFMT1V1R0ZtUTFHRHJkNzZ0M2pNYU5Tc2JsaUUyamo2TVhCY2p6aUVIOVBnT3JYOEtQQlI3bUR6eVVNZDU5T0VlcmNYSVVDYnFVQ2xtZjBpVVNQdDVUSi1lYm55Y181QWtZSlVfV1lsMG0tcE9YenlfZktTUDZtcTJzc2pubnVoS2Z6cmZQVjRWWGpBVTNldDBUUGZOcHdsS2lnS09uRVV6STFfOE9GSUVCQXdURm9JeWlqVnVn?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 13:28:10 GMT",
-        "source": "DQ"
-      },
-      {
         "title": "AI Agents vs Traditional Automation: What Enterprises Need to Know",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHkyU3pQeEItcXduV0FQLTlIMWtlQW82WmlSbDNYYmZSeVd3U01NVTdMUnI4TmxNYy1Gd1lvLVdXaEFSMVFyTHNzSDJCbDNaRndnaVgzaTBlN3djQUFxcDZwZEZEVU55X2FLZzZIVkliSm91Q1o0X2oxUEJ2cmdEVEpSYi1GNEZyVFdCZjFSVzJaS0hkOHlGZnlNa2lDajRSZVhRa0Vka285UQ?oc=5",
         "pubDate": "Fri, 18 Dec 2026 08:38:30 GMT",
         "source": "Nasscom"
-      },
-      {
-        "title": "IndiGo Ventures Invests in Enterprise AI Startup NuPlay AI, Extends Series A Funding",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZDh5RmdDcEpSb0c0bG1xZWZpakNpcVBmUFNCZnc2YmJXV0l6UFJrc080NDdCcm00V2dBNER6bFRCcVB4QUo5ek44bUVqZEdoV1RGazlyX0ZqRXMycTFYRXpQRHhlaC1ieXZkRndhdVJJNWdnRFZzX0hHZ1FaNHpkYmlwajd2M3FKWXlMOVU5eEg5dzhPRTdnQmxwNHpNY3RmLUZmRk9XQzZrSFF4Mm5vcWhfcHdhdS1CdGVxcVFQcldJdw?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 12:45:54 GMT",
-        "source": "Indian Startup Times"
       },
       {
         "title": "The most expensive job in enterprise AI is about to be automated",
@@ -113,22 +101,16 @@
         "source": "InfoWorld"
       },
       {
-        "title": "ServiceNow Launches AI Workflow Factory for Enterprise Automation",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTVRQzhrSXpCTXhrczBBVXpBbkUxZXo5cVkwUDdUXzVZNTRVd2pWSDdONENRR2Q2SldjZU5qNGsxUWlqemFXUG15RnVGancwM3lWZFpIR01rdEVxenFjeDVDQlVkcm1CU1hXRkJJTHhPR0FGRGs0WVgtVVRzZFl5LXpBdW9BSkRwdTdBNWM2eVAzM09HeWtkVFEycmVFYlk1S3dqSWUtMXQ0YnVOSWpqQmlzaVVSdw?oc=5",
-        "pubDate": "Wed, 16 Dec 2026 09:16:33 GMT",
-        "source": "HPCwire"
-      },
-      {
         "title": "Trustworthy and efficient generative AI and large language models for business process automation: a critical review",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYnloZGlSTWhUcjd0Y2gwLVp1dmJfcFBoS1R4bUxma2pEY01LRzJyUExMZUZDSDZGWmZWN2lQZ0hOMjV6cWZlQUQwclBSWG80TmhtVzNxT1k5YjFGTzhSMXBPeWk2RmVicHhjTmdabk5JcFBjMC1CRGxaRExFZnBYUUZCVDVqbURxQ0FKRmtzSmtQYUh4Nl9ySmZRNGQ3LW9MYXc?oc=5",
         "pubDate": "Tue, 17 Nov 2026 03:23:59 GMT",
         "source": "Frontiers"
       },
       {
-        "title": "Duke signs first jersey patch deal with AI automation company Serval",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQmJEaHByeFBJX3gyc3VselQyT256WEhJa0s5LTQxcUgtX295NHdpdll6U3l2VG84a2owTFBHdk0zVnlfUDNiSWZUaVQtOVZOYkx1bnRuQUdnWmNDRFItNTE1RE1PMk5ueEZya3ZQTUlRNlpSbVFUYUloM1pTR3dWcHZiYXVaVWxZRC10VFlZWlJheHBXWmhTTWNlSjFEemtBVk1OWnZWcWtxaU9aU0dKM2l5Q1ZjQ1VpaGp4WC1MOExWZWlieFE?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 17:42:28 GMT",
-        "source": "Sports Business Journal"
+        "title": "ServiceNow Launches AI Workflow Factory for Enterprise Automation",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTVRQzhrSXpCTXhrczBBVXpBbkUxZXo5cVkwUDdUXzVZNTRVd2pWSDdONENRR2Q2SldjZU5qNGsxUWlqemFXUG15RnVGancwM3lWZFpIR01rdEVxenFjeDVDQlVkcm1CU1hXRkJJTHhPR0FGRGs0WVgtVVRzZFl5LXpBdW9BSkRwdTdBNWM2eVAzM09HeWtkVFEycmVFYlk1S3dqSWUtMXQ0YnVOSWpqQmlzaVVSdw?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 09:16:33 GMT",
+        "source": "HPCwire"
       },
       {
         "title": "From automation to autonomy: Why enterprises are embracing agentic AI",
@@ -137,16 +119,34 @@
         "source": "Atos"
       },
       {
-        "title": "Why IBM Ventures invested in Leena AI: Accelerating business outcomes with domain agents",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUUZQeHJYUE1hWDlMcFQ1QzN6SDFWYmNxVC1ubWVSUWhJZVdTeTg1X3RFSmxTTnJwVDNVQjFaTms3SXJ3endJUm9JRkttUk9hT0c4UzhDWi1uQWluUlplSjh0RHJYVzBodWlrQ0dZXzBtZ0xQZ3FCQlhqX3NXQWhoTFh1dVJ0Z0JpNjdSaks0VnV5dzFST045N2VycWViYTlneG5zNkdTb3Y5aThKTjdQbDZVZ0kxal9wTEJwUEJybllaam8?oc=5",
-        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
-        "source": "IBM"
-      },
-      {
         "title": "3 AI Productivity Stocks to Watch as Enterprise Automation Reshapes Margins",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHZxdi14UGlfbTNoYVdrc21vWVJJb3B5N05CRmtNMzJzazZLM3VpMVNZdnl5RXlUYndQRlJJbmRPeHpoc2RaZkJrZ1R1cUNGYW8tRGxhbkhRRW1maVd0WXJCV2tDRmpwSTRCaU1rWjkyMUVMYVFsQ25CWmtTS01FaU9sWkpHY1J6bDYtSGVocjZkS3BpZXVUb1B1Qm95aVhCU1NTblJCblVMenFtX1JPUnB2VVUwUG5ycmd4R2ViZHFkalnSAcgBQVVfeXFMUFI0WWlsNWZ3V0FqaUQ3a3Eybk4tUTNSN1RadW81RzNnd3FxZEhPOHlRNW9qSnRqd0hhc09ESlRIbmFjTHFGZVBoaFowVmxhVEFPQnpWYVdlakNFWEhIYXdRVlhvSmFYOHcxbnBmc2pJU0Fjdk82bzJ1OXhUYTlDSFRUUDNhbFBJcHpDWGF0ZEZZWFdxZnlFdWFwczJHbDhKSHh5NFpIN1l1ei1UME1Mam1NYWZLTGd5SndBWHdlRjhBQXdybFpMWVM?oc=5",
         "pubDate": "Sat, 19 Dec 2026 09:09:58 GMT",
         "source": "Simply Wall St"
+      },
+      {
+        "title": "ServiceNow unveils new AI tools to speed enterprise automation",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVlHVGRwWXNVbXFQczEzY0NvTmFSQ29tU1M3dTQ4SlFJUk91ejcxWWY1Q0R6U1BiUlR3LXpWVXYwY0VHRy1LS2pzNXhrLU9OSnJWTnVHdTVmSmMwVFgyTHF5QW9RTmFWdnBMcEZlZVFoZ0huUk9COFI1UTAtM1JZTTlzZUZsWVJRb1lkSTFPU25MSzdXQnpGSHNSejZ2TnUxVjEyZGVRQ2NmektfOGNYVFdoUk83Zmw4SDJLN3dENGZ1OXRSdVBTTlZJdGw5V3JScUp4Sk52OEVnQdIB3wFBVV95cUxPbU13Sl83UHl2VjhMVE1TaWxxVHhXd2pvR0hrQjdRbTJBaUVISnloNjVSSHZkLVUydDhaQXhzU2pSMEhxeTVTenZpcVF5anVnYXh1ZWZDdERSbllOczl6Y3oxY0lYRHduT19LYXJtVWNnWkxfUHJzdk9xNTNuckZvR3Bydkl5WUZyX3JZNnhLSHRoaXVpRUplRDVYN3hhZ2NZTjh4ckpOeUlBWE1OZENDV1VMektMY08waTdQa3pQX1BxMU1LRjZPWlVfckNwdnBWN0d4bFlNUW83OVJuckln?oc=5",
+        "pubDate": "Tue, 06 Oct 2026 13:42:44 GMT",
+        "source": "ET CIO"
+      },
+      {
+        "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications - Communications of the ACM -",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5",
+        "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
+        "source": "Communications of the ACM -"
+      },
+      {
+        "title": "OpenAI Unveils Half-Price AI Model to Target Enterprise Automation",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmN5THZQLTZnZjdTSDZmRlo2ZldLSFA4M3I3NnNPaDBQMWp2RUtjTjhpN1hWU01qbGk2UllUcG5vMk5uOEpxTHpxcUpiUXNoNUxqdXVFLVQ5Q2NhRmhwWkUtb0tDUEs3VVFiWXNtTFJQcGh1RjFYWVFWajB5T0d1bXhrUnlZOXh4YS1Hb3hDOTdTZFFndjlmVEItRXRmc3oyZ1ZBeVJvRjZkeGhXcnBkcDBMY0ZwVzdRdWkzcVRvOHhBZw?oc=5",
+        "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT",
+        "source": "PYMNTS.com"
+      },
+      {
+        "title": "The AI Enterprise Performance Gap: Turning AI Investment Into Business Value",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1M0QVBCdG8zZ1g4Y1FTZTE5VGVZQnlYRmVDSEdrVmZENG1NUmJwNEhVaTZ0WTd0c1VXOXh4Q1dpVWlNbG92X1JaQUkzUU5BOTc4cVZGSG9CY2pJSHpUR3pqbXJCTjFCOHh6ZGdRcnMwOVp2MXRzSl9RY2I3U0haLQ?oc=5",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "source": "The Hackett Group"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
@@ -179,12 +179,6 @@
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZDJyUVNEV3A1ejJlOVhLLUQtUEFCN0R6cDNoSHR5QWNBamF0YkoxX1RZLTFDQndzX240QkUzUG1EM2NnUEVBTnhtNjVUaDdMMzkwdEJyNFI4MjdPWWRGLV9rN1J6Y3lKSzVuNjZHdEp4eWJ2aF9ncHBlZWZ5RDE3VEd4b2dHLTctSGxkbUwzbFpmNTNtNjl0Y3hKbml3MG5PbkRqdWhHZ1IySi1aQ3lwZWp2RklCRWo2UDFkQjFoZ1E5dGo1Q2dnLWE5VQ?oc=5",
         "pubDate": "Fri, 11 Sep 2026 06:08:34 GMT",
         "source": "Moneylife"
-      },
-      {
-        "title": "SEBI, RBI launch Demat 2.0 pilot for tokenised corporate bonds",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWTllV2pCcGdUYVRrNWRwSktxOVVIV2NfR2czRU5FVTRMa29zdFlBUU12N3FDVWJVREdaeGRSeDNFcEgwM1lhTVhfem56SUwxSENpb0pqZkljeHliOHY2eUpRRUJ4MGg1ZTFhOWp6LThybFJLOFdsVkhlV1E3dzFaclN2NTJLSnBhQzNkTU9lTV9WcUpOYnBOb0dxbXJON1dUdmJnc3l0UDg4dW55ZEpBdzdUSjhlQWN4dmVNRWx0NXFqSkHSAcoBQVVfeXFMUG9UN2pYNjhDWDliYjZPc1Vxenc0b25jQ1hnbzZIUHMzekZfVjI4dXBxb3BuTk5DZlhDT0Y4X2tuanVnMUNydEk1UzlmckY5STJSY3BlZXIwZHNQM3pVTzFWZTFJWUFVdkEyRlhhLURrOEZvakdsVmhqZnpyRDBCUlRCOTJHemFBMG1nZ25YV2RRX1BsWTA2VHRzRTRHcDkxRlBVTmRvbGhfcXR0UEZxY3IxZzZwbk04cWRORUpSb01XMXF0dmdkbjRvdw?oc=5",
-        "pubDate": "Thu, 10 Sep 2026 07:00:00 GMT",
-        "source": "BusinessLine"
       },
       {
         "title": "SEBI, RBI working on derivatives linked to corporate bond indices: SEBI chief",
@@ -221,6 +215,12 @@
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaW11VmJCcWdmWU5QS2FCekw4ZGE5VVhBUlJNRDZBY0tjcDkxZXFnY29Ob3A1NjQydV9YZVBQYjhXQkVBbUxrTmRwZ0RPdjRfalZUQWh6Mk11OGtoTFp2WFRZN2FuM0xva19TbC1EN1EzMVlmMGtWV1FKLTVpWnFoeFFnTy1WcEZkRjM2c1lCYzNKXzNzS0Q2TkU3T0o0TzBlOTFtbElWdml2VzhnSjV4RVdBd1U0Q2hKTUwwVGo2MnM0V0FtTWdyb1VURTNFcDB10gHWAUFVX3lxTE5QZkR1dS1iaWZxRDB2eUdLMUxJb1JvZkctYmhlXzlHYUpvUW8wYmQxM3JudjFPZjJYbERoSFhla28tcVJRM0xvbzN0SVJYdWFjaWJMSlpUQnBFUnM1Z0JIeEdLNEpqSVNrQ0dvaEpZLVZJZmUxMWZIMFRMQkNCWVJhZ1R0bEhYaUVmUldIR3EzNU9BMDl5MzczcUZfakwzT3hROXp6ZXdCTEdqZmN1cVRIanhKRDJWb19vZ2ViVkpVa3F3SVRTcThIZk9KbXFndDdDQXRmdGc?oc=5",
         "pubDate": "Tue, 26 May 2026 07:00:00 GMT",
         "source": "Business Standard"
+      },
+      {
+        "title": "Lending PAs And Wealthtech In A Converging RBI SEBI IRDAI Regulatory Landscape",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQTlXR2NTcG1GU285SkJQQ1ZOUVMyeGVISGJ4cHVaY0hodnNLUWR4ZDhiUjlJWmZfQVJuVmxYNktLTjdRSHQ4MUYxVmpQS1lFa0dCeDItb1hCYTB3eDJPc0JoWnNVU1BmWXNiZDhrWFpBLVpSemtkY0RFQ2FWa0JMT0dFZzQzU2pmbjNmWUxjX3dVbnRkcHg1dXgzODRTR1U0NGQwSFF1SEhfdHczN1l0anhtUjd3RTR3MEVNRzZuajY2ZFU1MWJBc2xHSXdOQQ?oc=5",
+        "pubDate": "Fri, 30 Jan 2026 08:00:00 GMT",
+        "source": "Legal 500"
       }
     ],
     "data+privacy+GDPR+cybersecurity": [
