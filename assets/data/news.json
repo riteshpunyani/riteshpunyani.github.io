@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:45:07.020Z",
+  "generatedAt": "2026-12-24T22:55:36.392Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -45,6 +45,12 @@
         "source": "kpmg.com"
       },
       {
+        "title": "French Investigators Freeze Ardian-Owned Santé Cie’s Assets",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLU55RFRxdHgwQzdIdE9sOTlCbVRUWXM0cGY3NC1hZUVhaldJUXZHdklkODQxd3E5MFhHczhRVVM1WFRZSEpYNEpPNDUyOUJRRHotQnZIMDZMaVd1NGx1dEVrTWJuLXRydVJ6aV9KNW44NEVYam04V0FmZHVUYkVzQVA5SFE4RS11OThEc0E0YzBmTVBTZWppZGN3TEI0Vnd0SDFFY2ZCVVNYRGIzbzFB?oc=5",
+        "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
+        "source": "Bloomberg.com"
+      },
+      {
         "title": "Firm expands white collar & government investigations practice with partners Anne Murray and Guy Singer",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU3FtcTVGQkx4NUFTRHBOWUFyYUZlU1Y1RmZSQ3hwbEtodFZLMzJTNkVOOF80Rm9JaFFkWS1UTkowR3kwNEZRSVFPbG9aR18tT3phV05jc1gwNW5UUVZET280OERyc1J0MzNJaXR6THRFc2pTUEJ4SllWMWkxaGNTb09xS21hak1yNkprVjZIaDZHcHNxQmpDVzVVU0VxSDFDQml0VGxUSlBtMnZIOXNzQ1ozbVVKc2pxNFFkU1V4LUgtcE1uYnZFbU5mZzQ1MjczVm9qMVpn?oc=5",
         "pubDate": "Thu, 25 Jun 2026 23:49:37 GMT",
@@ -67,12 +73,6 @@
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmgzeXU2OGFuZU9PaVpzTHFuSGlIY1BnTFM2dDdydGJFYUM3QzJTdXdnbFFldXI5WTA3c21xdTNYcTVzbk9ja3RQYmYxOFAzc0phVGdOOUVlWGtiR1JkaDVnaFNfV0k0RGNLa1hRQWp0eDZ5SWJYTHpGZEVlN3F6WGJqdE42WkxTVHBNUExZZVZsMGRscGRmQmhXSTR4eTY5QmdqaGVkWjk3ZEZjRlBBYmlrdU9rSmxMa3BmY2JzWUlQUHc?oc=5",
         "pubDate": "Fri, 25 Oct 2024 07:00:00 GMT",
         "source": "World Health Organization (WHO)"
-      },
-      {
-        "title": "10 Global Compliance Concerns for 2026",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYWxvS1B5U3FXUThwY0l3MjZmc2lXUVYyUkJ6RlRRbFpTbTlWVjZoQ2QxemdFTklDenU3SF85SHhEVi1mNWhQUjFacmNjdFVrenJ6cUJ5NWVmY0xXTk53dDJYRWZEdkRHVHk3M2VKMlI5RERpc0JWUnpMbmUtSnZoNXJvTkxzM0E?oc=5",
-        "pubDate": "Wed, 10 Dec 2025 08:00:00 GMT",
-        "source": "Thomson Reuters"
       }
     ],
     "artificial+intelligence+enterprise+automation": [
@@ -83,21 +83,21 @@
         "source": "KDnuggets"
       },
       {
-        "title": "Indian AI companies showcase homegrown technologies at Dubai AI Festival 2026",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFYwZHNfNFQ1MmtoOElqX2NFN1Z6aUk2VGVMeEtmX1lwd1FYbUF3UElsczBpQkhPMWRfbllwRHNhX0pVeXdkTUpFTjlwS2hyS21UeWpZRl9xQ0ptTEZzaG5iWDJ0UnpXSDlkaUZpSjMxOXZVVmhVRHozcTBUWDZzRG0tRFlBZTg4c3JqNDNXdEE4M1ZoVDV1d3V2QldvSjVNSVlGMU9B?oc=5",
-        "pubDate": "Wed, 23 Dec 2026 19:14:34 GMT",
-        "source": "DD News"
-      },
-      {
         "title": "15 Artificial Intelligence Companies in Munich to Know",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NYk1NV29XN2xaT3hoYnRZcGNqZFJiQU5VeGJCcDNkU09PZXY4Vk1wRHhpSFBybDhmeTJqUWJBSG1uaVc1UFZZUmJmR20yd2o5SW9wUENFekkyRmFKZk9GX1dQRU9pMUVsdUw4bg?oc=5",
         "pubDate": "Tue, 22 Dec 2026 17:35:05 GMT",
         "source": "Built In"
       },
       {
+        "title": "Indian AI companies showcase homegrown technologies at Dubai AI Festival 2026",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFYwZHNfNFQ1MmtoOElqX2NFN1Z6aUk2VGVMeEtmX1lwd1FYbUF3UElsczBpQkhPMWRfbllwRHNhX0pVeXdkTUpFTjlwS2hyS21UeWpZRl9xQ0ptTEZzaG5iWDJ0UnpXSDlkaUZpSjMxOXZVVmhVRHozcTBUWDZzRG0tRFlBZTg4c3JqNDNXdEE4M1ZoVDV1d3V2QldvSjVNSVlGMU9B?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 19:14:34 GMT",
+        "source": "DD News"
+      },
+      {
         "title": "AI Agents vs Traditional Automation: What Enterprises Need to Know",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHkyU3pQeEItcXduV0FQLTlIMWtlQW82WmlSbDNYYmZSeVd3U01NVTdMUnI4TmxNYy1Gd1lvLVdXaEFSMVFyTHNzSDJCbDNaRndnaVgzaTBlN3djQUFxcDZwZEZEVU55X2FLZzZIVkliSm91Q1o0X2oxUEJ2cmdEVEpSYi1GNEZyVFdCZjFSVzJaS0hkOHlGZnlNa2lDajRSZVhRa0Vka285UQ?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 16:42:14 GMT",
+        "pubDate": "Fri, 18 Dec 2026 08:38:30 GMT",
         "source": "Nasscom"
       },
       {
@@ -131,16 +131,16 @@
         "source": "ET CIO"
       },
       {
-        "title": "3 AI Productivity Stocks to Watch as Enterprise Automation Reshapes Margins",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHZxdi14UGlfbTNoYVdrc21vWVJJb3B5N05CRmtNMzJzazZLM3VpMVNZdnl5RXlUYndQRlJJbmRPeHpoc2RaZkJrZ1R1cUNGYW8tRGxhbkhRRW1maVd0WXJCV2tDRmpwSTRCaU1rWjkyMUVMYVFsQ25CWmtTS01FaU9sWkpHY1J6bDYtSGVocjZkS3BpZXVUb1B1Qm95aVhCU1NTblJCblVMenFtX1JPUnB2VVUwUG5ycmd4R2ViZHFkalnSAcgBQVVfeXFMUFI0WWlsNWZ3V0FqaUQ3a3Eybk4tUTNSN1RadW81RzNnd3FxZEhPOHlRNW9qSnRqd0hhc09ESlRIbmFjTHFGZVBoaFowVmxhVEFPQnpWYVdlakNFWEhIYXdRVlhvSmFYOHcxbnBmc2pJU0Fjdk82bzJ1OXhUYTlDSFRUUDNhbFBJcHpDWGF0ZEZZWFdxZnlFdWFwczJHbDhKSHh5NFpIN1l1ei1UME1Mam1NYWZLTGd5SndBWHdlRjhBQXdybFpMWVM?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 09:09:58 GMT",
-        "source": "Simply Wall St"
-      },
-      {
         "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications - Communications of the ACM -",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5",
         "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
         "source": "Communications of the ACM -"
+      },
+      {
+        "title": "3 AI Productivity Stocks to Watch as Enterprise Automation Reshapes Margins",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHZxdi14UGlfbTNoYVdrc21vWVJJb3B5N05CRmtNMzJzazZLM3VpMVNZdnl5RXlUYndQRlJJbmRPeHpoc2RaZkJrZ1R1cUNGYW8tRGxhbkhRRW1maVd0WXJCV2tDRmpwSTRCaU1rWjkyMUVMYVFsQ25CWmtTS01FaU9sWkpHY1J6bDYtSGVocjZkS3BpZXVUb1B1Qm95aVhCU1NTblJCblVMenFtX1JPUnB2VVUwUG5ycmd4R2ViZHFkalnSAcgBQVVfeXFMUFI0WWlsNWZ3V0FqaUQ3a3Eybk4tUTNSN1RadW81RzNnd3FxZEhPOHlRNW9qSnRqd0hhc09ESlRIbmFjTHFGZVBoaFowVmxhVEFPQnpWYVdlakNFWEhIYXdRVlhvSmFYOHcxbnBmc2pJU0Fjdk82bzJ1OXhUYTlDSFRUUDNhbFBJcHpDWGF0ZEZZWFdxZnlFdWFwczJHbDhKSHh5NFpIN1l1ei1UME1Mam1NYWZLTGd5SndBWHdlRjhBQXdybFpMWVM?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 09:09:58 GMT",
+        "source": "Simply Wall St"
       },
       {
         "title": "OpenAI Unveils Half-Price AI Model to Target Enterprise Automation",
@@ -167,6 +167,12 @@
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUjVGYjdIcHZOVzNBRmpCenVBU0JzalJBbHEwSXRrakc1WWMwOUlWUzNFdHdNbmVReTBrNWIyODRqeEFSY0w5S2hEN3FjYkJ6TGVVZ0VCZ2dJeExmNDZ3ZmMxY0F3NnhhU1hJalNPNnFTcW9vckxackczZXdKMTBHb2dEOXluS2dkbFhob1o5MTlEQkdQSFAyaVM5emgyYkJXN05IdVAtelhlVDBLVEJSUE9ZY1J5M3JUN3dmaXBnZTZvWGhGNEl6aHltWllDMmU5Z2fSAdgBQVVfeXFMTzlfQlppRHVFeVMxQkYxODlSbklma3VIRUttYVBERV9TV2FUT3JxLXJTNTNzTjZPZHpBU3RzNEpSYzJGVDJsUkJjcHR0ZlpwS2NvMWw5dVIxTnhNT3lYU0dwR3oxcTRGMUNaSnpGU3c1TkxxSjdIaElVOFFaUktnRUlrTE9JOXFTQlBkME83aEdUQnJaczI1VXhZOUM4UjdtaHhMRXFCYWY5NXhBU1IyYmI3cVc1U0YtN3QxaFVOTEI1OXhRbzhqYUFpM2tsMEpUemFoOGVvRlZw?oc=5",
         "pubDate": "Thu, 10 Sep 2026 07:00:00 GMT",
         "source": "The Indian Express"
+      },
+      {
+        "title": "SEBI chief says regulator is working with RBI and Finance Ministry to improve corporate bond secondary market liquidity",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTW9MVWxGT3N2WW14YTZVX3JZQ2pCNmY1cDQ5Mk55N3pvZ2s0RjFTUmZsTXE3Z1RBTUptOHlLaUlqcnVDbnRNYWdzQlNONDE3ZzAxX01SdG9GLWVCOEFjTzNDRWRyMm9XdTQ1ZUhPSENLZWVnRWttN3EtdzRzaTVtVDZaT21lWlZXRVVtekZGbFlTa2FPYndicEM5SE9iVXh4?oc=5",
+        "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
+        "source": "Elets BFSI"
       },
       {
         "title": "SEBI, RBI Launch ‘Demat 2.0’ Pilot for Tokenised Corporate Bonds, 3 Issuers Raise ₹1,025 Crore",
@@ -215,12 +221,6 @@
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdm1mNVhDdms4U3VBMnJfQWNWZWtwWExhN1lQWlFPV19yRXRoV0VCeXNhTkR2VW92dG12MldGbThaRFhYZGpmRDNvMjdCelMyX1FaNjFEck9wY01DQ3h4eXE0eHlEVGp2V1NPOVYwMThMclFWUDR6ZmN3cWpqNUJyUTdVcmxHc09Kbmc?oc=5",
         "pubDate": "Fri, 06 Feb 2026 08:00:00 GMT",
         "source": "TaxGuru"
-      },
-      {
-        "title": "RBI And SEBI Tighten Overseas Investment Scrutiny In 2026",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVERNbU93dWdQbkw3cy12RE9QbkZnWWV0WldwSEx1T1ZBWmt5bk5jZ2EtMG1aTURDY2R4Rk1WSWFHdmZ2U0lLcmY1WUdZQkJaZFdSeGQ5VWo5b3ZlSi1Dd21nZWplOVVwdzhKMFBjYTBNY0ZyVzB2UDhiQmNlMDlKWGpLZTFQN0Z1Zm1hQVVuazRNZnlKNWdSVHdsZFVmQXNUX0RNdXdNMmFHd01u?oc=5",
-        "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
-        "source": "Kotak Neo"
       }
     ],
     "data+privacy+GDPR+cybersecurity": [
