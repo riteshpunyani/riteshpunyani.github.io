@@ -1,42 +1,12 @@
 {
-  "generatedAt": "2026-12-25T10:33:55.172Z",
+  "generatedAt": "2026-12-25T17:46:02.997Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
-      {
-        "title": "DOJ Appoints Compliance Counsel To Provide Advice In FCPA Investigations",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR0h4eDZDT09YMlM0YnUwNFVSSzBkbkJrd0YxbWpSTWxvOTg2YUp0QkRUY2NFMkMyNWNhcklzQnMzMWpWV0RSVFRQbFotVlBuc2FaT3VaaGhmYlQtRTUybXBXLTlMUmxmbTZ1Sk55eXlzMExaZW5Vd0JiWEIxZ0V0bFVGUlRldmVqTHdFbjIwV0IyTWwzT1JEOEVKSkhnSm5xWmNHeWtGQ1RTaERFejc2aklUemZBcWU5OS1YMy1oTEpFei1hRHZTNUhrcHBYaC14SzFJ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 10:42:49 GMT",
-        "source": "Legal 500"
-      },
       {
         "title": "Fraud Operations: Financial Crime Managed Services",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEV1Ti1ETWhLS1FLbkRzbkR0c04yeHIzWjNDaGhFY2RaMm5lWnNhV3JFRDV4UzJmNlJkc1c4a3BDRTJFeEhraG9lLWdBc3BjbFRmZ05CbkhjTjFMTmFyaDJVZnN5NFlIOTdBdEF6ekVtTjZkblprS3N2WXFXQzEyZEgwdE5xZXdFLXlhWE4xWjVUXzd1cE9tMQ?oc=5",
         "pubDate": "Fri, 31 Jul 2026 09:33:35 GMT",
         "source": "EY"
-      },
-      {
-        "title": "Trade Fraud and Customs Enforcement: What Companies Need to Know 2.0",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXcyQWpnRTdsR3JQTWdVRS1JVUF4NW85d0Y1azJMVDV3eTJtUTZWUk5PRVpnU1lNUmNvVEdmWmpHWDJ2Vk1MRVFCSGlnYkM2WnZtb05KNFphbUM3N25DT2ZEUVZ3cDllVjQweThyX2JqSlV6THdvTFIwUnNEYXMwSExYMEhUSHpDUHB4Q2RadEtsaDF3Q2VIWEUyQjYwUmNUOERHNWpB?oc=5",
-        "pubDate": "Wed, 14 Oct 2026 20:08:42 GMT",
-        "source": "Holland & Knight"
-      },
-      {
-        "title": "New Fraud Division Flexes Might in Latest Enforcement Policy, Law360 – News",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNckZmZVVKWmdETUxpc3FCaGlVUUxYcnpHaDh6Y3dha1lDYzNoOTRPdDVoX2VhNG5qZ29vNVV4eExYX3ZwcjlRMXFVV2ZyTWJpY2VwSXhDQVFoWjlRYWNCQmhuRmJlLTRVdzBZbXI2Y3RGdFJUWHZ3d3hEQzkyb2xXeWdPQ2xHLWNYc0hIdF93Q2tBVGtwZGFOc1pwTEFDYnJQZVRoRHQ1MXVaaVAz?oc=5",
-        "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT",
-        "source": "Morgan Lewis"
-      },
-      {
-        "title": "Legal industry leaders in China explore compliance, ethics and trust risks in AI era",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcEFmbnhRY2s1cVpnREpKOVVPcUtIM0ZVWVBBeFdTMUtwdlJnVHl5bHpxNzJOcVJ6M1VtQVJNanhxUG9ZSWZWRHR1OW5ySWo1VU9TNC1HN0xXcExOWDhVaVFwUG5zOExRYzRUOWpZWjFLWjloMDlDTFp6Z01LM21ncU1HZFhFcl96Q3V6cHFZX3BqRFJQdGJLSktJaFMwdV85R1dmUnhNTERTa3Z6LTJEUzkwdjBOMFlNNnhvS0Q5Z0hoOC1kV2FCbWI3ZDc?oc=5",
-        "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
-        "source": "Wolters Kluwer"
-      },
-      {
-        "title": "Practitioner lessons from Prudential Life of Japan’s scandal",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWpmTTN0ckdFU3I5b0lkN2xoUTJiczVReGl4YlpYX1FjLWJaR0tIMk1BU2JZOXVzYUxCZEFQbjlKMzFVZmRXY1dGOHRZRlo0MDh2enFCTnhJbzhhcS1qWEd0X19oWEpqek9OdmZmSEZuR25UNUdleV9lVnFUdmpuWUJGZG9xME9NZGZBbmhBd1JIVkRjVGxMc1Y3dXUzbWJ3Ynh1V1hrLXBFZw?oc=5",
-        "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
-        "source": "Compliance Week"
       },
       {
         "title": "The implications of using AI in fraud prevention and detection",
@@ -45,10 +15,10 @@
         "source": "kpmg.com"
       },
       {
-        "title": "French Investigators Freeze Ardian-Owned Santé Cie’s Assets",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLU55RFRxdHgwQzdIdE9sOTlCbVRUWXM0cGY3NC1hZUVhaldJUXZHdklkODQxd3E5MFhHczhRVVM1WFRZSEpYNEpPNDUyOUJRRHotQnZIMDZMaVd1NGx1dEVrTWJuLXRydVJ6aV9KNW44NEVYam04V0FmZHVUYkVzQVA5SFE4RS11OThEc0E0YzBmTVBTZWppZGN3TEI0Vnd0SDFFY2ZCVVNYRGIzbzFB?oc=5",
-        "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
-        "source": "Bloomberg.com"
+        "title": "DOJ Appoints Compliance Counsel To Provide Advice In FCPA Investigations",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR0h4eDZDT09YMlM0YnUwNFVSSzBkbkJrd0YxbWpSTWxvOTg2YUp0QkRUY2NFMkMyNWNhcklzQnMzMWpWV0RSVFRQbFotVlBuc2FaT3VaaGhmYlQtRTUybXBXLTlMUmxmbTZ1Sk55eXlzMExaZW5Vd0JiWEIxZ0V0bFVGUlRldmVqTHdFbjIwV0IyTWwzT1JEOEVKSkhnSm5xWmNHeWtGQ1RTaERFejc2aklUemZBcWU5OS1YMy1oTEpFei1hRHZTNUhrcHBYaC14SzFJ?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 10:42:49 GMT",
+        "source": "Legal 500"
       },
       {
         "title": "Firm expands white collar & government investigations practice with partners Anne Murray and Guy Singer",
@@ -63,16 +33,46 @@
         "source": "ASIS International"
       },
       {
+        "title": "Legal industry leaders in China explore compliance, ethics and trust risks in AI era",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcEFmbnhRY2s1cVpnREpKOVVPcUtIM0ZVWVBBeFdTMUtwdlJnVHl5bHpxNzJOcVJ6M1VtQVJNanhxUG9ZSWZWRHR1OW5ySWo1VU9TNC1HN0xXcExOWDhVaVFwUG5zOExRYzRUOWpZWjFLWjloMDlDTFp6Z01LM21ncU1HZFhFcl96Q3V6cHFZX3BqRFJQdGJLSktJaFMwdV85R1dmUnhNTERTa3Z6LTJEUzkwdjBOMFlNNnhvS0Q5Z0hoOC1kV2FCbWI3ZDc?oc=5",
+        "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
+        "source": "Wolters Kluwer"
+      },
+      {
+        "title": "Trade Fraud and Customs Enforcement: What Companies Need to Know 2.0",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXcyQWpnRTdsR3JQTWdVRS1JVUF4NW85d0Y1azJMVDV3eTJtUTZWUk5PRVpnU1lNUmNvVEdmWmpHWDJ2Vk1MRVFCSGlnYkM2WnZtb05KNFphbUM3N25DT2ZEUVZ3cDllVjQweThyX2JqSlV6THdvTFIwUnNEYXMwSExYMEhUSHpDUHB4Q2RadEtsaDF3Q2VIWEUyQjYwUmNUOERHNWpB?oc=5",
+        "pubDate": "Wed, 14 Oct 2026 20:08:42 GMT",
+        "source": "Holland & Knight"
+      },
+      {
         "title": "Director addresses global anti-corruption conference",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRnlDTmtuMURZZnpQdFNkUUJkUVJtVUtPblJWbldSRTB5aHhhZ242bm51eEtYbmt4NG15cndyLUZRS2Y4Rkk2aUVfNVl1d19SaHpmTVF2QmR2bDBwR0Nob0hydHlnc2VTd2hUMW9vUlowd1pzZUtXaGJseTYzdmhsRFZHTVRvSmdTLV9tN3lfQUVSLWJ0anc?oc=5",
         "pubDate": "Wed, 03 Jun 2026 07:00:00 GMT",
         "source": "GOV.UK"
       },
       {
-        "title": "WHO staff become certified fraud examiners at first-of-its-kind training",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmgzeXU2OGFuZU9PaVpzTHFuSGlIY1BnTFM2dDdydGJFYUM3QzJTdXdnbFFldXI5WTA3c21xdTNYcTVzbk9ja3RQYmYxOFAzc0phVGdOOUVlWGtiR1JkaDVnaFNfV0k0RGNLa1hRQWp0eDZ5SWJYTHpGZEVlN3F6WGJqdE42WkxTVHBNUExZZVZsMGRscGRmQmhXSTR4eTY5QmdqaGVkWjk3ZEZjRlBBYmlrdU9rSmxMa3BmY2JzWUlQUHc?oc=5",
-        "pubDate": "Fri, 25 Oct 2024 07:00:00 GMT",
-        "source": "World Health Organization (WHO)"
+        "title": "New Fraud Division Flexes Might in Latest Enforcement Policy, Law360 – News",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNckZmZVVKWmdETUxpc3FCaGlVUUxYcnpHaDh6Y3dha1lDYzNoOTRPdDVoX2VhNG5qZ29vNVV4eExYX3ZwcjlRMXFVV2ZyTWJpY2VwSXhDQVFoWjlRYWNCQmhuRmJlLTRVdzBZbXI2Y3RGdFJUWHZ3d3hEQzkyb2xXeWdPQ2xHLWNYc0hIdF93Q2tBVGtwZGFOc1pwTEFDYnJQZVRoRHQ1MXVaaVAz?oc=5",
+        "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT",
+        "source": "Morgan Lewis"
+      },
+      {
+        "title": "Key Questions Remain Under DOJ’s New Department-Wide Corporate Enforcement Policy",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSXlrS1BlcDUwQ1JMQnRZRHhoWmFESDRYR0N4SFpsRm1iVkx6aFl6RFFhWEM3SlJEc252bVRrcWkwTVlVNFVRVEI1Ty1ub2d2dExaeGhTMjVrM2FaSWl5a2lxUmFpbXloQ05WZWhfRVN4NG9BODhlX0NlQ2Q2dkdhT0otMG1ST2JTSTNYZ3FwdzdDWURoa2c?oc=5",
+        "pubDate": "Tue, 17 Mar 2026 07:00:00 GMT",
+        "source": "Pillsbury Winthrop Shaw Pittman"
+      },
+      {
+        "title": "Practitioner lessons from Prudential Life of Japan’s scandal",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWpmTTN0ckdFU3I5b0lkN2xoUTJiczVReGl4YlpYX1FjLWJaR0tIMk1BU2JZOXVzYUxCZEFQbjlKMzFVZmRXY1dGOHRZRlo0MDh2enFCTnhJbzhhcS1qWEd0X19oWEpqek9OdmZmSEZuR25UNUdleV9lVnFUdmpuWUJGZG9xME9NZGZBbmhBd1JIVkRjVGxMc1Y3dXUzbWJ3Ynh1V1hrLXBFZw?oc=5",
+        "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
+        "source": "Compliance Week"
+      },
+      {
+        "title": "Compliance and Corporate Ethics: the outlook for Brazil in 2026",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGFvQjFhcklYVEZoRTBTdWtuX0xUWF9VMy05ekZXVFBoRWNnM3JHcmR1RlBnWlJuRWJ1SERFQUhnT2tTcmZGY2EteE9VYVVzT25CS3YxT3g4cUxWY1dvVEJCb25KRU43WEJ4ZDREWEtvcVRTZ3JtaGpCZW9xYkVXSGNFVlZQNVk?oc=5",
+        "pubDate": "Tue, 03 Feb 2026 08:00:00 GMT",
+        "source": "Mattos Filho"
       }
     ],
     "artificial+intelligence+enterprise+automation": [
@@ -163,12 +163,6 @@
         "source": "Kotak Neo"
       },
       {
-        "title": "SEBI chief says regulator is working with RBI and Finance Ministry to improve corporate bond secondary market liquidity",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTW9MVWxGT3N2WW14YTZVX3JZQ2pCNmY1cDQ5Mk55N3pvZ2s0RjFTUmZsTXE3Z1RBTUptOHlLaUlqcnVDbnRNYWdzQlNONDE3ZzAxX01SdG9GLWVCOEFjTzNDRWRyMm9XdTQ1ZUhPSENLZWVnRWttN3EtdzRzaTVtVDZaT21lWlZXRVVtekZGbFlTa2FPYndicEM5SE9iVXh4?oc=5",
-        "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
-        "source": "Elets BFSI"
-      },
-      {
         "title": "SEBI, RBI launch ‘Demat 2.0’ pilot for corporate bond tokenisation",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUjVGYjdIcHZOVzNBRmpCenVBU0JzalJBbHEwSXRrakc1WWMwOUlWUzNFdHdNbmVReTBrNWIyODRqeEFSY0w5S2hEN3FjYkJ6TGVVZ0VCZ2dJeExmNDZ3ZmMxY0F3NnhhU1hJalNPNnFTcW9vckxackczZXdKMTBHb2dEOXluS2dkbFhob1o5MTlEQkdQSFAyaVM5emgyYkJXN05IdVAtelhlVDBLVEJSUE9ZY1J5M3JUN3dmaXBnZTZvWGhGNEl6aHltWllDMmU5Z2fSAdgBQVVfeXFMTzlfQlppRHVFeVMxQkYxODlSbklma3VIRUttYVBERV9TV2FUT3JxLXJTNTNzTjZPZHpBU3RzNEpSYzJGVDJsUkJjcHR0ZlpwS2NvMWw5dVIxTnhNT3lYU0dwR3oxcTRGMUNaSnpGU3c1TkxxSjdIaElVOFFaUktnRUlrTE9JOXFTQlBkME83aEdUQnJaczI1VXhZOUM4UjdtaHhMRXFCYWY5NXhBU1IyYmI3cVc1U0YtN3QxaFVOTEI1OXhRbzhqYUFpM2tsMEpUemFoOGVvRlZw?oc=5",
         "pubDate": "Thu, 10 Sep 2026 07:00:00 GMT",
@@ -217,6 +211,12 @@
         "source": "ETLegalWorld"
       },
       {
+        "title": "SEBI and RBI working together on corporate bond index derivatives to deepen debt market: Tuhin Kanta Pandey",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbG5BWkpUd1BjY19rbEhYQmpraE1LZzZpcHhySTg4aWV6YkExT0VTclpvS2JTMmpaX3lfNEMwVS1xdmpwWTQ4Vm02dzZNRjFUc1NjY2xtcm1zVFJvS2JPcWtxOVJ3RW5lWUo5SVVGUEtIVW1BRlMyeWFaczRrenRJRFM1aXVkQW04bkp4amE3Nkcwc056bWF6ZHNGYmxMQmtoUnVGVk8xRldkX2l5TW5tR2dFQnRBT1MzWjh6WDJXNDZ5MEVjRGw5a2MxcGVwOGxlQVRyb2N0UUdYelVfdUViOGgzNEdpeGpscWMzbUx3QQ?oc=5",
+        "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT",
+        "source": "ANI News"
+      },
+      {
         "title": "SEBI, RBI working to launch derivatives on corporate bond indices: Tuhin Kanta Pandey",
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0p4ZWkxYkQyRzRrOWtrSmRNNWNjdlpXbmU5RzJwZGk4UEM5c2dVbmxVMHlGOHFJbTVIQzBCY2hFSF8wT0phN3J6R0g2RmR1SGYwZHFDWmxmaDhkajY2c3JuYjBsUHdRRGVjR2J6dGtmQzMtMk1FLWN3eU5tdGh3d29vTFlVY1lOMVJKSVRMZGhKd2xvb1pxSzB4elhoYjg2MzA5alE3d1F1eGw1Q1FWcXEwYmt0cGExdnZmaTF6SXpUU0dHNDhDSFpJc3hvZGZhMW1YRDV6TzTSAd4BQVVfeXFMTnpoSnN6UXZUeFRnNlljaHNfSDVWTTBhd0hVa0thOHJQWGc4LXAyZFdkcWFHWTVCek1lM29ZQUhQTU9UaVNVMldLV29jN1lUaFFTeWJQMFdWUTB6LWVKYmoyV0pYU2FzbkVleHBvQjJuRU9PYTRTZHNjQ0FoemZDd3BqZU1hZklBNDJuck14RXBpc3EyUXFKUXJqMThSdWtrNlk4N2hNRzMyb2hET19JOEMwT21ndXh1ejhWVFZtTUR1T1FYVXkzQWpDZVBIOUFORWRBOHpWbnpvZEVhTEV3?oc=5",
         "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT",
@@ -249,16 +249,16 @@
         "source": "Verfassungsblog"
       },
       {
-        "title": "Cyber Security And Data Protection: Two Sides Of The Same Coin",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnltVTdVbDRoaVQ1MWRGcVhHbWw1VUJwS21BWjlndUVrM0s5cERGTGVUS1RxYU9GdXpfT0J6blR5VEU2dE9FVHl6NGpXTWNOWVdmek5LUzNyU19COG5jV25FblFRVHVlZ01Wc2FzSHk0VDZNR1RGLVFyZG96RGlGYXdoTHlNdEVsUGhCZWhHVkxyOFphckxyTzVBSWVJMHZubVcyemI2V2pBR0IxbGhYQ0FHTE83NVNqR3dLd2JUcw?oc=5",
-        "pubDate": "Sat, 19 Sep 2026 22:14:06 GMT",
-        "source": "Legal 500"
-      },
-      {
         "title": "Data Economy, Privacy and Cybersecurity Newsletter - October 2026",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTldVQk1EeVV1X3J6WTQxcGs3cGFJV0FwbDd0Tm9JM190bDI1aC14SlR2ZHFjdDVBLTVLb1N0Snh5cmdUQ3hyTkNUOU5yVEdzV3JPUmFScUVzQjRmZV9tVjlvRGZERHBmYnFFN0xmN001VDdNVVFfRkdhMFhVMi1sbi1TX0xVZlZ4NHVnd2c4Wml6TmNXZEpXeHBuOElBS1E?oc=5",
         "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
         "source": "Garrigues"
+      },
+      {
+        "title": "DPDP framework needs clearer cyber security benchmarks, say legal experts",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN21UeTlDQnJ2UUNVTlFhNUJIRkxnVkNDZU1QWUdQXzlDaVhhSF9iVmduZVl5TTlmeXh4ZFJIZHVvU3c4SlFrSFFkeGI3eGpIOGM3aU1NalJUU2h5a09Nem1vRUhjYk5fVXpFWm4wTXEwR2Q4MnZlbHFrTWlqalR0SXZpYUhSeGZsWi12OWV1Y1gxZGVacF9Va1IwNHNXcmxFS1VFTWJhaEd3cXgxT3RGWERZOEpra0VMUG05RFg3dGN4UzhZTDRTUnpWZVU0dkNFY0oyMWNycXXSAd4BQVVfeXFMTnE0WUUwQW1SYmNvTDBTUlBJVjdjdVlCMThzdVlBNVVmbmpKUGJZbzZRRU1UVFdwano5ZkUzNjBQS01XYjJwekxpcjM1YU40THI3RHNNdFY4QVJEUnk0eV9pal9haEdsOGdhRDZjQTFHaXJIX3k2MlpzN09oQXh3WDQxSWp6SHJNdTVTNmhrMU1CX1JPU3A4dE9mMG40bzRSVGpIWnlLblkzVVZzY3RWUUlrczNtTWlWV0E3emdrZHdzbHB2N1ljWjFjbUl4REJ6ZTcxMVNiaWhYQndhUVBB?oc=5",
+        "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+        "source": "ETLegalWorld"
       },
       {
         "title": "Trust Issues: September 2026",
