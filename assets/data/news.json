@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:55:36.392Z",
+  "generatedAt": "2026-12-25T03:07:47.330Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -45,12 +45,6 @@
         "source": "kpmg.com"
       },
       {
-        "title": "French Investigators Freeze Ardian-Owned Santé Cie’s Assets",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLU55RFRxdHgwQzdIdE9sOTlCbVRUWXM0cGY3NC1hZUVhaldJUXZHdklkODQxd3E5MFhHczhRVVM1WFRZSEpYNEpPNDUyOUJRRHotQnZIMDZMaVd1NGx1dEVrTWJuLXRydVJ6aV9KNW44NEVYam04V0FmZHVUYkVzQVA5SFE4RS11OThEc0E0YzBmTVBTZWppZGN3TEI0Vnd0SDFFY2ZCVVNYRGIzbzFB?oc=5",
-        "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
-        "source": "Bloomberg.com"
-      },
-      {
         "title": "Firm expands white collar & government investigations practice with partners Anne Murray and Guy Singer",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU3FtcTVGQkx4NUFTRHBOWUFyYUZlU1Y1RmZSQ3hwbEtodFZLMzJTNkVOOF80Rm9JaFFkWS1UTkowR3kwNEZRSVFPbG9aR18tT3phV05jc1gwNW5UUVZET280OERyc1J0MzNJaXR6THRFc2pTUEJ4SllWMWkxaGNTb09xS21hak1yNkprVjZIaDZHcHNxQmpDVzVVU0VxSDFDQml0VGxUSlBtMnZIOXNzQ1ozbVVKc2pxNFFkU1V4LUgtcE1uYnZFbU5mZzQ1MjczVm9qMVpn?oc=5",
         "pubDate": "Thu, 25 Jun 2026 23:49:37 GMT",
@@ -73,6 +67,12 @@
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmgzeXU2OGFuZU9PaVpzTHFuSGlIY1BnTFM2dDdydGJFYUM3QzJTdXdnbFFldXI5WTA3c21xdTNYcTVzbk9ja3RQYmYxOFAzc0phVGdOOUVlWGtiR1JkaDVnaFNfV0k0RGNLa1hRQWp0eDZ5SWJYTHpGZEVlN3F6WGJqdE42WkxTVHBNUExZZVZsMGRscGRmQmhXSTR4eTY5QmdqaGVkWjk3ZEZjRlBBYmlrdU9rSmxMa3BmY2JzWUlQUHc?oc=5",
         "pubDate": "Fri, 25 Oct 2024 07:00:00 GMT",
         "source": "World Health Organization (WHO)"
+      },
+      {
+        "title": "10 Global Compliance Concerns for 2026",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYWxvS1B5U3FXUThwY0l3MjZmc2lXUVYyUkJ6RlRRbFpTbTlWVjZoQ2QxemdFTklDenU3SF85SHhEVi1mNWhQUjFacmNjdFVrenJ6cUJ5NWVmY0xXTk53dDJYRWZEdkRHVHk3M2VKMlI5RERpc0JWUnpMbmUtSnZoNXJvTkxzM0E?oc=5",
+        "pubDate": "Wed, 10 Dec 2025 08:00:00 GMT",
+        "source": "Thomson Reuters"
       }
     ],
     "artificial+intelligence+enterprise+automation": [
@@ -97,7 +97,7 @@
       {
         "title": "AI Agents vs Traditional Automation: What Enterprises Need to Know",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHkyU3pQeEItcXduV0FQLTlIMWtlQW82WmlSbDNYYmZSeVd3U01NVTdMUnI4TmxNYy1Gd1lvLVdXaEFSMVFyTHNzSDJCbDNaRndnaVgzaTBlN3djQUFxcDZwZEZEVU55X2FLZzZIVkliSm91Q1o0X2oxUEJ2cmdEVEpSYi1GNEZyVFdCZjFSVzJaS0hkOHlGZnlNa2lDajRSZVhRa0Vka285UQ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 08:38:30 GMT",
+        "pubDate": "Tue, 22 Dec 2026 16:42:14 GMT",
         "source": "Nasscom"
       },
       {
@@ -137,16 +137,16 @@
         "source": "Communications of the ACM -"
       },
       {
-        "title": "3 AI Productivity Stocks to Watch as Enterprise Automation Reshapes Margins",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHZxdi14UGlfbTNoYVdrc21vWVJJb3B5N05CRmtNMzJzazZLM3VpMVNZdnl5RXlUYndQRlJJbmRPeHpoc2RaZkJrZ1R1cUNGYW8tRGxhbkhRRW1maVd0WXJCV2tDRmpwSTRCaU1rWjkyMUVMYVFsQ25CWmtTS01FaU9sWkpHY1J6bDYtSGVocjZkS3BpZXVUb1B1Qm95aVhCU1NTblJCblVMenFtX1JPUnB2VVUwUG5ycmd4R2ViZHFkalnSAcgBQVVfeXFMUFI0WWlsNWZ3V0FqaUQ3a3Eybk4tUTNSN1RadW81RzNnd3FxZEhPOHlRNW9qSnRqd0hhc09ESlRIbmFjTHFGZVBoaFowVmxhVEFPQnpWYVdlakNFWEhIYXdRVlhvSmFYOHcxbnBmc2pJU0Fjdk82bzJ1OXhUYTlDSFRUUDNhbFBJcHpDWGF0ZEZZWFdxZnlFdWFwczJHbDhKSHh5NFpIN1l1ei1UME1Mam1NYWZLTGd5SndBWHdlRjhBQXdybFpMWVM?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 09:09:58 GMT",
-        "source": "Simply Wall St"
-      },
-      {
         "title": "OpenAI Unveils Half-Price AI Model to Target Enterprise Automation",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmN5THZQLTZnZjdTSDZmRlo2ZldLSFA4M3I3NnNPaDBQMWp2RUtjTjhpN1hWU01qbGk2UllUcG5vMk5uOEpxTHpxcUpiUXNoNUxqdXVFLVQ5Q2NhRmhwWkUtb0tDUEs3VVFiWXNtTFJQcGh1RjFYWVFWajB5T0d1bXhrUnlZOXh4YS1Hb3hDOTdTZFFndjlmVEItRXRmc3oyZ1ZBeVJvRjZkeGhXcnBkcDBMY0ZwVzdRdWkzcVRvOHhBZw?oc=5",
         "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT",
         "source": "PYMNTS.com"
+      },
+      {
+        "title": "The AI Enterprise Performance Gap: Turning AI Investment Into Business Value",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1M0QVBCdG8zZ1g4Y1FTZTE5VGVZQnlYRmVDSEdrVmZENG1NUmJwNEhVaTZ0WTd0c1VXOXh4Q1dpVWlNbG92X1JaQUkzUU5BOTc4cVZGSG9CY2pJSHpUR3pqbXJCTjFCOHh6ZGdRcnMwOVp2MXRzSl9RY2I3U0haLQ?oc=5",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "source": "The Hackett Group"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
