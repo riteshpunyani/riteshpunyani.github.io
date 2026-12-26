@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:59:29.297Z",
+  "generatedAt": "2026-12-26T16:25:51.043Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -137,16 +137,16 @@
         "source": "ET CIO"
       },
       {
-        "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications - Communications of the ACM -",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5",
-        "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
-        "source": "Communications of the ACM -"
-      },
-      {
         "title": "The AI Enterprise Performance Gap: Turning AI Investment Into Business Value",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1M0QVBCdG8zZ1g4Y1FTZTE5VGVZQnlYRmVDSEdrVmZENG1NUmJwNEhVaTZ0WTd0c1VXOXh4Q1dpVWlNbG92X1JaQUkzUU5BOTc4cVZGSG9CY2pJSHpUR3pqbXJCTjFCOHh6ZGdRcnMwOVp2MXRzSl9RY2I3U0haLQ?oc=5",
         "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
         "source": "The Hackett Group"
+      },
+      {
+        "title": "OpenAI Unveils Half-Price AI Model to Target Enterprise Automation",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmN5THZQLTZnZjdTSDZmRlo2ZldLSFA4M3I3NnNPaDBQMWp2RUtjTjhpN1hWU01qbGk2UllUcG5vMk5uOEpxTHpxcUpiUXNoNUxqdXVFLVQ5Q2NhRmhwWkUtb0tDUEs3VVFiWXNtTFJQcGh1RjFYWVFWajB5T0d1bXhrUnlZOXh4YS1Hb3hDOTdTZFFndjlmVEItRXRmc3oyZ1ZBeVJvRjZkeGhXcnBkcDBMY0ZwVzdRdWkzcVRvOHhBZw?oc=5",
+        "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT",
+        "source": "PYMNTS.com"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
@@ -279,16 +279,16 @@
         "source": "Stephenson Harwood"
       },
       {
-        "title": "GDPR set the tone for regulatory action — and the AI fine pushback to come",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEFOTlpodFFQY0pTQ2lkdE5jQXczeVZCZ29pODE1ZVlCOVN1VGVVX3dnMnNTbEdIVzhDemhTSUtpUjBuTTlSVXMwUkYyLTRoRkJOTDFzcnloNDhjQUR3a3FyUkNUeG5uRHdqMnl4M1JCclBpLUZUQ0lGUG15bWZpdFZIVURhX2Z3ZkY3eUlBUFdTUnVCQXZjOVpTXzJrZzlyVkFmRFJqbjJJbUROX0d4aEllV1FySE9VVHdR?oc=5",
-        "pubDate": "Fri, 29 May 2026 07:00:00 GMT",
-        "source": "csoonline.com"
-      },
-      {
         "title": "What Is GDPR?",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MNlhEb0xuTDdYRC02S3lWVHUxYUlGQnE2UTJzRzg1Vk9kVF9ITE9uM1F6NmVhWEhIbldJYWdZZWFkd1EyOC1LS3lXNW1nbFRXOHNDVlhuaWMydw?oc=5",
         "pubDate": "Sat, 27 Jun 2026 07:00:00 GMT",
         "source": "Coursera"
+      },
+      {
+        "title": "GDPR set the tone for regulatory action — and the AI fine pushback to come",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEFOTlpodFFQY0pTQ2lkdE5jQXczeVZCZ29pODE1ZVlCOVN1VGVVX3dnMnNTbEdIVzhDemhTSUtpUjBuTTlSVXMwUkYyLTRoRkJOTDFzcnloNDhjQUR3a3FyUkNUeG5uRHdqMnl4M1JCclBpLUZUQ0lGUG15bWZpdFZIVURhX2Z3ZkY3eUlBUFdTUnVCQXZjOVpTXzJrZzlyVkFmRFJqbjJJbUROX0d4aEllV1FySE9VVHdR?oc=5",
+        "pubDate": "Fri, 29 May 2026 07:00:00 GMT",
+        "source": "csoonline.com"
       },
       {
         "title": "WORLDWATCH: Data privacy and protection",
