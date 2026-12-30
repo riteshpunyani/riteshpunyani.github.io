@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:38:39.881Z",
+  "generatedAt": "2026-12-30T07:54:49.018Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -95,12 +95,6 @@
         "source": "KDnuggets"
       },
       {
-        "title": "AI can unlock cash tied up in operations to fund next wave of automation: McKinsey",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLUJNYmdPdDZvUjE2SHBhVWp6czNLSzBuWUhscE8xZDFEanhKZzNZYV9uazh6ZHpyRHIyZ210eENiZU1XaF9BRXhTWlEwTEN2a0tZS3FTUnhzNld6eWJhQW9vWTB1ZGR6TW5tQjFjQ2F6ZFlkUmlaYzM5bV9qSHhpQV9LM2pyeFNMdnBENnV5VUt6RHl0UlhnVzlBa1BWTjdkYnpDcjljalNtaXNqeDUyZXR1amVueXBxdDNnTU1OcmZDUWlqX0J3WDA3UVAtQ3RFRVZCQlI5YldxSkZFR3F5TDYyQTF0bGpsODFR0gHwAUFVX3lxTFBqckVkY3JIdzQySTU2WXpmVHFkS0pISU1ZWXpsTm5JQmdjdVBidWFFSmlGTmhEWlE0UE1PME0yZzBoZDd4TGprdGNFMUdzUEZBUnNhOWdRMWxLY1kzMF9PVFpsZW9xTlNaa1hfN1ljOXZlT1AxZm1uZVpmd2M1YkVaUnE1MjFGSFo0V25HTGVIS2QzbXE4YWo1OTNfVzcwRkl4cDVpUWhsRzVoN0NhRzFnSDRKVkhwOW5GZzdhTzVFY1cxSWVPQVhlMWdxa2lyLWZVNy1vQUdLd0JOeGNnZG9uc3NwQ2R4aXVYSmZOTWdhbA?oc=5",
-        "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
-        "source": "ET Enterprise AI"
-      },
-      {
         "title": "Trustworthy and efficient generative AI and large language models for business process automation: a critical review",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYnloZGlSTWhUcjd0Y2gwLVp1dmJfcFBoS1R4bUxma2pEY01LRzJyUExMZUZDSDZGWmZWN2lQZ0hOMjV6cWZlQUQwclBSWG80TmhtVzNxT1k5YjFGTzhSMXBPeWk2RmVicHhjTmdabk5JcFBjMC1CRGxaRExFZnBYUUZCVDVqbURxQ0FKRmtzSmtQYUh4Nl9ySmZRNGQ3LW9MYXc?oc=5",
         "pubDate": "Tue, 17 Nov 2026 03:23:59 GMT",
@@ -113,16 +107,28 @@
         "source": "InfoWorld"
       },
       {
-        "title": "AI Agents vs Traditional Automation: What Enterprises Need to Know",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHkyU3pQeEItcXduV0FQLTlIMWtlQW82WmlSbDNYYmZSeVd3U01NVTdMUnI4TmxNYy1Gd1lvLVdXaEFSMVFyTHNzSDJCbDNaRndnaVgzaTBlN3djQUFxcDZwZEZEVU55X2FLZzZIVkliSm91Q1o0X2oxUEJ2cmdEVEpSYi1GNEZyVFdCZjFSVzJaS0hkOHlGZnlNa2lDajRSZVhRa0Vka285UQ?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 16:42:14 GMT",
-        "source": "Nasscom"
+        "title": "ServiceNow unveils new AI tools to speed enterprise automation",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVlHVGRwWXNVbXFQczEzY0NvTmFSQ29tU1M3dTQ4SlFJUk91ejcxWWY1Q0R6U1BiUlR3LXpWVXYwY0VHRy1LS2pzNXhrLU9OSnJWTnVHdTVmSmMwVFgyTHF5QW9RTmFWdnBMcEZlZVFoZ0huUk9COFI1UTAtM1JZTTlzZUZsWVJRb1lkSTFPU25MSzdXQnpGSHNSejZ2TnUxVjEyZGVRQ2NmektfOGNYVFdoUk83Zmw4SDJLN3dENGZ1OXRSdVBTTlZJdGw5V3JScUp4Sk52OEVnQdIB3wFBVV95cUxPbU13Sl83UHl2VjhMVE1TaWxxVHhXd2pvR0hrQjdRbTJBaUVISnloNjVSSHZkLVUydDhaQXhzU2pSMEhxeTVTenZpcVF5anVnYXh1ZWZDdERSbllOczl6Y3oxY0lYRHduT19LYXJtVWNnWkxfUHJzdk9xNTNuckZvR3Bydkl5WUZyX3JZNnhLSHRoaXVpRUplRDVYN3hhZ2NZTjh4ckpOeUlBWE1OZENDV1VMektMY08waTdQa3pQX1BxMU1LRjZPWlVfckNwdnBWN0d4bFlNUW83OVJuckln?oc=5",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "source": "ET CIO"
       },
       {
         "title": "From automation to autonomy: Why enterprises are embracing agentic AI",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkxSYTBEWGxRdFlUck16Y2JpcC02d3BfaHB0ZGtPX2RzbzhELWx4V2pWRWpadGNfNVU1VnY5RVd0cVZjc1hPLXFNcF9IOUdKVU9VLVJSanE0a0xPY3ZPNGdTeUlrWUd6aUMyemg3VUpkQkEzY0JUNDBqT2dzTWlXZTJjX0lwZ2ptaDFrQ1pIZmNrZ3VLcVQ1Ri1mekU1NHhWbkwwZg?oc=5",
         "pubDate": "Mon, 19 Oct 2026 23:43:29 GMT",
         "source": "Atos"
+      },
+      {
+        "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications - Communications of the ACM -",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5",
+        "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
+        "source": "Communications of the ACM -"
+      },
+      {
+        "title": "OpenAI Unveils Half-Price AI Model to Target Enterprise Automation",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmN5THZQLTZnZjdTSDZmRlo2ZldLSFA4M3I3NnNPaDBQMWp2RUtjTjhpN1hWU01qbGk2UllUcG5vMk5uOEpxTHpxcUpiUXNoNUxqdXVFLVQ5Q2NhRmhwWkUtb0tDUEs3VVFiWXNtTFJQcGh1RjFYWVFWajB5T0d1bXhrUnlZOXh4YS1Hb3hDOTdTZFFndjlmVEItRXRmc3oyZ1ZBeVJvRjZkeGhXcnBkcDBMY0ZwVzdRdWkzcVRvOHhBZw?oc=5",
+        "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT",
+        "source": "PYMNTS.com"
       },
       {
         "title": "The AI Enterprise Performance Gap: Turning AI Investment Into Business Value",
@@ -135,12 +141,6 @@
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTVRQzhrSXpCTXhrczBBVXpBbkUxZXo5cVkwUDdUXzVZNTRVd2pWSDdONENRR2Q2SldjZU5qNGsxUWlqemFXUG15RnVGancwM3lWZFpIR01rdEVxenFjeDVDQlVkcm1CU1hXRkJJTHhPR0FGRGs0WVgtVVRzZFl5LXpBdW9BSkRwdTdBNWM2eVAzM09HeWtkVFEycmVFYlk1S3dqSWUtMXQ0YnVOSWpqQmlzaVVSdw?oc=5",
         "pubDate": "Wed, 16 Dec 2026 09:16:33 GMT",
         "source": "HPCwire"
-      },
-      {
-        "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications - Communications of the ACM -",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5",
-        "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
-        "source": "Communications of the ACM -"
       },
       {
         "title": "Why IBM Ventures invested in Leena AI: Accelerating business outcomes with domain agents",
