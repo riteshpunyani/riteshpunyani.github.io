@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:06:29.362Z",
+  "generatedAt": "2026-12-30T22:05:45.160Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -95,22 +95,22 @@
         "source": "KDnuggets"
       },
       {
-        "title": "Trustworthy and efficient generative AI and large language models for business process automation: a critical review",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYnloZGlSTWhUcjd0Y2gwLVp1dmJfcFBoS1R4bUxma2pEY01LRzJyUExMZUZDSDZGWmZWN2lQZ0hOMjV6cWZlQUQwclBSWG80TmhtVzNxT1k5YjFGTzhSMXBPeWk2RmVicHhjTmdabk5JcFBjMC1CRGxaRExFZnBYUUZCVDVqbURxQ0FKRmtzSmtQYUh4Nl9ySmZRNGQ3LW9MYXc?oc=5",
-        "pubDate": "Tue, 17 Nov 2026 03:23:59 GMT",
-        "source": "Frontiers"
-      },
-      {
         "title": "The most expensive job in enterprise AI is about to be automated",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWFWVnZyVzMzYVd1R3ozNjZsVkdFaHp4TlV0LUtCZExESVpsY1c4bm4xV0xFcGMzWFZFWkk0NE9OQ0lqeXJMdGp4SHNhRzUtYU9MUGtoN1pQc0JLS243d2xTbHZoUnpNN0t5ZGplM3dhYU1DTWtCT2s3RG1KTE92S2dJeU80X09RbnlFNFY5QndMdWZfUHRKU1J4SFZLMElnN29oLS1IODdDRmVuQndMVw?oc=5",
         "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
         "source": "InfoWorld"
       },
       {
-        "title": "ServiceNow unveils new AI tools to speed enterprise automation",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVlHVGRwWXNVbXFQczEzY0NvTmFSQ29tU1M3dTQ4SlFJUk91ejcxWWY1Q0R6U1BiUlR3LXpWVXYwY0VHRy1LS2pzNXhrLU9OSnJWTnVHdTVmSmMwVFgyTHF5QW9RTmFWdnBMcEZlZVFoZ0huUk9COFI1UTAtM1JZTTlzZUZsWVJRb1lkSTFPU25MSzdXQnpGSHNSejZ2TnUxVjEyZGVRQ2NmektfOGNYVFdoUk83Zmw4SDJLN3dENGZ1OXRSdVBTTlZJdGw5V3JScUp4Sk52OEVnQdIB3wFBVV95cUxPbU13Sl83UHl2VjhMVE1TaWxxVHhXd2pvR0hrQjdRbTJBaUVISnloNjVSSHZkLVUydDhaQXhzU2pSMEhxeTVTenZpcVF5anVnYXh1ZWZDdERSbllOczl6Y3oxY0lYRHduT19LYXJtVWNnWkxfUHJzdk9xNTNuckZvR3Bydkl5WUZyX3JZNnhLSHRoaXVpRUplRDVYN3hhZ2NZTjh4ckpOeUlBWE1OZENDV1VMektMY08waTdQa3pQX1BxMU1LRjZPWlVfckNwdnBWN0d4bFlNUW83OVJuckln?oc=5",
-        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
-        "source": "ET CIO"
+        "title": "ServiceNow Launches AI Workflow Factory for Enterprise Automation",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTVRQzhrSXpCTXhrczBBVXpBbkUxZXo5cVkwUDdUXzVZNTRVd2pWSDdONENRR2Q2SldjZU5qNGsxUWlqemFXUG15RnVGancwM3lWZFpIR01rdEVxenFjeDVDQlVkcm1CU1hXRkJJTHhPR0FGRGs0WVgtVVRzZFl5LXpBdW9BSkRwdTdBNWM2eVAzM09HeWtkVFEycmVFYlk1S3dqSWUtMXQ0YnVOSWpqQmlzaVVSdw?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 09:16:33 GMT",
+        "source": "HPCwire"
+      },
+      {
+        "title": "Trustworthy and efficient generative AI and large language models for business process automation: a critical review",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYnloZGlSTWhUcjd0Y2gwLVp1dmJfcFBoS1R4bUxma2pEY01LRzJyUExMZUZDSDZGWmZWN2lQZ0hOMjV6cWZlQUQwclBSWG80TmhtVzNxT1k5YjFGTzhSMXBPeWk2RmVicHhjTmdabk5JcFBjMC1CRGxaRExFZnBYUUZCVDVqbURxQ0FKRmtzSmtQYUh4Nl9ySmZRNGQ3LW9MYXc?oc=5",
+        "pubDate": "Tue, 17 Nov 2026 03:23:59 GMT",
+        "source": "Frontiers"
       },
       {
         "title": "From automation to autonomy: Why enterprises are embracing agentic AI",
@@ -119,10 +119,16 @@
         "source": "Atos"
       },
       {
-        "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications - Communications of the ACM -",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5",
-        "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
-        "source": "Communications of the ACM -"
+        "title": "AI agents, bigger ambitions: How UiPath plans to transform the future of business in the Middle East",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORmUtTE9VclNRR2h3Y01YczlVRnJnSEc0N3U5Y1owd3Bkb2x6MnRVYVNfT2NZTTNGNEhpejhISHhzMUNsVjc4WW52MDQyM19yNmVGcUIzR0R3RFJ4bEt6eTNHcUo3MHhnVHF1b3Q5RnhiZE1SblR3WkZ6X2pvWWZkMkRPRVp5S0o1ZWNfOHBDeTRDS3dNSmhUQjV6R3hBUmRMdDNVZVVQZC1FX0M5ekk1U1hzMzlCY2l4UlY1NFJoRldWbnhxeDA4LUFhWTMyVEdEdmNlTm1CWUctRGQ2T2doMzQ3MkxVOWZ5?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 08:38:47 GMT",
+        "source": "Gulf Business"
+      },
+      {
+        "title": "ServiceNow unveils new AI tools to speed enterprise automation",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVlHVGRwWXNVbXFQczEzY0NvTmFSQ29tU1M3dTQ4SlFJUk91ejcxWWY1Q0R6U1BiUlR3LXpWVXYwY0VHRy1LS2pzNXhrLU9OSnJWTnVHdTVmSmMwVFgyTHF5QW9RTmFWdnBMcEZlZVFoZ0huUk9COFI1UTAtM1JZTTlzZUZsWVJRb1lkSTFPU25MSzdXQnpGSHNSejZ2TnUxVjEyZGVRQ2NmektfOGNYVFdoUk83Zmw4SDJLN3dENGZ1OXRSdVBTTlZJdGw5V3JScUp4Sk52OEVnQdIB3wFBVV95cUxPbU13Sl83UHl2VjhMVE1TaWxxVHhXd2pvR0hrQjdRbTJBaUVISnloNjVSSHZkLVUydDhaQXhzU2pSMEhxeTVTenZpcVF5anVnYXh1ZWZDdERSbllOczl6Y3oxY0lYRHduT19LYXJtVWNnWkxfUHJzdk9xNTNuckZvR3Bydkl5WUZyX3JZNnhLSHRoaXVpRUplRDVYN3hhZ2NZTjh4ckpOeUlBWE1OZENDV1VMektMY08waTdQa3pQX1BxMU1LRjZPWlVfckNwdnBWN0d4bFlNUW83OVJuckln?oc=5",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "source": "ET CIO"
       },
       {
         "title": "OpenAI Unveils Half-Price AI Model to Target Enterprise Automation",
@@ -137,16 +143,10 @@
         "source": "The Hackett Group"
       },
       {
-        "title": "ServiceNow Launches AI Workflow Factory for Enterprise Automation",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTVRQzhrSXpCTXhrczBBVXpBbkUxZXo5cVkwUDdUXzVZNTRVd2pWSDdONENRR2Q2SldjZU5qNGsxUWlqemFXUG15RnVGancwM3lWZFpIR01rdEVxenFjeDVDQlVkcm1CU1hXRkJJTHhPR0FGRGs0WVgtVVRzZFl5LXpBdW9BSkRwdTdBNWM2eVAzM09HeWtkVFEycmVFYlk1S3dqSWUtMXQ0YnVOSWpqQmlzaVVSdw?oc=5",
-        "pubDate": "Wed, 16 Dec 2026 09:16:33 GMT",
-        "source": "HPCwire"
-      },
-      {
-        "title": "Why IBM Ventures invested in Leena AI: Accelerating business outcomes with domain agents",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUUZQeHJYUE1hWDlMcFQ1QzN6SDFWYmNxVC1ubWVSUWhJZVdTeTg1X3RFSmxTTnJwVDNVQjFaTms3SXJ3endJUm9JRkttUk9hT0c4UzhDWi1uQWluUlplSjh0RHJYVzBodWlrQ0dZXzBtZ0xQZ3FCQlhqX3NXQWhoTFh1dVJ0Z0JpNjdSaks0VnV5dzFST045N2VycWViYTlneG5zNkdTb3Y5aThKTjdQbDZVZ0kxal9wTEJwUEJybllaam8?oc=5",
-        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
-        "source": "IBM"
+        "title": "Jio and Accenture bet $480 million on AI-powered enterprise automation",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWZrc3FjY2E3ek94d2ZlNmxTeGpMOThnbXpTSllHNmx1Ml9COHIxbDZBUzA0MnhKSVZpdmhTOHFHTEFLTmdwOXFkX21tRk44NUxGWnhSUjVZdjdjVk9wQWNTa3hRMnE0eENoR25hbFFGQUcwUnZ5UHBWS2NZUXg4WEtSQ0RtOFJEV0R2TUp3ejFkcm5pS0IycEo0R1Z5VzZ3cmpmZ1VR?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 04:35:41 GMT",
+        "source": "Indian Television Dot Com"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
@@ -159,7 +159,7 @@
       {
         "title": "Corporate governance in India: The failure to protect public money",
         "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNU1BNVWhEdGxlRks1TXVhMUQ2OG13Ni1LQ1Z3a1FBb2dSS2pZVk1NMnNFaFp1QmVFVE01V1JOTVRZbXlkWG02UVRrRTBsRW5jUWw4Z1ZVMW9GQmV3YVUwRzdzWjBJdmdiZlJGanJvMjEtVDVKR000Z1RuYmFSdFk4RFlDcWstNGNTSlI2aDBQSFEwVE52QlcxTVNGLUpJUDcyQWVRM2FrTGNoS3J0cmdKaUUxbFJWdnZyeDlJSU84SHdubUZ0QmJMN1NxMGZIVkRTMUpYMDNldmdIaUpIWU5RRkFQMGrSAeoBQVVfeXFMTTBfblloRXY4bzV5aXFRU0ozZVFMbWFSOTRtMU9Ca3BTSGdiNUJfR25mYUpLcUd3SENjX0RpMk5aS1VuLUlRek8takhFTV9qSWduaDhsdlR1NDlYTEgtaWVYZWRXamZfeWtiV0JhYnRqQTREbTRNRjljaGp2NHRsNlFwTDdqNWxCbTJoTkV3Y3hHWTlra1poYlVleHlBZktTMjAwOXlVbzJuM3B5M0JaNG96MDdXN0R2SjFSOGF5aE0tVTNKVEFKWW8tUEZiWHVneUVPU19EMGFsajRPbWppU0JjMWhMQkhiX2tR?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 10:36:00 GMT",
+        "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT",
         "source": "The Times of India"
       },
       {
@@ -243,16 +243,16 @@
         "source": "IAPP"
       },
       {
-        "title": "Strengthening Data Protection Resilience Against Geopolitical Threats: A Call to Action",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOU15emRuUmpQeDMxSEZLX1UwY0pvX3JPbFNwcGRmclQ3T3hOZGZ0ZHE4X3o4MU8tWEs2QTh4d0t0MWN5TVc0amxqTmtVd1h1R1Fya3g0RmJXMXVNZHdVbFhMZEQ0LVNjY2lMdm4waHZsZGxsNDg0dmlKaFVTNnE1U1Y2UGs1SE85Nmg4U2hwMUlQNmFYQW14aW96Yzl5dw?oc=5",
-        "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
-        "source": "Verfassungsblog"
-      },
-      {
         "title": "Cyber Security And Data Protection: Two Sides Of The Same Coin",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnltVTdVbDRoaVQ1MWRGcVhHbWw1VUJwS21BWjlndUVrM0s5cERGTGVUS1RxYU9GdXpfT0J6blR5VEU2dE9FVHl6NGpXTWNOWVdmek5LUzNyU19COG5jV25FblFRVHVlZ01Wc2FzSHk0VDZNR1RGLVFyZG96RGlGYXdoTHlNdEVsUGhCZWhHVkxyOFphckxyTzVBSWVJMHZubVcyemI2V2pBR0IxbGhYQ0FHTE83NVNqR3dLd2JUcw?oc=5",
         "pubDate": "Sat, 19 Sep 2026 22:14:06 GMT",
         "source": "Legal 500"
+      },
+      {
+        "title": "Strengthening Data Protection Resilience Against Geopolitical Threats: A Call to Action",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOU15emRuUmpQeDMxSEZLX1UwY0pvX3JPbFNwcGRmclQ3T3hOZGZ0ZHE4X3o4MU8tWEs2QTh4d0t0MWN5TVc0amxqTmtVd1h1R1Fya3g0RmJXMXVNZHdVbFhMZEQ0LVNjY2lMdm4waHZsZGxsNDg0dmlKaFVTNnE1U1Y2UGs1SE85Nmg4U2hwMUlQNmFYQW14aW96Yzl5dw?oc=5",
+        "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
+        "source": "Verfassungsblog"
       },
       {
         "title": "Data Economy, Privacy and Cybersecurity Newsletter - October 2026",
@@ -279,16 +279,16 @@
         "source": "Coursera"
       },
       {
-        "title": "A GDPR-ready processor still has work to do for India’s DPDP Act",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGRVTUc0alRIQk5PaUl5NWs4ODF2cFJTNjEwWERyRGRkdWlOTlB1X29XX0JtTkdyWTdueUNZTmhsYzM1aXdWeDVUU0VxRWIwenZ6NU9sQkt3cTRGb0EyX25udlFyNnFFOWI4aE1PYnNUdTJNT0J1NUFoV1MtNnRCNXkxejNNWHNqQ0czVEJ5OGloVTg1NWdBMVJoNndCRHBpMjVfUUxR?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
-        "source": "Cybersecurity Insiders"
-      },
-      {
         "title": "GDPR set the tone for regulatory action — and the AI fine pushback to come",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEFOTlpodFFQY0pTQ2lkdE5jQXczeVZCZ29pODE1ZVlCOVN1VGVVX3dnMnNTbEdIVzhDemhTSUtpUjBuTTlSVXMwUkYyLTRoRkJOTDFzcnloNDhjQUR3a3FyUkNUeG5uRHdqMnl4M1JCclBpLUZUQ0lGUG15bWZpdFZIVURhX2Z3ZkY3eUlBUFdTUnVCQXZjOVpTXzJrZzlyVkFmRFJqbjJJbUROX0d4aEllV1FySE9VVHdR?oc=5",
         "pubDate": "Fri, 29 May 2026 07:00:00 GMT",
         "source": "csoonline.com"
+      },
+      {
+        "title": "A GDPR-ready processor still has work to do for India’s DPDP Act",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGRVTUc0alRIQk5PaUl5NWs4ODF2cFJTNjEwWERyRGRkdWlOTlB1X29XX0JtTkdyWTdueUNZTmhsYzM1aXdWeDVUU0VxRWIwenZ6NU9sQkt3cTRGb0EyX25udlFyNnFFOWI4aE1PYnNUdTJNT0J1NUFoV1MtNnRCNXkxejNNWHNqQ0czVEJ5OGloVTg1NWdBMVJoNndCRHBpMjVfUUxR?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
+        "source": "Cybersecurity Insiders"
       },
       {
         "title": "WORLDWATCH: Data privacy and protection",
