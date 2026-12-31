@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:56:13.082Z",
+  "generatedAt": "2026-12-31T18:45:56.689Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -15,16 +15,16 @@
         "source": "kpmg.com"
       },
       {
-        "title": "Firm expands white collar & government investigations practice with partners Anne Murray and Guy Singer",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU3FtcTVGQkx4NUFTRHBOWUFyYUZlU1Y1RmZSQ3hwbEtodFZLMzJTNkVOOF80Rm9JaFFkWS1UTkowR3kwNEZRSVFPbG9aR18tT3phV05jc1gwNW5UUVZET280OERyc1J0MzNJaXR6THRFc2pTUEJ4SllWMWkxaGNTb09xS21hak1yNkprVjZIaDZHcHNxQmpDVzVVU0VxSDFDQml0VGxUSlBtMnZIOXNzQ1ozbVVKc2pxNFFkU1V4LUgtcE1uYnZFbU5mZzQ1MjczVm9qMVpn?oc=5",
-        "pubDate": "Thu, 25 Jun 2026 23:49:37 GMT",
-        "source": "Winston Taylor"
-      },
-      {
         "title": "DOJ Appoints Compliance Counsel To Provide Advice In FCPA Investigations",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR0h4eDZDT09YMlM0YnUwNFVSSzBkbkJrd0YxbWpSTWxvOTg2YUp0QkRUY2NFMkMyNWNhcklzQnMzMWpWV0RSVFRQbFotVlBuc2FaT3VaaGhmYlQtRTUybXBXLTlMUmxmbTZ1Sk55eXlzMExaZW5Vd0JiWEIxZ0V0bFVGUlRldmVqTHdFbjIwV0IyTWwzT1JEOEVKSkhnSm5xWmNHeWtGQ1RTaERFejc2aklUemZBcWU5OS1YMy1oTEpFei1hRHZTNUhrcHBYaC14SzFJ?oc=5",
         "pubDate": "Fri, 18 Dec 2026 10:42:49 GMT",
         "source": "Legal 500"
+      },
+      {
+        "title": "Firm expands white collar & government investigations practice with partners Anne Murray and Guy Singer",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU3FtcTVGQkx4NUFTRHBOWUFyYUZlU1Y1RmZSQ3hwbEtodFZLMzJTNkVOOF80Rm9JaFFkWS1UTkowR3kwNEZRSVFPbG9aR18tT3phV05jc1gwNW5UUVZET280OERyc1J0MzNJaXR6THRFc2pTUEJ4SllWMWkxaGNTb09xS21hak1yNkprVjZIaDZHcHNxQmpDVzVVU0VxSDFDQml0VGxUSlBtMnZIOXNzQ1ozbVVKc2pxNFFkU1V4LUgtcE1uYnZFbU5mZzQ1MjczVm9qMVpn?oc=5",
+        "pubDate": "Thu, 25 Jun 2026 23:49:37 GMT",
+        "source": "Winston Taylor"
       },
       {
         "title": "Weaponized Compliance: When the Hotline Becomes a Sword",
@@ -63,19 +63,25 @@
         "source": "Pillsbury Winthrop Shaw Pittman"
       },
       {
-        "title": "Practitioner lessons from Prudential Life of Japan’s scandal",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWpmTTN0ckdFU3I5b0lkN2xoUTJiczVReGl4YlpYX1FjLWJaR0tIMk1BU2JZOXVzYUxCZEFQbjlKMzFVZmRXY1dGOHRZRlo0MDh2enFCTnhJbzhhcS1qWEd0X19oWEpqek9OdmZmSEZuR25UNUdleV9lVnFUdmpuWUJGZG9xME9NZGZBbmhBd1JIVkRjVGxMc1Y3dXUzbWJ3Ynh1V1hrLXBFZw?oc=5",
-        "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
-        "source": "Compliance Week"
-      },
-      {
         "title": "Compliance and Corporate Ethics: the outlook for Brazil in 2026",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGFvQjFhcklYVEZoRTBTdWtuX0xUWF9VMy05ekZXVFBoRWNnM3JHcmR1RlBnWlJuRWJ1SERFQUhnT2tTcmZGY2EteE9VYVVzT25CS3YxT3g4cUxWY1dvVEJCb25KRU43WEJ4ZDREWEtvcVRTZ3JtaGpCZW9xYkVXSGNFVlZQNVk?oc=5",
         "pubDate": "Tue, 03 Feb 2026 08:00:00 GMT",
         "source": "Mattos Filho"
+      },
+      {
+        "title": "10 Global Compliance Concerns for 2026",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYWxvS1B5U3FXUThwY0l3MjZmc2lXUVYyUkJ6RlRRbFpTbTlWVjZoQ2QxemdFTklDenU3SF85SHhEVi1mNWhQUjFacmNjdFVrenJ6cUJ5NWVmY0xXTk53dDJYRWZEdkRHVHk3M2VKMlI5RERpc0JWUnpMbmUtSnZoNXJvTkxzM0E?oc=5",
+        "pubDate": "Wed, 10 Dec 2025 08:00:00 GMT",
+        "source": "Thomson Reuters"
       }
     ],
     "artificial+intelligence+enterprise+automation": [
+      {
+        "title": "Beyond AI Intelligence: How Tharun Kumar Muthoju Is Addressing the Enterprise AI Trust Gap",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHRsZjBkT0wyMGNsRzJDcW5QNTdNaUQ4YjJxMDlXZ0F1VFp0OEFyWEVIQ2RvMi1OTWJUTzR3OHppOXJReUpER0RNcEZXNnJYMkU4dEJRVnhLekJBRkZyUm9NM1llaUFnd0dMYnJVV0dVRWZHVmlybm1Wc3R2ZjZteDNWWmZscFFTNXRSTmRNUzBiNVZENGlpY2lOa3BOLXpnMmZGOG14WVYwMEZhbFZ5NjFqNUM?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 18:13:17 GMT",
+        "source": "TechBullion"
+      },
       {
         "title": "15 Artificial Intelligence Companies in Munich to Know",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NYk1NV29XN2xaT3hoYnRZcGNqZFJiQU5VeGJCcDNkU09PZXY4Vk1wRHhpSFBybDhmeTJqUWJBSG1uaVc1UFZZUmJmR20yd2o5SW9wUENFekkyRmFKZk9GX1dQRU9pMUVsdUw4bg?oc=5",
@@ -141,12 +147,6 @@
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUUZQeHJYUE1hWDlMcFQ1QzN6SDFWYmNxVC1ubWVSUWhJZVdTeTg1X3RFSmxTTnJwVDNVQjFaTms3SXJ3endJUm9JRkttUk9hT0c4UzhDWi1uQWluUlplSjh0RHJYVzBodWlrQ0dZXzBtZ0xQZ3FCQlhqX3NXQWhoTFh1dVJ0Z0JpNjdSaks0VnV5dzFST045N2VycWViYTlneG5zNkdTb3Y5aThKTjdQbDZVZ0kxal9wTEJwUEJybllaam8?oc=5",
         "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
         "source": "IBM"
-      },
-      {
-        "title": "Artificial intelligence in action: how AI agents are transforming businesses, public administrations and strategic sectors",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWnFsQU5oNkJrSzl5d0p1WDFvQWJkdE53TmlJd0pOX2FWYjhxbzN4cHZka2xZZjVSd1BXd01aOXY4d1ZoTDJhRDd5bk1abHFiSGtsLUdGYmlBUUlLMUp2ZTE5eVhXenBXS1QxU2hadldxTDJ6bjhVTkprUTZ5amtqZWxQODJhbEpaRHpoS3ItRlM?oc=5",
-        "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT",
-        "source": "Telefónica"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
@@ -193,6 +193,12 @@
         "source": "Livemint"
       },
       {
+        "title": "SEBI, RBI working on derivatives linked to corporate bond indices: SEBI chief",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3hSZjNmbzlqTDJYWmpITWNDeW9yN2c3bHJyY0UxOHBtWlFXcWFYaGx4SXJyQWZnLWxzQUVWRmNjSXdtZ1NpZFRFSDE5aUphdThkRkNuV0twZGU5ajgta0VBQTVvejh4VnFobm9WRl9ITWtfNnVFcTZwMHpBVEZ0blJ3R1BoTk9kWHpzZ2pwTnctcXdnR0FKVG5OU0VLVUFKbUlnTE5OeUk0RlQ3YlBlOW8xY2dqbW9LMC1aVXkxaHJVZUF3SW9KVdIB1gFBVV95cUxNQzF2WmR5cWYyVHA2OERHbmNEQ29KX2lGR3U5TldrUk0yOVI1SU50Q19iY0VLcWJkaUptUFpOU2hnZ3J4YUdIZThLdjFqd1QtYkFIVjJxX181Z3ZfVGo0U1JoWUctSmVmRVQ5RG1PTlVWemlUS3MxNlN1M2xxZTctWlVIcmdKSkkycU1oa1h3X1NTYXp0dTFhX29tUjJ0UFN3bHFJR1IzSGZCcXlqNFFKTUhWZXdGVUlJbEZYNFF6Qm5XSU9UNkoxX1dsSmhCaHlPNFBXemR3?oc=5",
+        "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT",
+        "source": "The New Indian Express"
+      },
+      {
         "title": "SEBI’s Regulatory Overhaul - Strengthening Corporate Governance and Deepening Capital Markets",
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWHpNTU9ia01wSUxvZVYzbUF3WktLQW5JMFBLQWVyLUp5dUtudlpWU01qb0pKaDhlcFI2N2JOeDVwVEZxWExiSW1BQnROQ0hTR0hXNjhzWEgya1A5UDA4eUF3cExVWWx2OGpZdm4yeDc3cW9mU0JXZGdrV3RrR2dPV3ZDWXFmWlkzNDMzZmY4V0M3cTlCSzQ0YlExdE1uQzYtaFlGR3h5anJXNTZCSVNReWZWVjJmcHA5UWpKWlZBd3FrcXhiVllzeTBHbjJma2M?oc=5",
         "pubDate": "Sat, 13 Jun 2026 07:00:00 GMT",
@@ -215,12 +221,6 @@
         "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX2JIOTF5U0podE81TWVCXzAtUDRQYm5zaC1MU0l1WUJyaWRNeE1kRF9JSDJqcGVBT1lIeC1qdFRiQWxKcG1RNGl1THNNUWJZaFlNTV9hdGxCVUQzRU1UZmhOeUhmejNURG1IRDE4OGNGZXRxQjR0d2llTFJONXQwMzNUSlVEWjc2ZFBwZDRmR0JRYXlEVU9WWEZQbEZFWERuRXI1aExpSldiZTJDcU85RE5KSF9idkJnQzhwNTFvM3Y4dWx6T2xLamhhTDdQQ3FGSDdDVmZ5MkZ3SUp0SklkR0pR0gHnAUFVX3lxTE1wby1QVExDbTlUeFdxY25vRzdLNUVnaEw4a3JJN0l5emFFak1iWDFvMFY0WE92THh6LWNSTno5a1VxYkNwX1d4NFZnSzNNc1k5MEhVQjFjelBjYlRQejl5RmM1cHBYc1paSjE1aF9ySG9lMGpVbmlKOW5qMFdDcnJxZVhlejFDSXQydFljUjdiN3M5LUlCcFdNY1VSTkxJZFlmT1BMWmUzYUZoeld6RG5JRWI2b21MOW9zYjY3V0kwTzdLN2NWRWtIRmZCVHozQU4zc3hQVVdvQkNjdFF4UzlsMlpNa3R0SQ?oc=5",
         "pubDate": "Sun, 08 Feb 2026 08:00:00 GMT",
         "source": "Moneycontrol.com"
-      },
-      {
-        "title": "Corporate Governance Report Must Be Placed Before Full Board, SEBI Clarifies",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdm1mNVhDdms4U3VBMnJfQWNWZWtwWExhN1lQWlFPV19yRXRoV0VCeXNhTkR2VW92dG12MldGbThaRFhYZGpmRDNvMjdCelMyX1FaNjFEck9wY01DQ3h4eXE0eHlEVGp2V1NPOVYwMThMclFWUDR6ZmN3cWpqNUJyUTdVcmxHc09Kbmc?oc=5",
-        "pubDate": "Fri, 06 Feb 2026 08:00:00 GMT",
-        "source": "TaxGuru"
       }
     ],
     "data+privacy+GDPR+cybersecurity": [
@@ -261,6 +261,12 @@
         "source": "Garrigues"
       },
       {
+        "title": "Inflexion's Axiom GRC acquires US data privacy firm VeraSafe",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTk1fX3cyaFBEM1pZQUw2VTZUX05rYXBBMU55bXZlQTQwUXlnbHdhZjcyTldvblVKVDN3elV0dFZ6X3BFM2NnSmN3bDhnQUxzM3RFUTFkS1dyd2hhemFJSVZNT3JoSXNzWHI0Nk82aG5rcXNPdXJxajFqWWluUmM5Y2hIOHlidThJQk5jYXFmSkdSc2U5RVdfaDVtLXJuNzhVMHJvM3V3?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 12:28:42 GMT",
+        "source": "PEI Private Equity"
+      },
+      {
         "title": "Trust Issues: September 2026",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSmppYUw4Z09QVTFHZ0pDWTFiV1BkOTFHXzFER3YxOGJVa3NRT0xXaG5iRk5vU2J6a0xhS2xDWkFGRFcxUDdWcWc1eExhbE4tZ0ZVbks3aG9DSDNNMjI1aDk4OU5kdjAyNzVRVU5Xd3FvdTlzN0FYX2gyd1VSWm5RS1Zoa1lueG5JTzhFVElldnFEdw?oc=5",
         "pubDate": "Mon, 14 Sep 2026 07:00:00 GMT",
@@ -289,12 +295,6 @@
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xcW8wNExsYTZjd3dadUZXa0dCQWNnd0xCaTJJSFNyY2p2QkU0OGQ1eEx3TTNxV2NmQ0pMSkFzaEc1cDBhdlMxZGxrdzRmN1c4czkyRXVEeGZjTkFEWndvWkhZb3F2ck5DTGZGRDJLd1BmX3puVTZiTjRXR0FNQQ?oc=5",
         "pubDate": "Tue, 16 Jun 2026 14:55:08 GMT",
         "source": "Financier Worldwide"
-      },
-      {
-        "title": "Skadden’s GDPR Risk Compass: A Data-Driven Starting Point for Enforcement Risk Discussions",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYWNBSm1sSkp2X0xCV3ZqQXE0TzNrYjZLTEJUWjU0Y2NiQVJZb2NmUV9yZk5oa0JZdlV1RkpKUFJtU01FXzZaSzI3VmxsUUJZSHVnM1YtRUp4OEFqRW12clNMbDBVX1c3cmxQVnJ1bEppTVR4eWZkVUZMMV9aWHU3NjFrb18wVkU?oc=5",
-        "pubDate": "Thu, 18 Jun 2026 07:00:00 GMT",
-        "source": "Skadden, Arps, Slate, Meagher & Flom"
       }
     ]
   }
