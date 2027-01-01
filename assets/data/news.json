@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:36:00.873Z",
+  "generatedAt": "2027-01-01T08:20:28.633Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
       {
@@ -69,24 +69,24 @@
         "source": "Cyril Amarchand Mangaldas"
       },
       {
-        "title": "Enron’s Contribution to the Vitality of Corporate Compliance",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZGZHS0FyV3pLdTBNS0JnVGQ1a2JKdkcxci1FbmZqUWxKQzhneEloMHNLTDgzUFhfN0JVdGQ2QThmMVlzTkVLQy1yanZxV1F1TjZuMGx2ZElGSk5hRE00aUFZc3RveDA0N3ZBcHpsem9RcExTY2o0dm5ETXBHVGp6ejBkbVp6aW9XWC1xMVVZSUhkUGVsbmlneVNIc2loOW4xeUdxb2lB?oc=5",
-        "pubDate": "Mon, 03 Jan 2022 08:00:00 GMT",
-        "source": "The Harvard Law School Forum on Corporate Governance"
+        "title": "Key Questions Remain Under DOJ’s New Department-Wide Corporate Enforcement Policy",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSXlrS1BlcDUwQ1JMQnRZRHhoWmFESDRYR0N4SFpsRm1iVkx6aFl6RFFhWEM3SlJEc252bVRrcWkwTVlVNFVRVEI1Ty1ub2d2dExaeGhTMjVrM2FaSWl5a2lxUmFpbXloQ05WZWhfRVN4NG9BODhlX0NlQ2Q2dkdhT0otMG1ST2JTSTNYZ3FwdzdDWURoa2c?oc=5",
+        "pubDate": "Tue, 17 Mar 2026 07:00:00 GMT",
+        "source": "Pillsbury Winthrop Shaw Pittman"
       }
     ],
     "artificial+intelligence+enterprise+automation": [
-      {
-        "title": "Beyond AI Intelligence: How Tharun Kumar Muthoju Is Addressing the Enterprise AI Trust Gap",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHRsZjBkT0wyMGNsRzJDcW5QNTdNaUQ4YjJxMDlXZ0F1VFp0OEFyWEVIQ2RvMi1OTWJUTzR3OHppOXJReUpER0RNcEZXNnJYMkU4dEJRVnhLekJBRkZyUm9NM1llaUFnd0dMYnJVV0dVRWZHVmlybm1Wc3R2ZjZteDNWWmZscFFTNXRSTmRNUzBiNVZENGlpY2lOa3BOLXpnMmZGOG14WVYwMEZhbFZ5NjFqNUM?oc=5",
-        "pubDate": "Thu, 31 Dec 2026 18:13:17 GMT",
-        "source": "TechBullion"
-      },
       {
         "title": "15 Artificial Intelligence Companies in Munich to Know",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NYk1NV29XN2xaT3hoYnRZcGNqZFJiQU5VeGJCcDNkU09PZXY4Vk1wRHhpSFBybDhmeTJqUWJBSG1uaVc1UFZZUmJmR20yd2o5SW9wUENFekkyRmFKZk9GX1dQRU9pMUVsdUw4bg?oc=5",
         "pubDate": "Tue, 22 Dec 2026 17:35:05 GMT",
         "source": "Built In"
+      },
+      {
+        "title": "Beyond AI Intelligence: How Tharun Kumar Muthoju Is Addressing the Enterprise AI Trust Gap",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHRsZjBkT0wyMGNsRzJDcW5QNTdNaUQ4YjJxMDlXZ0F1VFp0OEFyWEVIQ2RvMi1OTWJUTzR3OHppOXJReUpER0RNcEZXNnJYMkU4dEJRVnhLekJBRkZyUm9NM1llaUFnd0dMYnJVV0dVRWZHVmlybm1Wc3R2ZjZteDNWWmZscFFTNXRSTmRNUzBiNVZENGlpY2lOa3BOLXpnMmZGOG14WVYwMEZhbFZ5NjFqNUM?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 18:13:17 GMT",
+        "source": "TechBullion"
       },
       {
         "title": "AI for Business Automation: Build and Run a Company With AI Agents",
@@ -279,6 +279,12 @@
         "source": "Stephenson Harwood"
       },
       {
+        "title": "What Is GDPR?",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MNlhEb0xuTDdYRC02S3lWVHUxYUlGQnE2UTJzRzg1Vk9kVF9ITE9uM1F6NmVhWEhIbldJYWdZZWFkd1EyOC1LS3lXNW1nbFRXOHNDVlhuaWMydw?oc=5",
+        "pubDate": "Sat, 27 Jun 2026 07:00:00 GMT",
+        "source": "Coursera"
+      },
+      {
         "title": "GDPR set the tone for regulatory action — and the AI fine pushback to come",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEFOTlpodFFQY0pTQ2lkdE5jQXczeVZCZ29pODE1ZVlCOVN1VGVVX3dnMnNTbEdIVzhDemhTSUtpUjBuTTlSVXMwUkYyLTRoRkJOTDFzcnloNDhjQUR3a3FyUkNUeG5uRHdqMnl4M1JCclBpLUZUQ0lGUG15bWZpdFZIVURhX2Z3ZkY3eUlBUFdTUnVCQXZjOVpTXzJrZzlyVkFmRFJqbjJJbUROX0d4aEllV1FySE9VVHdR?oc=5",
         "pubDate": "Fri, 29 May 2026 07:00:00 GMT",
@@ -289,12 +295,6 @@
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGRVTUc0alRIQk5PaUl5NWs4ODF2cFJTNjEwWERyRGRkdWlOTlB1X29XX0JtTkdyWTdueUNZTmhsYzM1aXdWeDVUU0VxRWIwenZ6NU9sQkt3cTRGb0EyX25udlFyNnFFOWI4aE1PYnNUdTJNT0J1NUFoV1MtNnRCNXkxejNNWHNqQ0czVEJ5OGloVTg1NWdBMVJoNndCRHBpMjVfUUxR?oc=5",
         "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
         "source": "Cybersecurity Insiders"
-      },
-      {
-        "title": "WORLDWATCH: Data privacy and protection",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xcW8wNExsYTZjd3dadUZXa0dCQWNnd0xCaTJJSFNyY2p2QkU0OGQ1eEx3TTNxV2NmQ0pMSkFzaEc1cDBhdlMxZGxrdzRmN1c4czkyRXVEeGZjTkFEWndvWkhZb3F2ck5DTGZGRDJLd1BmX3puVTZiTjRXR0FNQQ?oc=5",
-        "pubDate": "Tue, 16 Jun 2026 14:55:08 GMT",
-        "source": "Financier Worldwide"
       }
     ]
   }
