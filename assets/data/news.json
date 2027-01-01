@@ -1,7 +1,13 @@
 {
-  "generatedAt": "2027-01-01T08:20:28.633Z",
+  "generatedAt": "2027-01-01T17:25:17.704Z",
   "feeds": {
     "fraud+investigation+compliance+ethics": [
+      {
+        "title": "DOJ Appoints Compliance Counsel To Provide Advice In FCPA Investigations",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR0h4eDZDT09YMlM0YnUwNFVSSzBkbkJrd0YxbWpSTWxvOTg2YUp0QkRUY2NFMkMyNWNhcklzQnMzMWpWV0RSVFRQbFotVlBuc2FaT3VaaGhmYlQtRTUybXBXLTlMUmxmbTZ1Sk55eXlzMExaZW5Vd0JiWEIxZ0V0bFVGUlRldmVqTHdFbjIwV0IyTWwzT1JEOEVKSkhnSm5xWmNHeWtGQ1RTaERFejc2aklUemZBcWU5OS1YMy1oTEpFei1hRHZTNUhrcHBYaC14SzFJ?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 10:42:49 GMT",
+        "source": "Legal 500"
+      },
       {
         "title": "Fraud Operations: Financial Crime Managed Services",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEV1Ti1ETWhLS1FLbkRzbkR0c04yeHIzWjNDaGhFY2RaMm5lWnNhV3JFRDV4UzJmNlJkc1c4a3BDRTJFeEhraG9lLWdBc3BjbFRmZ05CbkhjTjFMTmFyaDJVZnN5NFlIOTdBdEF6ekVtTjZkblprS3N2WXFXQzEyZEgwdE5xZXdFLXlhWE4xWjVUXzd1cE9tMQ?oc=5",
@@ -67,12 +73,6 @@
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTE5aLXRPelc0S2Q4UmUxMFM2bGJlcGhfNEw2bWtoQ2VWMDRZMlVvUUNIaWt3MXpIWUxUTlZDeVFkX1FuRlhjMVhrWnFTSVNVQ3FrNDFKX0pXeUROUVRFZXNVMjdCdXJvS1VyV1lVN0EzVl9GLUJqbGx4SklJYU1SaWJPVHVJenFrUjVqLVdCT09JZDE2N2ZEYlRxTEp3cG02cVZqSzdB?oc=5",
         "pubDate": "Tue, 28 May 2019 07:00:00 GMT",
         "source": "Cyril Amarchand Mangaldas"
-      },
-      {
-        "title": "Key Questions Remain Under DOJ’s New Department-Wide Corporate Enforcement Policy",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSXlrS1BlcDUwQ1JMQnRZRHhoWmFESDRYR0N4SFpsRm1iVkx6aFl6RFFhWEM3SlJEc252bVRrcWkwTVlVNFVRVEI1Ty1ub2d2dExaeGhTMjVrM2FaSWl5a2lxUmFpbXloQ05WZWhfRVN4NG9BODhlX0NlQ2Q2dkdhT0otMG1ST2JTSTNYZ3FwdzdDWURoa2c?oc=5",
-        "pubDate": "Tue, 17 Mar 2026 07:00:00 GMT",
-        "source": "Pillsbury Winthrop Shaw Pittman"
       }
     ],
     "artificial+intelligence+enterprise+automation": [
@@ -83,22 +83,16 @@
         "source": "Built In"
       },
       {
-        "title": "Beyond AI Intelligence: How Tharun Kumar Muthoju Is Addressing the Enterprise AI Trust Gap",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHRsZjBkT0wyMGNsRzJDcW5QNTdNaUQ4YjJxMDlXZ0F1VFp0OEFyWEVIQ2RvMi1OTWJUTzR3OHppOXJReUpER0RNcEZXNnJYMkU4dEJRVnhLekJBRkZyUm9NM1llaUFnd0dMYnJVV0dVRWZHVmlybm1Wc3R2ZjZteDNWWmZscFFTNXRSTmRNUzBiNVZENGlpY2lOa3BOLXpnMmZGOG14WVYwMEZhbFZ5NjFqNUM?oc=5",
-        "pubDate": "Thu, 31 Dec 2026 18:13:17 GMT",
-        "source": "TechBullion"
-      },
-      {
         "title": "AI for Business Automation: Build and Run a Company With AI Agents",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14S3VrdjZFbGN5X0F0aUt3aXlZLVI4eS1hMENoZmZkY0pEbFF5c2xlSWxyRDAxOXdwM0RvN1RObXJEVTdkaS12dmRINW1vei1UUmFDOGEzQlhGa1kwa0kzMDRnRlJObnVOWkVr?oc=5",
         "pubDate": "Tue, 22 Dec 2026 20:03:49 GMT",
         "source": "KDnuggets"
       },
       {
-        "title": "Trustworthy and efficient generative AI and large language models for business process automation: a critical review",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYnloZGlSTWhUcjd0Y2gwLVp1dmJfcFBoS1R4bUxma2pEY01LRzJyUExMZUZDSDZGWmZWN2lQZ0hOMjV6cWZlQUQwclBSWG80TmhtVzNxT1k5YjFGTzhSMXBPeWk2RmVicHhjTmdabk5JcFBjMC1CRGxaRExFZnBYUUZCVDVqbURxQ0FKRmtzSmtQYUh4Nl9ySmZRNGQ3LW9MYXc?oc=5",
-        "pubDate": "Tue, 17 Nov 2026 03:23:59 GMT",
-        "source": "Frontiers"
+        "title": "Beyond AI Intelligence: How Tharun Kumar Muthoju Is Addressing the Enterprise AI Trust Gap",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHRsZjBkT0wyMGNsRzJDcW5QNTdNaUQ4YjJxMDlXZ0F1VFp0OEFyWEVIQ2RvMi1OTWJUTzR3OHppOXJReUpER0RNcEZXNnJYMkU4dEJRVnhLekJBRkZyUm9NM1llaUFnd0dMYnJVV0dVRWZHVmlybm1Wc3R2ZjZteDNWWmZscFFTNXRSTmRNUzBiNVZENGlpY2lOa3BOLXpnMmZGOG14WVYwMEZhbFZ5NjFqNUM?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 18:13:17 GMT",
+        "source": "TechBullion"
       },
       {
         "title": "The most expensive job in enterprise AI is about to be automated",
@@ -107,10 +101,16 @@
         "source": "InfoWorld"
       },
       {
-        "title": "ServiceNow unveils new AI tools to speed enterprise automation",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVlHVGRwWXNVbXFQczEzY0NvTmFSQ29tU1M3dTQ4SlFJUk91ejcxWWY1Q0R6U1BiUlR3LXpWVXYwY0VHRy1LS2pzNXhrLU9OSnJWTnVHdTVmSmMwVFgyTHF5QW9RTmFWdnBMcEZlZVFoZ0huUk9COFI1UTAtM1JZTTlzZUZsWVJRb1lkSTFPU25MSzdXQnpGSHNSejZ2TnUxVjEyZGVRQ2NmektfOGNYVFdoUk83Zmw4SDJLN3dENGZ1OXRSdVBTTlZJdGw5V3JScUp4Sk52OEVnQdIB3wFBVV95cUxPbU13Sl83UHl2VjhMVE1TaWxxVHhXd2pvR0hrQjdRbTJBaUVISnloNjVSSHZkLVUydDhaQXhzU2pSMEhxeTVTenZpcVF5anVnYXh1ZWZDdERSbllOczl6Y3oxY0lYRHduT19LYXJtVWNnWkxfUHJzdk9xNTNuckZvR3Bydkl5WUZyX3JZNnhLSHRoaXVpRUplRDVYN3hhZ2NZTjh4ckpOeUlBWE1OZENDV1VMektMY08waTdQa3pQX1BxMU1LRjZPWlVfckNwdnBWN0d4bFlNUW83OVJuckln?oc=5",
-        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
-        "source": "ET CIO"
+        "title": "ServiceNow Launches AI Workflow Factory for Enterprise Automation",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTVRQzhrSXpCTXhrczBBVXpBbkUxZXo5cVkwUDdUXzVZNTRVd2pWSDdONENRR2Q2SldjZU5qNGsxUWlqemFXUG15RnVGancwM3lWZFpIR01rdEVxenFjeDVDQlVkcm1CU1hXRkJJTHhPR0FGRGs0WVgtVVRzZFl5LXpBdW9BSkRwdTdBNWM2eVAzM09HeWtkVFEycmVFYlk1S3dqSWUtMXQ0YnVOSWpqQmlzaVVSdw?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 09:16:33 GMT",
+        "source": "HPCwire"
+      },
+      {
+        "title": "Trustworthy and efficient generative AI and large language models for business process automation: a critical review",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYnloZGlSTWhUcjd0Y2gwLVp1dmJfcFBoS1R4bUxma2pEY01LRzJyUExMZUZDSDZGWmZWN2lQZ0hOMjV6cWZlQUQwclBSWG80TmhtVzNxT1k5YjFGTzhSMXBPeWk2RmVicHhjTmdabk5JcFBjMC1CRGxaRExFZnBYUUZCVDVqbURxQ0FKRmtzSmtQYUh4Nl9ySmZRNGQ3LW9MYXc?oc=5",
+        "pubDate": "Tue, 17 Nov 2026 03:23:59 GMT",
+        "source": "Frontiers"
       },
       {
         "title": "From automation to autonomy: Why enterprises are embracing agentic AI",
@@ -119,10 +119,10 @@
         "source": "Atos"
       },
       {
-        "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications - Communications of the ACM -",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5",
-        "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
-        "source": "Communications of the ACM -"
+        "title": "ServiceNow unveils new AI tools to speed enterprise automation",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVlHVGRwWXNVbXFQczEzY0NvTmFSQ29tU1M3dTQ4SlFJUk91ejcxWWY1Q0R6U1BiUlR3LXpWVXYwY0VHRy1LS2pzNXhrLU9OSnJWTnVHdTVmSmMwVFgyTHF5QW9RTmFWdnBMcEZlZVFoZ0huUk9COFI1UTAtM1JZTTlzZUZsWVJRb1lkSTFPU25MSzdXQnpGSHNSejZ2TnUxVjEyZGVRQ2NmektfOGNYVFdoUk83Zmw4SDJLN3dENGZ1OXRSdVBTTlZJdGw5V3JScUp4Sk52OEVnQdIB3wFBVV95cUxPbU13Sl83UHl2VjhMVE1TaWxxVHhXd2pvR0hrQjdRbTJBaUVISnloNjVSSHZkLVUydDhaQXhzU2pSMEhxeTVTenZpcVF5anVnYXh1ZWZDdERSbllOczl6Y3oxY0lYRHduT19LYXJtVWNnWkxfUHJzdk9xNTNuckZvR3Bydkl5WUZyX3JZNnhLSHRoaXVpRUplRDVYN3hhZ2NZTjh4ckpOeUlBWE1OZENDV1VMektMY08waTdQa3pQX1BxMU1LRjZPWlVfckNwdnBWN0d4bFlNUW83OVJuckln?oc=5",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "source": "ET CIO"
       },
       {
         "title": "OpenAI Unveils Half-Price AI Model to Target Enterprise Automation",
@@ -131,22 +131,22 @@
         "source": "PYMNTS.com"
       },
       {
-        "title": "The AI Enterprise Performance Gap: Turning AI Investment Into Business Value",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1M0QVBCdG8zZ1g4Y1FTZTE5VGVZQnlYRmVDSEdrVmZENG1NUmJwNEhVaTZ0WTd0c1VXOXh4Q1dpVWlNbG92X1JaQUkzUU5BOTc4cVZGSG9CY2pJSHpUR3pqbXJCTjFCOHh6ZGdRcnMwOVp2MXRzSl9RY2I3U0haLQ?oc=5",
-        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
-        "source": "The Hackett Group"
-      },
-      {
-        "title": "ServiceNow Launches AI Workflow Factory for Enterprise Automation",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTVRQzhrSXpCTXhrczBBVXpBbkUxZXo5cVkwUDdUXzVZNTRVd2pWSDdONENRR2Q2SldjZU5qNGsxUWlqemFXUG15RnVGancwM3lWZFpIR01rdEVxenFjeDVDQlVkcm1CU1hXRkJJTHhPR0FGRGs0WVgtVVRzZFl5LXpBdW9BSkRwdTdBNWM2eVAzM09HeWtkVFEycmVFYlk1S3dqSWUtMXQ0YnVOSWpqQmlzaVVSdw?oc=5",
-        "pubDate": "Wed, 16 Dec 2026 09:16:33 GMT",
-        "source": "HPCwire"
+        "title": "AI agents, bigger ambitions: How UiPath plans to transform the future of business in the Middle East",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORmUtTE9VclNRR2h3Y01YczlVRnJnSEc0N3U5Y1owd3Bkb2x6MnRVYVNfT2NZTTNGNEhpejhISHhzMUNsVjc4WW52MDQyM19yNmVGcUIzR0R3RFJ4bEt6eTNHcUo3MHhnVHF1b3Q5RnhiZE1SblR3WkZ6X2pvWWZkMkRPRVp5S0o1ZWNfOHBDeTRDS3dNSmhUQjV6R3hBUmRMdDNVZVVQZC1FX0M5ekk1U1hzMzlCY2l4UlY1NFJoRldWbnhxeDA4LUFhWTMyVEdEdmNlTm1CWUctRGQ2T2doMzQ3MkxVOWZ5?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 08:38:47 GMT",
+        "source": "Gulf Business"
       },
       {
         "title": "Why IBM Ventures invested in Leena AI: Accelerating business outcomes with domain agents",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUUZQeHJYUE1hWDlMcFQ1QzN6SDFWYmNxVC1ubWVSUWhJZVdTeTg1X3RFSmxTTnJwVDNVQjFaTms3SXJ3endJUm9JRkttUk9hT0c4UzhDWi1uQWluUlplSjh0RHJYVzBodWlrQ0dZXzBtZ0xQZ3FCQlhqX3NXQWhoTFh1dVJ0Z0JpNjdSaks0VnV5dzFST045N2VycWViYTlneG5zNkdTb3Y5aThKTjdQbDZVZ0kxal9wTEJwUEJybllaam8?oc=5",
         "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
         "source": "IBM"
+      },
+      {
+        "title": "The AI Enterprise Performance Gap: Turning AI Investment Into Business Value",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1M0QVBCdG8zZ1g4Y1FTZTE5VGVZQnlYRmVDSEdrVmZENG1NUmJwNEhVaTZ0WTd0c1VXOXh4Q1dpVWlNbG92X1JaQUkzUU5BOTc4cVZGSG9CY2pJSHpUR3pqbXJCTjFCOHh6ZGdRcnMwOVp2MXRzSl9RY2I3U0haLQ?oc=5",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "source": "The Hackett Group"
       }
     ],
     "SEBI+RBI+corporate+governance+India": [
